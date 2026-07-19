@@ -35,8 +35,13 @@ LoginPage (features/auth/pages)
 - **Rota protegida** — `/rooms` exige token (`RequireAuth` no router); `/` redireciona para `/login`.
 - **CORS** — o backend precisa de `FRONTEND_ORIGIN=http://localhost:5173` e expor o header `Authorization` (implementado no SecurityConfig do rpg-hxh).
 
+## Relacionados
+
+- Tela de registro: ver `docs/register.md` (layout compartilhado via `AuthLayout`).
+- Aviso de conta criada: LoginPage le `location.state.registered` vindo do registro.
+- "Esqueci minha senha": aviso de funcionalidade em desenvolvimento (sem endpoint no backend).
+
 ## Pendencias
 
-- Tela de registro (link "Registro em breve" desabilitado).
 - `npm run gen:api` para substituir os tipos manuais de `shared/api/types.ts`.
 - Testes (Vitest + Testing Library + MSW) — stack definida no CLAUDE.md, ainda nao instalada.

@@ -57,7 +57,8 @@ npm run dev            # http://localhost:5173
 
 ## ✨ Features
 
-- **Login** — autenticação via `POST /login` da API; JWT lido do header `Authorization` e armazenado localmente; erros de validação (`VALIDATION_ERROR`) exibidos por campo; tema claro/escuro com persistência; visual "Godspeed" com paleta elétrica do Killua.
+- **Login** — autenticação via `POST /login` da API; JWT lido do header `Authorization` e armazenado localmente; erros de validação exibidos por campo; tema claro/escuro com persistência.
+- **Registro** — criação de conta via `POST /register` com erros por campo vindos da API; redireciona para o login com aviso de sucesso.
 
 ## 📄 Licença
 
