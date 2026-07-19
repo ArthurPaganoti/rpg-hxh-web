@@ -34,21 +34,3 @@
     @apply bg-slate-950 text-slate-100;
   }
 }
-
-@layer utilities {
-  .nen-glow {
-    box-shadow:
-      0 0 20px rgb(18 174 255 / 0.25),
-      0 0 60px rgb(18 174 255 / 0.12);
-  }
-
-  .nen-glow-strong {
-    box-shadow:
-      0 0 12px rgb(18 174 255 / 0.55),
-      0 0 45px rgb(18 174 255 / 0.3);
-  }
-
-  .nen-text {
-    @apply bg-gradient-to-r from-nen-300 via-nen-400 to-spark-400 bg-clip-text text-transparent;
-  }
-}

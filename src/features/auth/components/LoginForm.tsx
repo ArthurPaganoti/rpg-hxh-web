@@ -53,7 +53,7 @@ export function LoginForm() {
       )}
 
       <Button type="submit" loading={isPending}>
-        ⚡ Entrar no Portal
+        Entrar
       </Button>
     </form>
   );
