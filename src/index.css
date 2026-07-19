@@ -1,0 +1,54 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-nen-50: #eefbff;
+  --color-nen-100: #d8f4ff;
+  --color-nen-200: #b5ecff;
+  --color-nen-300: #7ddfff;
+  --color-nen-400: #3cc9ff;
+  --color-nen-500: #12aeff;
+  --color-nen-600: #008cdd;
+  --color-nen-700: #0070b2;
+  --color-nen-800: #085e93;
+  --color-nen-900: #0d4e79;
+  --color-nen-950: #0a3352;
+
+  --color-spark-400: #ffe14d;
+  --color-spark-500: #ffd60a;
+
+  --font-display: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-display);
+  }
+
+  body {
+    @apply bg-slate-100 text-slate-900 antialiased transition-colors duration-300;
+  }
+
+  .dark body {
+    @apply bg-slate-950 text-slate-100;
+  }
+}
+
+@layer utilities {
+  .nen-glow {
+    box-shadow:
+      0 0 20px rgb(18 174 255 / 0.25),
+      0 0 60px rgb(18 174 255 / 0.12);
+  }
+
+  .nen-glow-strong {
+    box-shadow:
+      0 0 12px rgb(18 174 255 / 0.55),
+      0 0 45px rgb(18 174 255 / 0.3);
+  }
+
+  .nen-text {
+    @apply bg-gradient-to-r from-nen-300 via-nen-400 to-spark-400 bg-clip-text text-transparent;
+  }
+}
