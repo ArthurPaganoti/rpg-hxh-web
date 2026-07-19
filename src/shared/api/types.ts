@@ -18,4 +18,18 @@ export interface RegisterDTO {
   confirmacaoSenha: string;
 }
 
+export interface RoomResponseDTO {
+  id: string;
+  name: string;
+  masterName: string;
+  currentPlayers: number;
+  maxPlayers: number;
+  createdAt: string;
+}
+
+export interface CreateRoomDTO {
+  name: string;
+  maxPlayers?: number;
+}
+
 export type ValidationErrors = Record<string, string>;
