@@ -2,12 +2,15 @@ import { useState } from 'react';
 import { ThemeToggle } from '../../../shared/components/ThemeToggle';
 import { UserMenu } from '../../../shared/components/UserMenu';
 import { Button } from '../../../shared/components/Button';
+import type { RoomResponseDTO } from '../../../shared/api/types';
 import { useMyRooms } from '../api/useMyRooms';
 import { CreateRoomDialog } from '../components/CreateRoomDialog';
+import { EditRoomDialog } from '../components/EditRoomDialog';
 import { RoomCard } from '../components/RoomCard';
 
 export function RoomsPage() {
   const [createOpen, setCreateOpen] = useState(false);
+  const [editingRoom, setEditingRoom] = useState<RoomResponseDTO | null>(null);
   const { data: rooms, isLoading, isError } = useMyRooms();
 
   return (
@@ -53,12 +56,16 @@ export function RoomsPage() {
       {rooms && rooms.length > 0 && (
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {rooms.map((room) => (
-            <RoomCard key={room.id} room={room} />
+            <RoomCard key={room.id} room={room} onEdit={setEditingRoom} />
           ))}
         </div>
       )}
 
       <CreateRoomDialog open={createOpen} onClose={() => setCreateOpen(false)} />
+
+      {editingRoom && (
+        <EditRoomDialog room={editingRoom} onClose={() => setEditingRoom(null)} />
+      )}
     </main>
   );
 }

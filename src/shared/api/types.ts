@@ -25,9 +25,15 @@ export interface RoomResponseDTO {
   currentPlayers: number;
   maxPlayers: number;
   createdAt: string;
+  isMaster: boolean;
 }
 
 export interface CreateRoomDTO {
+  name: string;
+  maxPlayers?: number;
+}
+
+export interface UpdateRoomDTO {
   name: string;
   maxPlayers?: number;
 }

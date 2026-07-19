@@ -10,7 +10,7 @@ interface CreateRoomDialogProps {
 }
 
 const MIN_PLAYERS = 2;
-const MAX_PLAYERS = 20;
+const MAX_PLAYERS = 10;
 
 export function CreateRoomDialog({ open, onClose }: CreateRoomDialogProps) {
   const [name, setName] = useState('');
@@ -44,9 +44,7 @@ export function CreateRoomDialog({ open, onClose }: CreateRoomDialogProps) {
         parsedMaxPlayers < MIN_PLAYERS ||
         parsedMaxPlayers > MAX_PLAYERS
       ) {
-        setMaxPlayersError(
-          `O máximo de jogadores deve ser um número entre ${MIN_PLAYERS} e ${MAX_PLAYERS}`,
-        );
+        setMaxPlayersError(`O número máximo de jogadores é ${MAX_PLAYERS}`);
         return;
       }
     }
@@ -89,7 +87,7 @@ export function CreateRoomDialog({ open, onClose }: CreateRoomDialogProps) {
           />
 
           <Input
-            label="Máximo de jogadores (opcional, entre 2 e 20 — padrão 10)"
+            label="Máximo de jogadores (opcional, padrão 10)"
             type="number"
             min={MIN_PLAYERS}
             max={MAX_PLAYERS}
