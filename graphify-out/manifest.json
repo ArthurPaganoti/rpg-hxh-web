@@ -1,0 +1,117 @@
+{
+  "package.json": {
+    "mtime": 1784497969.7474678,
+    "ast_hash": "7d1ee77c51b13cc8f02a9100d14f06be",
+    "semantic_hash": "7d1ee77c51b13cc8f02a9100d14f06be"
+  },
+  "src/app/App.tsx": {
+    "mtime": 1784498192.8157022,
+    "ast_hash": "5f4973e3d29d26e427c66ea0b96df034",
+    "semantic_hash": "5f4973e3d29d26e427c66ea0b96df034"
+  },
+  "src/app/providers.tsx": {
+    "mtime": 1784498192.2816992,
+    "ast_hash": "c8f970addfba6bfe3153566817d0d30b",
+    "semantic_hash": "c8f970addfba6bfe3153566817d0d30b"
+  },
+  "src/app/router.tsx": {
+    "mtime": 1784498191.691696,
+    "ast_hash": "c35dc64a4ee97ba7956edc3f03254e9b",
+    "semantic_hash": "c35dc64a4ee97ba7956edc3f03254e9b"
+  },
+  "src/features/auth/api/useLogin.ts": {
+    "mtime": 1784498125.687331,
+    "ast_hash": "6707bee998ea9f429e1ab3b318a69081",
+    "semantic_hash": "6707bee998ea9f429e1ab3b318a69081"
+  },
+  "src/features/auth/components/LoginForm.tsx": {
+    "mtime": 1784498129.1423502,
+    "ast_hash": "7d4195a4103eabbef3bdaeea6bdd9c4b",
+    "semantic_hash": "7d4195a4103eabbef3bdaeea6bdd9c4b"
+  },
+  "src/features/auth/pages/LoginPage.tsx": {
+    "mtime": 1784498247.5280044,
+    "ast_hash": "40f9cfa95867075b051344d58ab03df7",
+    "semantic_hash": "40f9cfa95867075b051344d58ab03df7"
+  },
+  "src/features/rooms/pages/RoomsPage.tsx": {
+    "mtime": 1784498267.0411122,
+    "ast_hash": "96603908618847666208df9f083277bf",
+    "semantic_hash": "96603908618847666208df9f083277bf"
+  },
+  "src/main.tsx": {
+    "mtime": 1784498193.361705,
+    "ast_hash": "785f79c3b97e941bd5eb69161b670ce5",
+    "semantic_hash": "785f79c3b97e941bd5eb69161b670ce5"
+  },
+  "src/shared/api/client.ts": {
+    "mtime": 1784498005.869668,
+    "ast_hash": "00f95889db1eb3f82acd48ed1beeceb5",
+    "semantic_hash": "00f95889db1eb3f82acd48ed1beeceb5"
+  },
+  "src/shared/api/types.ts": {
+    "mtime": 1784498057.9639564,
+    "ast_hash": "428412eedf59e819b99afd9a2eff2972",
+    "semantic_hash": "428412eedf59e819b99afd9a2eff2972"
+  },
+  "src/shared/components/Button.tsx": {
+    "mtime": 1784498084.869105,
+    "ast_hash": "dd3ef6d253247d922e62b5ae48022ae9",
+    "semantic_hash": "dd3ef6d253247d922e62b5ae48022ae9"
+  },
+  "src/shared/components/Input.tsx": {
+    "mtime": 1784498084.5201032,
+    "ast_hash": "f2f54a07b01ef747d698a98530ef6696",
+    "semantic_hash": "f2f54a07b01ef747d698a98530ef6696"
+  },
+  "src/shared/components/ThemeToggle.tsx": {
+    "mtime": 1784498083.5580978,
+    "ast_hash": "f493cceb4e1ebd7684dad7671cb9229a",
+    "semantic_hash": "f493cceb4e1ebd7684dad7671cb9229a"
+  },
+  "src/shared/lib/auth.ts": {
+    "mtime": 1784498001.920646,
+    "ast_hash": "bf865657c09615e292a365e1de415869",
+    "semantic_hash": "bf865657c09615e292a365e1de415869"
+  },
+  "src/shared/lib/theme.tsx": {
+    "mtime": 1784498008.8066843,
+    "ast_hash": "665b1c2bfbf694785446de0b8863cc55",
+    "semantic_hash": "665b1c2bfbf694785446de0b8863cc55"
+  },
+  "tsconfig.json": {
+    "mtime": 1784497977.7635121,
+    "ast_hash": "f2da65d9714e47f7d60a486a9588bae2",
+    "semantic_hash": "f2da65d9714e47f7d60a486a9588bae2"
+  },
+  "vite.config.ts": {
+    "mtime": 1784497840.3857505,
+    "ast_hash": "fe592e72daeb8d3cab225f1c6f36f2ab",
+    "semantic_hash": "fe592e72daeb8d3cab225f1c6f36f2ab"
+  },
+  "README.md": {
+    "mtime": 1784498351.1205766,
+    "ast_hash": "aadc28cf8f806c8c33f37004d3364c21",
+    "semantic_hash": "aadc28cf8f806c8c33f37004d3364c21"
+  },
+  "docs/initial_setup.md": {
+    "mtime": 1784498363.3616443,
+    "ast_hash": "2e4445e1386cffefccdf56d784a5cc97",
+    "semantic_hash": "2e4445e1386cffefccdf56d784a5cc97"
+  },
+  "docs/login.md": {
+    "mtime": 1784498360.9886312,
+    "ast_hash": "706f61249d0de0ffc5c8688c9b261e4b",
+    "semantic_hash": "706f61249d0de0ffc5c8688c9b261e4b"
+  },
+  "index.html": {
+    "mtime": 1784497841.4727566,
+    "ast_hash": "b18f595b42e0e83b85d205738e2187be",
+    "semantic_hash": "b18f595b42e0e83b85d205738e2187be"
+  },
+  "src/assets/killua-godspeed.png": {
+    "mtime": 1784497792.1234827,
+    "ast_hash": "07aeaadaa82ea561c04a6b56ef3bb463",
+    "semantic_hash": "07aeaadaa82ea561c04a6b56ef3bb463"
+  }
+}
