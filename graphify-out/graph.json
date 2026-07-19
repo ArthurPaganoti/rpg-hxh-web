@@ -25,9 +25,9 @@
       "source_file": "package.json",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "package",
-      "community": 5,
-      "norm_label": "package.json"
+      "community": 6,
+      "norm_label": "package.json",
+      "id": "package"
     },
     {
       "label": "name",
@@ -35,9 +35,9 @@
       "source_file": "package.json",
       "source_location": "L2",
       "_origin": "ast",
-      "id": "package_name",
-      "community": 5,
-      "norm_label": "name"
+      "community": 6,
+      "norm_label": "name",
+      "id": "package_name"
     },
     {
       "label": "version",
@@ -45,9 +45,9 @@
       "source_file": "package.json",
       "source_location": "L3",
       "_origin": "ast",
-      "id": "package_version",
-      "community": 5,
-      "norm_label": "version"
+      "community": 6,
+      "norm_label": "version",
+      "id": "package_version"
     },
     {
       "label": "description",
@@ -55,9 +55,9 @@
       "source_file": "package.json",
       "source_location": "L4",
       "_origin": "ast",
-      "id": "package_description",
-      "community": 5,
-      "norm_label": "description"
+      "community": 6,
+      "norm_label": "description",
+      "id": "package_description"
     },
     {
       "label": "type",
@@ -65,9 +65,9 @@
       "source_file": "package.json",
       "source_location": "L5",
       "_origin": "ast",
-      "id": "package_type",
-      "community": 5,
-      "norm_label": "type"
+      "community": 6,
+      "norm_label": "type",
+      "id": "package_type"
     },
     {
       "label": "scripts",
@@ -75,9 +75,9 @@
       "source_file": "package.json",
       "source_location": "L6",
       "_origin": "ast",
-      "id": "package_scripts",
-      "community": 5,
-      "norm_label": "scripts"
+      "community": 6,
+      "norm_label": "scripts",
+      "id": "package_scripts"
     },
     {
       "label": "dev",
@@ -85,9 +85,9 @@
       "source_file": "package.json",
       "source_location": "L7",
       "_origin": "ast",
-      "id": "package_scripts_dev",
-      "community": 5,
-      "norm_label": "dev"
+      "community": 6,
+      "norm_label": "dev",
+      "id": "package_scripts_dev"
     },
     {
       "label": "build",
@@ -95,9 +95,9 @@
       "source_file": "package.json",
       "source_location": "L8",
       "_origin": "ast",
-      "id": "package_scripts_build",
-      "community": 5,
-      "norm_label": "build"
+      "community": 6,
+      "norm_label": "build",
+      "id": "package_scripts_build"
     },
     {
       "label": "preview",
@@ -105,9 +105,9 @@
       "source_file": "package.json",
       "source_location": "L9",
       "_origin": "ast",
-      "id": "package_scripts_preview",
-      "community": 5,
-      "norm_label": "preview"
+      "community": 6,
+      "norm_label": "preview",
+      "id": "package_scripts_preview"
     },
     {
       "label": "gen:api",
@@ -115,9 +115,9 @@
       "source_file": "package.json",
       "source_location": "L10",
       "_origin": "ast",
-      "id": "package_scripts_gen_api",
-      "community": 5,
-      "norm_label": "gen:api"
+      "community": 6,
+      "norm_label": "gen:api",
+      "id": "package_scripts_gen_api"
     },
     {
       "label": "dependencies",
@@ -125,9 +125,9 @@
       "source_file": "package.json",
       "source_location": "L12",
       "_origin": "ast",
-      "id": "package_dependencies",
-      "community": 6,
-      "norm_label": "dependencies"
+      "community": 7,
+      "norm_label": "dependencies",
+      "id": "package_dependencies"
     },
     {
       "label": "@tanstack/react-query",
@@ -135,9 +135,9 @@
       "source_file": "package.json",
       "source_location": "L13",
       "_origin": "ast",
-      "id": "package_dependencies_tanstack_react_query",
-      "community": 6,
-      "norm_label": "@tanstack/react-query"
+      "community": 7,
+      "norm_label": "@tanstack/react-query",
+      "id": "package_dependencies_tanstack_react_query"
     },
     {
       "label": "@tanstack/react-query",
@@ -145,9 +145,9 @@
       "source_file": "package.json",
       "source_location": "L13",
       "_origin": "ast",
-      "id": "tanstack_react_query",
-      "community": 6,
-      "norm_label": "@tanstack/react-query"
+      "community": 7,
+      "norm_label": "@tanstack/react-query",
+      "id": "tanstack_react_query"
     },
     {
       "label": "react",
@@ -155,9 +155,9 @@
       "source_file": "package.json",
       "source_location": "L14",
       "_origin": "ast",
-      "id": "package_dependencies_react",
-      "community": 6,
-      "norm_label": "react"
+      "community": 7,
+      "norm_label": "react",
+      "id": "package_dependencies_react"
     },
     {
       "label": "react",
@@ -165,9 +165,9 @@
       "source_file": "package.json",
       "source_location": "L14",
       "_origin": "ast",
-      "id": "react",
-      "community": 6,
-      "norm_label": "react"
+      "community": 7,
+      "norm_label": "react",
+      "id": "react"
     },
     {
       "label": "react-dom",
@@ -175,9 +175,9 @@
       "source_file": "package.json",
       "source_location": "L15",
       "_origin": "ast",
-      "id": "package_dependencies_react_dom",
-      "community": 6,
-      "norm_label": "react-dom"
+      "community": 7,
+      "norm_label": "react-dom",
+      "id": "package_dependencies_react_dom"
     },
     {
       "label": "react-dom",
@@ -185,9 +185,9 @@
       "source_file": "package.json",
       "source_location": "L15",
       "_origin": "ast",
-      "id": "react_dom",
-      "community": 6,
-      "norm_label": "react-dom"
+      "community": 7,
+      "norm_label": "react-dom",
+      "id": "react_dom"
     },
     {
       "label": "react-router-dom",
@@ -195,9 +195,9 @@
       "source_file": "package.json",
       "source_location": "L16",
       "_origin": "ast",
-      "id": "package_dependencies_react_router_dom",
-      "community": 6,
-      "norm_label": "react-router-dom"
+      "community": 7,
+      "norm_label": "react-router-dom",
+      "id": "package_dependencies_react_router_dom"
     },
     {
       "label": "react-router-dom",
@@ -205,9 +205,9 @@
       "source_file": "package.json",
       "source_location": "L16",
       "_origin": "ast",
-      "id": "react_router_dom",
-      "community": 6,
-      "norm_label": "react-router-dom"
+      "community": 7,
+      "norm_label": "react-router-dom",
+      "id": "react_router_dom"
     },
     {
       "label": "devDependencies",
@@ -215,9 +215,9 @@
       "source_file": "package.json",
       "source_location": "L18",
       "_origin": "ast",
-      "id": "package_devdependencies",
-      "community": 4,
-      "norm_label": "devdependencies"
+      "community": 2,
+      "norm_label": "devdependencies",
+      "id": "package_devdependencies"
     },
     {
       "label": "@tailwindcss/vite",
@@ -225,9 +225,9 @@
       "source_file": "package.json",
       "source_location": "L19",
       "_origin": "ast",
-      "id": "package_devdependencies_tailwindcss_vite",
-      "community": 4,
-      "norm_label": "@tailwindcss/vite"
+      "community": 2,
+      "norm_label": "@tailwindcss/vite",
+      "id": "package_devdependencies_tailwindcss_vite"
     },
     {
       "label": "@tailwindcss/vite",
@@ -235,9 +235,9 @@
       "source_file": "package.json",
       "source_location": "L19",
       "_origin": "ast",
-      "id": "tailwindcss_vite",
-      "community": 4,
-      "norm_label": "@tailwindcss/vite"
+      "community": 2,
+      "norm_label": "@tailwindcss/vite",
+      "id": "tailwindcss_vite"
     },
     {
       "label": "@types/react",
@@ -245,9 +245,9 @@
       "source_file": "package.json",
       "source_location": "L20",
       "_origin": "ast",
-      "id": "package_devdependencies_types_react",
-      "community": 4,
-      "norm_label": "@types/react"
+      "community": 2,
+      "norm_label": "@types/react",
+      "id": "package_devdependencies_types_react"
     },
     {
       "label": "@types/react",
@@ -255,9 +255,9 @@
       "source_file": "package.json",
       "source_location": "L20",
       "_origin": "ast",
-      "id": "types_react",
-      "community": 4,
-      "norm_label": "@types/react"
+      "community": 2,
+      "norm_label": "@types/react",
+      "id": "types_react"
     },
     {
       "label": "@types/react-dom",
@@ -265,9 +265,9 @@
       "source_file": "package.json",
       "source_location": "L21",
       "_origin": "ast",
-      "id": "package_devdependencies_types_react_dom",
-      "community": 4,
-      "norm_label": "@types/react-dom"
+      "community": 2,
+      "norm_label": "@types/react-dom",
+      "id": "package_devdependencies_types_react_dom"
     },
     {
       "label": "@types/react-dom",
@@ -275,9 +275,9 @@
       "source_file": "package.json",
       "source_location": "L21",
       "_origin": "ast",
-      "id": "types_react_dom",
-      "community": 4,
-      "norm_label": "@types/react-dom"
+      "community": 2,
+      "norm_label": "@types/react-dom",
+      "id": "types_react_dom"
     },
     {
       "label": "@vitejs/plugin-react",
@@ -285,9 +285,9 @@
       "source_file": "package.json",
       "source_location": "L22",
       "_origin": "ast",
-      "id": "package_devdependencies_vitejs_plugin_react",
-      "community": 4,
-      "norm_label": "@vitejs/plugin-react"
+      "community": 2,
+      "norm_label": "@vitejs/plugin-react",
+      "id": "package_devdependencies_vitejs_plugin_react"
     },
     {
       "label": "@vitejs/plugin-react",
@@ -295,9 +295,9 @@
       "source_file": "package.json",
       "source_location": "L22",
       "_origin": "ast",
-      "id": "vitejs_plugin_react",
-      "community": 4,
-      "norm_label": "@vitejs/plugin-react"
+      "community": 2,
+      "norm_label": "@vitejs/plugin-react",
+      "id": "vitejs_plugin_react"
     },
     {
       "label": "tailwindcss",
@@ -305,9 +305,9 @@
       "source_file": "package.json",
       "source_location": "L23",
       "_origin": "ast",
-      "id": "package_devdependencies_tailwindcss",
-      "community": 4,
-      "norm_label": "tailwindcss"
+      "community": 2,
+      "norm_label": "tailwindcss",
+      "id": "package_devdependencies_tailwindcss"
     },
     {
       "label": "tailwindcss",
@@ -315,9 +315,9 @@
       "source_file": "package.json",
       "source_location": "L23",
       "_origin": "ast",
-      "id": "tailwindcss",
-      "community": 4,
-      "norm_label": "tailwindcss"
+      "community": 2,
+      "norm_label": "tailwindcss",
+      "id": "tailwindcss"
     },
     {
       "label": "typescript",
@@ -325,9 +325,9 @@
       "source_file": "package.json",
       "source_location": "L24",
       "_origin": "ast",
-      "id": "package_devdependencies_typescript",
-      "community": 4,
-      "norm_label": "typescript"
+      "community": 2,
+      "norm_label": "typescript",
+      "id": "package_devdependencies_typescript"
     },
     {
       "label": "typescript",
@@ -335,9 +335,9 @@
       "source_file": "package.json",
       "source_location": "L24",
       "_origin": "ast",
-      "id": "typescript",
-      "community": 4,
-      "norm_label": "typescript"
+      "community": 2,
+      "norm_label": "typescript",
+      "id": "typescript"
     },
     {
       "label": "vite",
@@ -345,9 +345,9 @@
       "source_file": "package.json",
       "source_location": "L25",
       "_origin": "ast",
-      "id": "package_devdependencies_vite",
-      "community": 4,
-      "norm_label": "vite"
+      "community": 2,
+      "norm_label": "vite",
+      "id": "package_devdependencies_vite"
     },
     {
       "label": "vite",
@@ -355,9 +355,9 @@
       "source_file": "package.json",
       "source_location": "L25",
       "_origin": "ast",
-      "id": "vite",
-      "community": 4,
-      "norm_label": "vite"
+      "community": 2,
+      "norm_label": "vite",
+      "id": "vite"
     },
     {
       "label": "private",
@@ -365,9 +365,9 @@
       "source_file": "package.json",
       "source_location": "L27",
       "_origin": "ast",
-      "id": "package_private",
-      "community": 5,
-      "norm_label": "private"
+      "community": 6,
+      "norm_label": "private",
+      "id": "package_private"
     },
     {
       "label": "App.tsx",
@@ -375,9 +375,9 @@
       "source_file": "src/app/App.tsx",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "src_app_app",
-      "community": 1,
-      "norm_label": "app.tsx"
+      "community": 3,
+      "norm_label": "app.tsx",
+      "id": "src_app_app"
     },
     {
       "label": "App()",
@@ -385,9 +385,9 @@
       "source_file": "src/app/App.tsx",
       "source_location": "L5",
       "_origin": "ast",
-      "id": "src_app_app_app",
-      "community": 1,
-      "norm_label": "app()"
+      "community": 3,
+      "norm_label": "app()",
+      "id": "src_app_app_app"
     },
     {
       "label": "providers.tsx",
@@ -395,9 +395,9 @@
       "source_file": "src/app/providers.tsx",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "src_app_providers",
-      "community": 1,
-      "norm_label": "providers.tsx"
+      "community": 3,
+      "norm_label": "providers.tsx",
+      "id": "src_app_providers"
     },
     {
       "label": "queryClient",
@@ -405,9 +405,9 @@
       "source_file": "src/app/providers.tsx",
       "source_location": "L5",
       "_origin": "ast",
-      "id": "src_app_providers_queryclient",
-      "community": 1,
-      "norm_label": "queryclient"
+      "community": 3,
+      "norm_label": "queryclient",
+      "id": "src_app_providers_queryclient"
     },
     {
       "label": "Providers()",
@@ -415,9 +415,9 @@
       "source_file": "src/app/providers.tsx",
       "source_location": "L11",
       "_origin": "ast",
-      "id": "src_app_providers_providers",
-      "community": 1,
-      "norm_label": "providers()"
+      "community": 3,
+      "norm_label": "providers()",
+      "id": "src_app_providers_providers"
     },
     {
       "label": "router.tsx",
@@ -425,9 +425,9 @@
       "source_file": "src/app/router.tsx",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "src_app_router",
-      "community": 1,
-      "norm_label": "router.tsx"
+      "community": 5,
+      "norm_label": "router.tsx",
+      "id": "src_app_router"
     },
     {
       "label": "RequireAuth()",
@@ -435,9 +435,9 @@
       "source_file": "src/app/router.tsx",
       "source_location": "L6",
       "_origin": "ast",
-      "id": "src_app_router_requireauth",
-      "community": 3,
-      "norm_label": "requireauth()"
+      "community": 5,
+      "norm_label": "requireauth()",
+      "id": "src_app_router_requireauth"
     },
     {
       "label": "router",
@@ -445,9 +445,9 @@
       "source_file": "src/app/router.tsx",
       "source_location": "L13",
       "_origin": "ast",
-      "id": "src_app_router_router",
-      "community": 1,
-      "norm_label": "router"
+      "community": 3,
+      "norm_label": "router",
+      "id": "src_app_router_router"
     },
     {
       "label": "useLogin.ts",
@@ -455,9 +455,9 @@
       "source_file": "src/features/auth/api/useLogin.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "src_features_auth_api_uselogin",
-      "community": 3,
-      "norm_label": "uselogin.ts"
+      "community": 4,
+      "norm_label": "uselogin.ts",
+      "id": "src_features_auth_api_uselogin"
     },
     {
       "label": "login()",
@@ -465,9 +465,9 @@
       "source_file": "src/features/auth/api/useLogin.ts",
       "source_location": "L7",
       "_origin": "ast",
-      "id": "src_features_auth_api_uselogin_login",
-      "community": 3,
-      "norm_label": "login()"
+      "community": 4,
+      "norm_label": "login()",
+      "id": "src_features_auth_api_uselogin_login"
     },
     {
       "label": "useLogin()",
@@ -475,69 +475,9 @@
       "source_file": "src/features/auth/api/useLogin.ts",
       "source_location": "L21",
       "_origin": "ast",
-      "id": "src_features_auth_api_uselogin_uselogin",
-      "community": 3,
-      "norm_label": "uselogin()"
-    },
-    {
-      "label": "LoginForm.tsx",
-      "file_type": "code",
-      "source_file": "src/features/auth/components/LoginForm.tsx",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "src_features_auth_components_loginform",
-      "community": 7,
-      "norm_label": "loginform.tsx"
-    },
-    {
-      "label": "LoginForm()",
-      "file_type": "code",
-      "source_file": "src/features/auth/components/LoginForm.tsx",
-      "source_location": "L7",
-      "_origin": "ast",
-      "id": "src_features_auth_components_loginform_loginform",
-      "community": 1,
-      "norm_label": "loginform()"
-    },
-    {
-      "label": "LoginPage.tsx",
-      "file_type": "code",
-      "source_file": "src/features/auth/pages/LoginPage.tsx",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "src_features_auth_pages_loginpage",
-      "community": 1,
-      "norm_label": "loginpage.tsx"
-    },
-    {
-      "label": "LoginPage()",
-      "file_type": "code",
-      "source_file": "src/features/auth/pages/LoginPage.tsx",
-      "source_location": "L5",
-      "_origin": "ast",
-      "id": "src_features_auth_pages_loginpage_loginpage",
-      "community": 1,
-      "norm_label": "loginpage()"
-    },
-    {
-      "label": "RoomsPage.tsx",
-      "file_type": "code",
-      "source_file": "src/features/rooms/pages/RoomsPage.tsx",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "src_features_rooms_pages_roomspage",
-      "community": 1,
-      "norm_label": "roomspage.tsx"
-    },
-    {
-      "label": "RoomsPage()",
-      "file_type": "code",
-      "source_file": "src/features/rooms/pages/RoomsPage.tsx",
-      "source_location": "L3",
-      "_origin": "ast",
-      "id": "src_features_rooms_pages_roomspage_roomspage",
-      "community": 1,
-      "norm_label": "roomspage()"
+      "community": 4,
+      "norm_label": "uselogin()",
+      "id": "src_features_auth_api_uselogin_uselogin"
     },
     {
       "label": "main.tsx",
@@ -545,9 +485,9 @@
       "source_file": "src/main.tsx",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "src_main",
-      "community": 1,
-      "norm_label": "main.tsx"
+      "community": 3,
+      "norm_label": "main.tsx",
+      "id": "src_main"
     },
     {
       "label": "client.ts",
@@ -555,9 +495,9 @@
       "source_file": "src/shared/api/client.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "src_shared_api_client",
-      "community": 3,
-      "norm_label": "client.ts"
+      "community": 4,
+      "norm_label": "client.ts",
+      "id": "src_shared_api_client"
     },
     {
       "label": "ApiError",
@@ -565,9 +505,9 @@
       "source_file": "src/shared/api/client.ts",
       "source_location": "L6",
       "_origin": "ast",
-      "id": "src_shared_api_client_apierror",
-      "community": 3,
-      "norm_label": "apierror"
+      "community": 4,
+      "norm_label": "apierror",
+      "id": "src_shared_api_client_apierror"
     },
     {
       "label": ".constructor()",
@@ -575,9 +515,9 @@
       "source_file": "src/shared/api/client.ts",
       "source_location": "L11",
       "_origin": "ast",
-      "id": "src_shared_api_client_apierror_constructor",
-      "community": 3,
-      "norm_label": ".constructor()"
+      "community": 4,
+      "norm_label": ".constructor()",
+      "id": "src_shared_api_client_apierror_constructor"
     },
     {
       "label": "ApiResponse",
@@ -585,9 +525,9 @@
       "source_file": "src/shared/api/client.ts",
       "source_location": "L22",
       "_origin": "ast",
-      "id": "src_shared_api_client_apiresponse",
-      "community": 3,
-      "norm_label": "apiresponse"
+      "community": 4,
+      "norm_label": "apiresponse",
+      "id": "src_shared_api_client_apiresponse"
     },
     {
       "label": "apiFetch()",
@@ -595,9 +535,9 @@
       "source_file": "src/shared/api/client.ts",
       "source_location": "L27",
       "_origin": "ast",
-      "id": "src_shared_api_client_apifetch",
-      "community": 3,
-      "norm_label": "apifetch()"
+      "community": 5,
+      "norm_label": "apifetch()",
+      "id": "src_shared_api_client_apifetch"
     },
     {
       "label": "types.ts",
@@ -605,9 +545,9 @@
       "source_file": "src/shared/api/types.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "src_shared_api_types",
-      "community": 3,
-      "norm_label": "types.ts"
+      "community": 4,
+      "norm_label": "types.ts",
+      "id": "src_shared_api_types"
     },
     {
       "label": "ResponseDTO",
@@ -615,9 +555,9 @@
       "source_file": "src/shared/api/types.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "src_shared_api_types_responsedto",
-      "community": 3,
-      "norm_label": "responsedto"
+      "community": 4,
+      "norm_label": "responsedto",
+      "id": "src_shared_api_types_responsedto"
     },
     {
       "label": "LoginDTO",
@@ -625,9 +565,9 @@
       "source_file": "src/shared/api/types.ts",
       "source_location": "L9",
       "_origin": "ast",
-      "id": "src_shared_api_types_logindto",
-      "community": 3,
-      "norm_label": "logindto"
+      "community": 4,
+      "norm_label": "logindto",
+      "id": "src_shared_api_types_logindto"
     },
     {
       "label": "ValidationErrors",
@@ -635,89 +575,9 @@
       "source_file": "src/shared/api/types.ts",
       "source_location": "L14",
       "_origin": "ast",
-      "id": "src_shared_api_types_validationerrors",
-      "community": 3,
-      "norm_label": "validationerrors"
-    },
-    {
-      "label": "Button.tsx",
-      "file_type": "code",
-      "source_file": "src/shared/components/Button.tsx",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "src_shared_components_button",
-      "community": 7,
-      "norm_label": "button.tsx"
-    },
-    {
-      "label": "ButtonProps",
-      "file_type": "code",
-      "source_file": "src/shared/components/Button.tsx",
-      "source_location": "L3",
-      "_origin": "ast",
-      "id": "src_shared_components_button_buttonprops",
-      "community": 7,
-      "norm_label": "buttonprops"
-    },
-    {
-      "label": "Button()",
-      "file_type": "code",
-      "source_file": "src/shared/components/Button.tsx",
-      "source_location": "L7",
-      "_origin": "ast",
-      "id": "src_shared_components_button_button",
-      "community": 7,
-      "norm_label": "button()"
-    },
-    {
-      "label": "Input.tsx",
-      "file_type": "code",
-      "source_file": "src/shared/components/Input.tsx",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "src_shared_components_input",
-      "community": 7,
-      "norm_label": "input.tsx"
-    },
-    {
-      "label": "InputProps",
-      "file_type": "code",
-      "source_file": "src/shared/components/Input.tsx",
-      "source_location": "L3",
-      "_origin": "ast",
-      "id": "src_shared_components_input_inputprops",
-      "community": 7,
-      "norm_label": "inputprops"
-    },
-    {
-      "label": "Input()",
-      "file_type": "code",
-      "source_file": "src/shared/components/Input.tsx",
-      "source_location": "L8",
-      "_origin": "ast",
-      "id": "src_shared_components_input_input",
-      "community": 7,
-      "norm_label": "input()"
-    },
-    {
-      "label": "ThemeToggle.tsx",
-      "file_type": "code",
-      "source_file": "src/shared/components/ThemeToggle.tsx",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "src_shared_components_themetoggle",
-      "community": 1,
-      "norm_label": "themetoggle.tsx"
-    },
-    {
-      "label": "ThemeToggle()",
-      "file_type": "code",
-      "source_file": "src/shared/components/ThemeToggle.tsx",
-      "source_location": "L3",
-      "_origin": "ast",
-      "id": "src_shared_components_themetoggle_themetoggle",
-      "community": 1,
-      "norm_label": "themetoggle()"
+      "community": 4,
+      "norm_label": "validationerrors",
+      "id": "src_shared_api_types_validationerrors"
     },
     {
       "label": "auth.ts",
@@ -725,9 +585,9 @@
       "source_file": "src/shared/lib/auth.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "src_shared_lib_auth",
-      "community": 3,
-      "norm_label": "auth.ts"
+      "community": 4,
+      "norm_label": "auth.ts",
+      "id": "src_shared_lib_auth"
     },
     {
       "label": "getToken()",
@@ -735,9 +595,9 @@
       "source_file": "src/shared/lib/auth.ts",
       "source_location": "L3",
       "_origin": "ast",
-      "id": "src_shared_lib_auth_gettoken",
-      "community": 3,
-      "norm_label": "gettoken()"
+      "community": 5,
+      "norm_label": "gettoken()",
+      "id": "src_shared_lib_auth_gettoken"
     },
     {
       "label": "setToken()",
@@ -745,9 +605,9 @@
       "source_file": "src/shared/lib/auth.ts",
       "source_location": "L7",
       "_origin": "ast",
-      "id": "src_shared_lib_auth_settoken",
-      "community": 3,
-      "norm_label": "settoken()"
+      "community": 4,
+      "norm_label": "settoken()",
+      "id": "src_shared_lib_auth_settoken"
     },
     {
       "label": "clearToken()",
@@ -755,9 +615,9 @@
       "source_file": "src/shared/lib/auth.ts",
       "source_location": "L11",
       "_origin": "ast",
-      "id": "src_shared_lib_auth_cleartoken",
-      "community": 3,
-      "norm_label": "cleartoken()"
+      "community": 4,
+      "norm_label": "cleartoken()",
+      "id": "src_shared_lib_auth_cleartoken"
     },
     {
       "label": "theme.tsx",
@@ -765,9 +625,9 @@
       "source_file": "src/shared/lib/theme.tsx",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "src_shared_lib_theme",
-      "community": 1,
-      "norm_label": "theme.tsx"
+      "community": 3,
+      "norm_label": "theme.tsx",
+      "id": "src_shared_lib_theme"
     },
     {
       "label": "Theme",
@@ -775,9 +635,9 @@
       "source_file": "src/shared/lib/theme.tsx",
       "source_location": "L10",
       "_origin": "ast",
-      "id": "src_shared_lib_theme_theme",
-      "community": 1,
-      "norm_label": "theme"
+      "community": 3,
+      "norm_label": "theme",
+      "id": "src_shared_lib_theme_theme"
     },
     {
       "label": "ThemeContextValue",
@@ -785,9 +645,9 @@
       "source_file": "src/shared/lib/theme.tsx",
       "source_location": "L14",
       "_origin": "ast",
-      "id": "src_shared_lib_theme_themecontextvalue",
-      "community": 1,
-      "norm_label": "themecontextvalue"
+      "community": 3,
+      "norm_label": "themecontextvalue",
+      "id": "src_shared_lib_theme_themecontextvalue"
     },
     {
       "label": "ThemeContext",
@@ -795,9 +655,9 @@
       "source_file": "src/shared/lib/theme.tsx",
       "source_location": "L19",
       "_origin": "ast",
-      "id": "src_shared_lib_theme_themecontext",
-      "community": 1,
-      "norm_label": "themecontext"
+      "community": 3,
+      "norm_label": "themecontext",
+      "id": "src_shared_lib_theme_themecontext"
     },
     {
       "label": "readInitialTheme()",
@@ -805,9 +665,9 @@
       "source_file": "src/shared/lib/theme.tsx",
       "source_location": "L21",
       "_origin": "ast",
-      "id": "src_shared_lib_theme_readinitialtheme",
-      "community": 1,
-      "norm_label": "readinitialtheme()"
+      "community": 3,
+      "norm_label": "readinitialtheme()",
+      "id": "src_shared_lib_theme_readinitialtheme"
     },
     {
       "label": "ThemeProvider()",
@@ -815,9 +675,9 @@
       "source_file": "src/shared/lib/theme.tsx",
       "source_location": "L26",
       "_origin": "ast",
-      "id": "src_shared_lib_theme_themeprovider",
-      "community": 1,
-      "norm_label": "themeprovider()"
+      "community": 3,
+      "norm_label": "themeprovider()",
+      "id": "src_shared_lib_theme_themeprovider"
     },
     {
       "label": "useTheme()",
@@ -825,9 +685,9 @@
       "source_file": "src/shared/lib/theme.tsx",
       "source_location": "L45",
       "_origin": "ast",
-      "id": "src_shared_lib_theme_usetheme",
-      "community": 1,
-      "norm_label": "usetheme()"
+      "community": 3,
+      "norm_label": "usetheme()",
+      "id": "src_shared_lib_theme_usetheme"
     },
     {
       "label": "tsconfig.json",
@@ -835,9 +695,9 @@
       "source_file": "tsconfig.json",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "tsconfig",
       "community": 0,
-      "norm_label": "tsconfig.json"
+      "norm_label": "tsconfig.json",
+      "id": "tsconfig"
     },
     {
       "label": "compilerOptions",
@@ -845,9 +705,9 @@
       "source_file": "tsconfig.json",
       "source_location": "L2",
       "_origin": "ast",
-      "id": "tsconfig_compileroptions",
       "community": 0,
-      "norm_label": "compileroptions"
+      "norm_label": "compileroptions",
+      "id": "tsconfig_compileroptions"
     },
     {
       "label": "target",
@@ -855,9 +715,9 @@
       "source_file": "tsconfig.json",
       "source_location": "L3",
       "_origin": "ast",
-      "id": "tsconfig_compileroptions_target",
       "community": 0,
-      "norm_label": "target"
+      "norm_label": "target",
+      "id": "tsconfig_compileroptions_target"
     },
     {
       "label": "useDefineForClassFields",
@@ -865,9 +725,9 @@
       "source_file": "tsconfig.json",
       "source_location": "L4",
       "_origin": "ast",
-      "id": "tsconfig_compileroptions_usedefineforclassfields",
       "community": 0,
-      "norm_label": "usedefineforclassfields"
+      "norm_label": "usedefineforclassfields",
+      "id": "tsconfig_compileroptions_usedefineforclassfields"
     },
     {
       "label": "lib",
@@ -875,9 +735,9 @@
       "source_file": "tsconfig.json",
       "source_location": "L5",
       "_origin": "ast",
-      "id": "tsconfig_compileroptions_lib",
       "community": 0,
-      "norm_label": "lib"
+      "norm_label": "lib",
+      "id": "tsconfig_compileroptions_lib"
     },
     {
       "label": "ES2022",
@@ -885,9 +745,9 @@
       "source_file": "tsconfig.json",
       "source_location": "L5",
       "_origin": "ast",
-      "id": "ref_es2022",
       "community": 0,
-      "norm_label": "es2022"
+      "norm_label": "es2022",
+      "id": "ref_es2022"
     },
     {
       "label": "DOM",
@@ -895,9 +755,9 @@
       "source_file": "tsconfig.json",
       "source_location": "L5",
       "_origin": "ast",
-      "id": "ref_dom",
       "community": 0,
-      "norm_label": "dom"
+      "norm_label": "dom",
+      "id": "ref_dom"
     },
     {
       "label": "DOM.Iterable",
@@ -905,9 +765,9 @@
       "source_file": "tsconfig.json",
       "source_location": "L5",
       "_origin": "ast",
-      "id": "ref_dom_iterable",
       "community": 0,
-      "norm_label": "dom.iterable"
+      "norm_label": "dom.iterable",
+      "id": "ref_dom_iterable"
     },
     {
       "label": "module",
@@ -915,9 +775,9 @@
       "source_file": "tsconfig.json",
       "source_location": "L6",
       "_origin": "ast",
-      "id": "tsconfig_compileroptions_module",
       "community": 0,
-      "norm_label": "module"
+      "norm_label": "module",
+      "id": "tsconfig_compileroptions_module"
     },
     {
       "label": "moduleResolution",
@@ -925,9 +785,9 @@
       "source_file": "tsconfig.json",
       "source_location": "L7",
       "_origin": "ast",
-      "id": "tsconfig_compileroptions_moduleresolution",
       "community": 0,
-      "norm_label": "moduleresolution"
+      "norm_label": "moduleresolution",
+      "id": "tsconfig_compileroptions_moduleresolution"
     },
     {
       "label": "jsx",
@@ -935,9 +795,9 @@
       "source_file": "tsconfig.json",
       "source_location": "L8",
       "_origin": "ast",
-      "id": "tsconfig_compileroptions_jsx",
       "community": 0,
-      "norm_label": "jsx"
+      "norm_label": "jsx",
+      "id": "tsconfig_compileroptions_jsx"
     },
     {
       "label": "types",
@@ -945,9 +805,9 @@
       "source_file": "tsconfig.json",
       "source_location": "L9",
       "_origin": "ast",
-      "id": "tsconfig_compileroptions_types",
       "community": 0,
-      "norm_label": "types"
+      "norm_label": "types",
+      "id": "tsconfig_compileroptions_types"
     },
     {
       "label": "vite/client",
@@ -955,9 +815,9 @@
       "source_file": "tsconfig.json",
       "source_location": "L9",
       "_origin": "ast",
-      "id": "ref_vite_client",
       "community": 0,
-      "norm_label": "vite/client"
+      "norm_label": "vite/client",
+      "id": "ref_vite_client"
     },
     {
       "label": "strict",
@@ -965,9 +825,9 @@
       "source_file": "tsconfig.json",
       "source_location": "L11",
       "_origin": "ast",
-      "id": "tsconfig_compileroptions_strict",
       "community": 0,
-      "norm_label": "strict"
+      "norm_label": "strict",
+      "id": "tsconfig_compileroptions_strict"
     },
     {
       "label": "noUnusedLocals",
@@ -975,9 +835,9 @@
       "source_file": "tsconfig.json",
       "source_location": "L12",
       "_origin": "ast",
-      "id": "tsconfig_compileroptions_nounusedlocals",
       "community": 0,
-      "norm_label": "nounusedlocals"
+      "norm_label": "nounusedlocals",
+      "id": "tsconfig_compileroptions_nounusedlocals"
     },
     {
       "label": "noUnusedParameters",
@@ -985,9 +845,9 @@
       "source_file": "tsconfig.json",
       "source_location": "L13",
       "_origin": "ast",
-      "id": "tsconfig_compileroptions_nounusedparameters",
       "community": 0,
-      "norm_label": "nounusedparameters"
+      "norm_label": "nounusedparameters",
+      "id": "tsconfig_compileroptions_nounusedparameters"
     },
     {
       "label": "noFallthroughCasesInSwitch",
@@ -995,9 +855,9 @@
       "source_file": "tsconfig.json",
       "source_location": "L14",
       "_origin": "ast",
-      "id": "tsconfig_compileroptions_nofallthroughcasesinswitch",
       "community": 0,
-      "norm_label": "nofallthroughcasesinswitch"
+      "norm_label": "nofallthroughcasesinswitch",
+      "id": "tsconfig_compileroptions_nofallthroughcasesinswitch"
     },
     {
       "label": "forceConsistentCasingInFileNames",
@@ -1005,9 +865,9 @@
       "source_file": "tsconfig.json",
       "source_location": "L15",
       "_origin": "ast",
-      "id": "tsconfig_compileroptions_forceconsistentcasinginfilenames",
       "community": 0,
-      "norm_label": "forceconsistentcasinginfilenames"
+      "norm_label": "forceconsistentcasinginfilenames",
+      "id": "tsconfig_compileroptions_forceconsistentcasinginfilenames"
     },
     {
       "label": "noEmit",
@@ -1015,9 +875,9 @@
       "source_file": "tsconfig.json",
       "source_location": "L17",
       "_origin": "ast",
-      "id": "tsconfig_compileroptions_noemit",
       "community": 0,
-      "norm_label": "noemit"
+      "norm_label": "noemit",
+      "id": "tsconfig_compileroptions_noemit"
     },
     {
       "label": "isolatedModules",
@@ -1025,9 +885,9 @@
       "source_file": "tsconfig.json",
       "source_location": "L18",
       "_origin": "ast",
-      "id": "tsconfig_compileroptions_isolatedmodules",
       "community": 0,
-      "norm_label": "isolatedmodules"
+      "norm_label": "isolatedmodules",
+      "id": "tsconfig_compileroptions_isolatedmodules"
     },
     {
       "label": "skipLibCheck",
@@ -1035,9 +895,9 @@
       "source_file": "tsconfig.json",
       "source_location": "L19",
       "_origin": "ast",
-      "id": "tsconfig_compileroptions_skiplibcheck",
       "community": 0,
-      "norm_label": "skiplibcheck"
+      "norm_label": "skiplibcheck",
+      "id": "tsconfig_compileroptions_skiplibcheck"
     },
     {
       "label": "esModuleInterop",
@@ -1045,9 +905,9 @@
       "source_file": "tsconfig.json",
       "source_location": "L20",
       "_origin": "ast",
-      "id": "tsconfig_compileroptions_esmoduleinterop",
       "community": 0,
-      "norm_label": "esmoduleinterop"
+      "norm_label": "esmoduleinterop",
+      "id": "tsconfig_compileroptions_esmoduleinterop"
     },
     {
       "label": "resolveJsonModule",
@@ -1055,9 +915,9 @@
       "source_file": "tsconfig.json",
       "source_location": "L21",
       "_origin": "ast",
-      "id": "tsconfig_compileroptions_resolvejsonmodule",
       "community": 0,
-      "norm_label": "resolvejsonmodule"
+      "norm_label": "resolvejsonmodule",
+      "id": "tsconfig_compileroptions_resolvejsonmodule"
     },
     {
       "label": "include",
@@ -1065,9 +925,9 @@
       "source_file": "tsconfig.json",
       "source_location": "L23",
       "_origin": "ast",
-      "id": "tsconfig_include",
       "community": 0,
-      "norm_label": "include"
+      "norm_label": "include",
+      "id": "tsconfig_include"
     },
     {
       "label": "src",
@@ -1075,9 +935,9 @@
       "source_file": "tsconfig.json",
       "source_location": "L23",
       "_origin": "ast",
-      "id": "ref_src",
       "community": 0,
-      "norm_label": "src"
+      "norm_label": "src",
+      "id": "ref_src"
     },
     {
       "label": "vite.config.ts",
@@ -1085,9 +945,9 @@
       "source_file": "vite.config.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "vite_config",
-      "community": 9,
-      "norm_label": "vite.config.ts"
+      "community": 10,
+      "norm_label": "vite.config.ts",
+      "id": "vite_config"
     },
     {
       "label": "README.md",
@@ -1098,9 +958,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "readme",
-      "community": 2,
-      "norm_label": "readme.md"
+      "community": 1,
+      "norm_label": "readme.md",
+      "id": "readme"
     },
     {
       "label": "docs/login.md",
@@ -1111,9 +971,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "docs_login",
-      "community": 2,
-      "norm_label": "docs/login.md"
+      "community": 1,
+      "norm_label": "docs/login.md",
+      "id": "docs_login"
     },
     {
       "label": "docs/initial_setup.md",
@@ -1124,9 +984,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "docs_initial_setup",
-      "community": 2,
-      "norm_label": "docs/initial_setup.md"
+      "community": 1,
+      "norm_label": "docs/initial_setup.md",
+      "id": "docs_initial_setup"
     },
     {
       "label": "index.html",
@@ -1137,9 +997,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "index_html",
-      "community": 2,
-      "norm_label": "index.html"
+      "community": 1,
+      "norm_label": "index.html",
+      "id": "index_html"
     },
     {
       "label": "Tech Stack (React 19, TypeScript strict, Vite, Tailwind 4, TanStack Query, React Router 7)",
@@ -1150,9 +1010,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "readme_tech_stack",
-      "community": 2,
-      "norm_label": "tech stack (react 19, typescript strict, vite, tailwind 4, tanstack query, react router 7)"
+      "community": 1,
+      "norm_label": "tech stack (react 19, typescript strict, vite, tailwind 4, tanstack query, react router 7)",
+      "id": "readme_tech_stack"
     },
     {
       "label": "Feature Slices Architecture (features/auth, features/rooms, shared, app)",
@@ -1163,9 +1023,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "readme_feature_slices_architecture",
-      "community": 2,
-      "norm_label": "feature slices architecture (features/auth, features/rooms, shared, app)"
+      "community": 1,
+      "norm_label": "feature slices architecture (features/auth, features/rooms, shared, app)",
+      "id": "readme_feature_slices_architecture"
     },
     {
       "label": "Import Boundaries (feature nao importa feature; API via hooks de api/; shared sem regra de negocio)",
@@ -1176,9 +1036,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "readme_import_boundaries",
-      "community": 2,
-      "norm_label": "import boundaries (feature nao importa feature; api via hooks de api/; shared sem regra de negocio)"
+      "community": 1,
+      "norm_label": "import boundaries (feature nao importa feature; api via hooks de api/; shared sem regra de negocio)",
+      "id": "readme_import_boundaries"
     },
     {
       "label": "Backend API rpg-hxh (Spring Boot)",
@@ -1189,9 +1049,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "readme_backend_rpg_hxh",
-      "community": 2,
-      "norm_label": "backend api rpg-hxh (spring boot)"
+      "community": 1,
+      "norm_label": "backend api rpg-hxh (spring boot)",
+      "id": "readme_backend_rpg_hxh"
     },
     {
       "label": "Login Feature (POST /login, JWT from Authorization header, per-field validation errors)",
@@ -1202,9 +1062,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "readme_login_feature",
-      "community": 2,
-      "norm_label": "login feature (post /login, jwt from authorization header, per-field validation errors)"
+      "community": 1,
+      "norm_label": "login feature (post /login, jwt from authorization header, per-field validation errors)",
+      "id": "readme_login_feature"
     },
     {
       "label": "npm run gen:api (generate TS types from backend OpenAPI)",
@@ -1215,9 +1075,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "readme_gen_api_script",
-      "community": 2,
-      "norm_label": "npm run gen:api (generate ts types from backend openapi)"
+      "community": 1,
+      "norm_label": "npm run gen:api (generate ts types from backend openapi)",
+      "id": "readme_gen_api_script"
     },
     {
       "label": "Login Flow (LoginPage -> LoginForm -> useLogin -> apiFetch POST /login -> setToken -> navigate /rooms)",
@@ -1228,9 +1088,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "docs_login_login_flow",
-      "community": 2,
-      "norm_label": "login flow (loginpage -> loginform -> uselogin -> apifetch post /login -> settoken -> navigate /rooms)"
+      "community": 1,
+      "norm_label": "login flow (loginpage -> loginform -> uselogin -> apifetch post /login -> settoken -> navigate /rooms)",
+      "id": "docs_login_login_flow"
     },
     {
       "label": "JWT read from Authorization response header (exposed via CORS)",
@@ -1241,9 +1101,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "docs_login_jwt_authorization_header",
-      "community": 2,
-      "norm_label": "jwt read from authorization response header (exposed via cors)"
+      "community": 1,
+      "norm_label": "jwt read from authorization response header (exposed via cors)",
+      "id": "docs_login_jwt_authorization_header"
     },
     {
       "label": "Token in localStorage ('rpg-hxh:token' via getToken/setToken/clearToken)",
@@ -1255,9 +1115,9 @@
       "author": null,
       "contributor": null,
       "rationale": "Simple and sufficient for current stage; XSS is the accepted trade-off, to be revisited in an ADR when refresh tokens arrive",
-      "id": "docs_login_localstorage_token",
-      "community": 2,
-      "norm_label": "token in localstorage ('rpg-hxh:token' via gettoken/settoken/cleartoken)"
+      "community": 1,
+      "norm_label": "token in localstorage ('rpg-hxh:token' via gettoken/settoken/cleartoken)",
+      "id": "docs_login_localstorage_token"
     },
     {
       "label": "ResponseDTO envelope contract (apiFetch unwraps ResponseDTO, throws ApiError; VALIDATION_ERROR per-field, BUSINESS_ERROR 401)",
@@ -1268,9 +1128,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "docs_login_response_dto_envelope",
-      "community": 2,
-      "norm_label": "responsedto envelope contract (apifetch unwraps responsedto, throws apierror; validation_error per-field, business_error 401)"
+      "community": 1,
+      "norm_label": "responsedto envelope contract (apifetch unwraps responsedto, throws apierror; validation_error per-field, business_error 401)",
+      "id": "docs_login_response_dto_envelope"
     },
     {
       "label": "Theme System (ThemeProvider + useTheme, dark class on html, localStorage persistence, dark default)",
@@ -1282,9 +1142,9 @@
       "author": null,
       "contributor": null,
       "rationale": "Dark default reinforces the 'Godspeed' visual identity: Killua's electric blue aura with yellow eye accent, via custom nen-* and spark-* Tailwind palette",
-      "id": "docs_login_theme_system",
-      "community": 2,
-      "norm_label": "theme system (themeprovider + usetheme, dark class on html, localstorage persistence, dark default)"
+      "community": 1,
+      "norm_label": "theme system (themeprovider + usetheme, dark class on html, localstorage persistence, dark default)",
+      "id": "docs_login_theme_system"
     },
     {
       "label": "Protected Route (/rooms requires token via RequireAuth; / redirects to /login)",
@@ -1295,9 +1155,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "docs_login_protected_route",
-      "community": 2,
-      "norm_label": "protected route (/rooms requires token via requireauth; / redirects to /login)"
+      "community": 1,
+      "norm_label": "protected route (/rooms requires token via requireauth; / redirects to /login)",
+      "id": "docs_login_protected_route"
     },
     {
       "label": "Pending Work (register screen, gen:api replacing manual types, Vitest + Testing Library + MSW tests)",
@@ -1308,9 +1168,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "docs_login_pending_work",
-      "community": 2,
-      "norm_label": "pending work (register screen, gen:api replacing manual types, vitest + testing library + msw tests)"
+      "community": 1,
+      "norm_label": "pending work (register screen, gen:api replacing manual types, vitest + testing library + msw tests)",
+      "id": "docs_login_pending_work"
     },
     {
       "label": "CORS Requirement (backend FRONTEND_ORIGIN=http://localhost:5173, SecurityConfig exposes Authorization header)",
@@ -1322,9 +1182,9 @@
       "author": null,
       "contributor": null,
       "rationale": "Without FRONTEND_ORIGIN configured, the browser blocks cross-origin calls and the frontend cannot read the JWT from the Authorization response header",
-      "id": "docs_initial_setup_cors_frontend_origin",
-      "community": 2,
-      "norm_label": "cors requirement (backend frontend_origin=http://localhost:5173, securityconfig exposes authorization header)"
+      "community": 1,
+      "norm_label": "cors requirement (backend frontend_origin=http://localhost:5173, securityconfig exposes authorization header)",
+      "id": "docs_initial_setup_cors_frontend_origin"
     },
     {
       "label": "VITE_API_URL env var (base URL of rpg-hxh API, default http://localhost:8080; only VITE_ prefixed vars exposed)",
@@ -1335,9 +1195,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "docs_initial_setup_vite_api_url",
-      "community": 2,
-      "norm_label": "vite_api_url env var (base url of rpg-hxh api, default http://localhost:8080; only vite_ prefixed vars exposed)"
+      "community": 1,
+      "norm_label": "vite_api_url env var (base url of rpg-hxh api, default http://localhost:8080; only vite_ prefixed vars exposed)",
+      "id": "docs_initial_setup_vite_api_url"
     },
     {
       "label": "html.dark default in index.html (pt-BR, Portal Hunter title, lightning favicon)",
@@ -1348,9 +1208,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "index_dark_class_default",
-      "community": 2,
-      "norm_label": "html.dark default in index.html (pt-br, portal hunter title, lightning favicon)"
+      "community": 1,
+      "norm_label": "html.dark default in index.html (pt-br, portal hunter title, lightning favicon)",
+      "id": "index_dark_class_default"
     },
     {
       "label": "Killua Godspeed Art Asset",
@@ -1361,9 +1221,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "src_assets_killua_godspeed_image",
-      "community": 8,
-      "norm_label": "killua godspeed art asset"
+      "community": 9,
+      "norm_label": "killua godspeed art asset",
+      "id": "src_assets_killua_godspeed_image"
     },
     {
       "label": "Killua Zoldyck (Character)",
@@ -1374,9 +1234,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "src_assets_killua_godspeed_killua_zoldyck",
-      "community": 8,
-      "norm_label": "killua zoldyck (character)"
+      "community": 9,
+      "norm_label": "killua zoldyck (character)",
+      "id": "src_assets_killua_godspeed_killua_zoldyck"
     },
     {
       "label": "Godspeed (Nen Ability)",
@@ -1387,9 +1247,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "src_assets_killua_godspeed_godspeed_nen_ability",
-      "community": 8,
-      "norm_label": "godspeed (nen ability)"
+      "community": 9,
+      "norm_label": "godspeed (nen ability)",
+      "id": "src_assets_killua_godspeed_godspeed_nen_ability"
     },
     {
       "label": "Hunter x Hunter Visual Theme",
@@ -1400,9 +1260,9 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "src_assets_killua_godspeed_hxh_theme",
-      "community": 8,
-      "norm_label": "hunter x hunter visual theme"
+      "community": 9,
+      "norm_label": "hunter x hunter visual theme",
+      "id": "src_assets_killua_godspeed_hxh_theme"
     },
     {
       "label": "Login Page Side Panel",
@@ -1413,9 +1273,169 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "id": "src_assets_killua_godspeed_login_side_panel",
+      "community": 9,
+      "norm_label": "login page side panel",
+      "id": "src_assets_killua_godspeed_login_side_panel"
+    },
+    {
+      "label": "LoginForm.tsx",
+      "file_type": "code",
+      "source_file": "src/features/auth/components/LoginForm.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_features_auth_components_loginform",
       "community": 8,
-      "norm_label": "login page side panel"
+      "norm_label": "loginform.tsx"
+    },
+    {
+      "label": "LoginForm()",
+      "file_type": "code",
+      "source_file": "src/features/auth/components/LoginForm.tsx",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "src_features_auth_components_loginform_loginform",
+      "community": 5,
+      "norm_label": "loginform()"
+    },
+    {
+      "label": "LoginPage.tsx",
+      "file_type": "code",
+      "source_file": "src/features/auth/pages/LoginPage.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_features_auth_pages_loginpage",
+      "community": 5,
+      "norm_label": "loginpage.tsx"
+    },
+    {
+      "label": "LoginPage()",
+      "file_type": "code",
+      "source_file": "src/features/auth/pages/LoginPage.tsx",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "src_features_auth_pages_loginpage_loginpage",
+      "community": 5,
+      "norm_label": "loginpage()"
+    },
+    {
+      "label": "RoomsPage.tsx",
+      "file_type": "code",
+      "source_file": "src/features/rooms/pages/RoomsPage.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_features_rooms_pages_roomspage",
+      "community": 5,
+      "norm_label": "roomspage.tsx"
+    },
+    {
+      "label": "RoomsPage()",
+      "file_type": "code",
+      "source_file": "src/features/rooms/pages/RoomsPage.tsx",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "src_features_rooms_pages_roomspage_roomspage",
+      "community": 5,
+      "norm_label": "roomspage()"
+    },
+    {
+      "label": "Button.tsx",
+      "file_type": "code",
+      "source_file": "src/shared/components/Button.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_shared_components_button",
+      "community": 8,
+      "norm_label": "button.tsx"
+    },
+    {
+      "label": "ButtonProps",
+      "file_type": "code",
+      "source_file": "src/shared/components/Button.tsx",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "src_shared_components_button_buttonprops",
+      "community": 8,
+      "norm_label": "buttonprops"
+    },
+    {
+      "label": "Button()",
+      "file_type": "code",
+      "source_file": "src/shared/components/Button.tsx",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "src_shared_components_button_button",
+      "community": 8,
+      "norm_label": "button()"
+    },
+    {
+      "label": "Input.tsx",
+      "file_type": "code",
+      "source_file": "src/shared/components/Input.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_shared_components_input",
+      "community": 8,
+      "norm_label": "input.tsx"
+    },
+    {
+      "label": "InputProps",
+      "file_type": "code",
+      "source_file": "src/shared/components/Input.tsx",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "src_shared_components_input_inputprops",
+      "community": 8,
+      "norm_label": "inputprops"
+    },
+    {
+      "label": "Input()",
+      "file_type": "code",
+      "source_file": "src/shared/components/Input.tsx",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "src_shared_components_input_input",
+      "community": 8,
+      "norm_label": "input()"
+    },
+    {
+      "label": "ThemeToggle.tsx",
+      "file_type": "code",
+      "source_file": "src/shared/components/ThemeToggle.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_shared_components_themetoggle",
+      "community": 5,
+      "norm_label": "themetoggle.tsx"
+    },
+    {
+      "label": "SunIcon()",
+      "file_type": "code",
+      "source_file": "src/shared/components/ThemeToggle.tsx",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "src_shared_components_themetoggle_sunicon",
+      "community": 5,
+      "norm_label": "sunicon()"
+    },
+    {
+      "label": "MoonIcon()",
+      "file_type": "code",
+      "source_file": "src/shared/components/ThemeToggle.tsx",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "src_shared_components_themetoggle_moonicon",
+      "community": 5,
+      "norm_label": "moonicon()"
+    },
+    {
+      "label": "ThemeToggle()",
+      "file_type": "code",
+      "source_file": "src/shared/components/ThemeToggle.tsx",
+      "source_location": "L20",
+      "_origin": "ast",
+      "id": "src_shared_components_themetoggle_themetoggle",
+      "community": 5,
+      "norm_label": "themetoggle()"
     }
   ],
   "links": [
@@ -1426,9 +1446,9 @@
       "source_location": "L12",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package",
-      "target": "package_dependencies",
-      "confidence_score": 1.0
+      "target": "package_dependencies"
     },
     {
       "relation": "contains",
@@ -1437,9 +1457,9 @@
       "source_location": "L4",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package",
-      "target": "package_description",
-      "confidence_score": 1.0
+      "target": "package_description"
     },
     {
       "relation": "contains",
@@ -1448,9 +1468,9 @@
       "source_location": "L18",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package",
-      "target": "package_devdependencies",
-      "confidence_score": 1.0
+      "target": "package_devdependencies"
     },
     {
       "relation": "contains",
@@ -1459,9 +1479,9 @@
       "source_location": "L2",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package",
-      "target": "package_name",
-      "confidence_score": 1.0
+      "target": "package_name"
     },
     {
       "relation": "contains",
@@ -1470,9 +1490,9 @@
       "source_location": "L27",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package",
-      "target": "package_private",
-      "confidence_score": 1.0
+      "target": "package_private"
     },
     {
       "relation": "contains",
@@ -1481,9 +1501,9 @@
       "source_location": "L6",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package",
-      "target": "package_scripts",
-      "confidence_score": 1.0
+      "target": "package_scripts"
     },
     {
       "relation": "contains",
@@ -1492,9 +1512,9 @@
       "source_location": "L5",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package",
-      "target": "package_type",
-      "confidence_score": 1.0
+      "target": "package_type"
     },
     {
       "relation": "contains",
@@ -1503,9 +1523,9 @@
       "source_location": "L3",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package",
-      "target": "package_version",
-      "confidence_score": 1.0
+      "target": "package_version"
     },
     {
       "relation": "contains",
@@ -1514,9 +1534,9 @@
       "source_location": "L8",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_scripts",
-      "target": "package_scripts_build",
-      "confidence_score": 1.0
+      "target": "package_scripts_build"
     },
     {
       "relation": "contains",
@@ -1525,9 +1545,9 @@
       "source_location": "L7",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_scripts",
-      "target": "package_scripts_dev",
-      "confidence_score": 1.0
+      "target": "package_scripts_dev"
     },
     {
       "relation": "contains",
@@ -1536,9 +1556,9 @@
       "source_location": "L10",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_scripts",
-      "target": "package_scripts_gen_api",
-      "confidence_score": 1.0
+      "target": "package_scripts_gen_api"
     },
     {
       "relation": "contains",
@@ -1547,9 +1567,9 @@
       "source_location": "L9",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_scripts",
-      "target": "package_scripts_preview",
-      "confidence_score": 1.0
+      "target": "package_scripts_preview"
     },
     {
       "relation": "contains",
@@ -1558,9 +1578,9 @@
       "source_location": "L14",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_dependencies",
-      "target": "package_dependencies_react",
-      "confidence_score": 1.0
+      "target": "package_dependencies_react"
     },
     {
       "relation": "contains",
@@ -1569,9 +1589,9 @@
       "source_location": "L15",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_dependencies",
-      "target": "package_dependencies_react_dom",
-      "confidence_score": 1.0
+      "target": "package_dependencies_react_dom"
     },
     {
       "relation": "contains",
@@ -1580,9 +1600,9 @@
       "source_location": "L16",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_dependencies",
-      "target": "package_dependencies_react_router_dom",
-      "confidence_score": 1.0
+      "target": "package_dependencies_react_router_dom"
     },
     {
       "relation": "contains",
@@ -1591,9 +1611,9 @@
       "source_location": "L13",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_dependencies",
-      "target": "package_dependencies_tanstack_react_query",
-      "confidence_score": 1.0
+      "target": "package_dependencies_tanstack_react_query"
     },
     {
       "relation": "imports",
@@ -1603,9 +1623,9 @@
       "weight": 1.0,
       "context": "import",
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_dependencies_tanstack_react_query",
-      "target": "tanstack_react_query",
-      "confidence_score": 1.0
+      "target": "tanstack_react_query"
     },
     {
       "relation": "imports",
@@ -1615,9 +1635,9 @@
       "weight": 1.0,
       "context": "import",
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_dependencies_react",
-      "target": "react",
-      "confidence_score": 1.0
+      "target": "react"
     },
     {
       "relation": "imports",
@@ -1627,9 +1647,9 @@
       "weight": 1.0,
       "context": "import",
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_dependencies_react_dom",
-      "target": "react_dom",
-      "confidence_score": 1.0
+      "target": "react_dom"
     },
     {
       "relation": "imports",
@@ -1639,9 +1659,9 @@
       "weight": 1.0,
       "context": "import",
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_dependencies_react_router_dom",
-      "target": "react_router_dom",
-      "confidence_score": 1.0
+      "target": "react_router_dom"
     },
     {
       "relation": "contains",
@@ -1650,9 +1670,9 @@
       "source_location": "L23",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_devdependencies",
-      "target": "package_devdependencies_tailwindcss",
-      "confidence_score": 1.0
+      "target": "package_devdependencies_tailwindcss"
     },
     {
       "relation": "contains",
@@ -1661,9 +1681,9 @@
       "source_location": "L19",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_devdependencies",
-      "target": "package_devdependencies_tailwindcss_vite",
-      "confidence_score": 1.0
+      "target": "package_devdependencies_tailwindcss_vite"
     },
     {
       "relation": "contains",
@@ -1672,9 +1692,9 @@
       "source_location": "L20",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_devdependencies",
-      "target": "package_devdependencies_types_react",
-      "confidence_score": 1.0
+      "target": "package_devdependencies_types_react"
     },
     {
       "relation": "contains",
@@ -1683,9 +1703,9 @@
       "source_location": "L21",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_devdependencies",
-      "target": "package_devdependencies_types_react_dom",
-      "confidence_score": 1.0
+      "target": "package_devdependencies_types_react_dom"
     },
     {
       "relation": "contains",
@@ -1694,9 +1714,9 @@
       "source_location": "L24",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_devdependencies",
-      "target": "package_devdependencies_typescript",
-      "confidence_score": 1.0
+      "target": "package_devdependencies_typescript"
     },
     {
       "relation": "contains",
@@ -1705,9 +1725,9 @@
       "source_location": "L25",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_devdependencies",
-      "target": "package_devdependencies_vite",
-      "confidence_score": 1.0
+      "target": "package_devdependencies_vite"
     },
     {
       "relation": "contains",
@@ -1716,9 +1736,9 @@
       "source_location": "L22",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_devdependencies",
-      "target": "package_devdependencies_vitejs_plugin_react",
-      "confidence_score": 1.0
+      "target": "package_devdependencies_vitejs_plugin_react"
     },
     {
       "relation": "imports",
@@ -1728,9 +1748,9 @@
       "weight": 1.0,
       "context": "import",
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_devdependencies_tailwindcss_vite",
-      "target": "tailwindcss_vite",
-      "confidence_score": 1.0
+      "target": "tailwindcss_vite"
     },
     {
       "relation": "imports",
@@ -1740,9 +1760,9 @@
       "weight": 1.0,
       "context": "import",
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_devdependencies_types_react",
-      "target": "types_react",
-      "confidence_score": 1.0
+      "target": "types_react"
     },
     {
       "relation": "imports",
@@ -1752,9 +1772,9 @@
       "weight": 1.0,
       "context": "import",
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_devdependencies_types_react_dom",
-      "target": "types_react_dom",
-      "confidence_score": 1.0
+      "target": "types_react_dom"
     },
     {
       "relation": "imports",
@@ -1764,9 +1784,9 @@
       "weight": 1.0,
       "context": "import",
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_devdependencies_vitejs_plugin_react",
-      "target": "vitejs_plugin_react",
-      "confidence_score": 1.0
+      "target": "vitejs_plugin_react"
     },
     {
       "relation": "imports",
@@ -1776,9 +1796,9 @@
       "weight": 1.0,
       "context": "import",
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_devdependencies_tailwindcss",
-      "target": "tailwindcss",
-      "confidence_score": 1.0
+      "target": "tailwindcss"
     },
     {
       "relation": "imports",
@@ -1788,9 +1808,9 @@
       "weight": 1.0,
       "context": "import",
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_devdependencies_typescript",
-      "target": "typescript",
-      "confidence_score": 1.0
+      "target": "typescript"
     },
     {
       "relation": "imports",
@@ -1800,9 +1820,9 @@
       "weight": 1.0,
       "context": "import",
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "package_devdependencies_vite",
-      "target": "vite",
-      "confidence_score": 1.0
+      "target": "vite"
     },
     {
       "relation": "contains",
@@ -1811,9 +1831,9 @@
       "source_location": "L5",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_app_app",
-      "target": "src_app_app_app",
-      "confidence_score": 1.0
+      "target": "src_app_app_app"
     },
     {
       "relation": "imports_from",
@@ -1823,9 +1843,9 @@
       "source_location": "L2",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_app_app",
-      "target": "src_app_providers",
-      "confidence_score": 1.0
+      "target": "src_app_providers"
     },
     {
       "relation": "imports",
@@ -1835,9 +1855,9 @@
       "source_location": "L2",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_app_app",
-      "target": "src_app_providers_providers",
-      "confidence_score": 1.0
+      "target": "src_app_providers_providers"
     },
     {
       "relation": "imports_from",
@@ -1847,9 +1867,9 @@
       "source_location": "L3",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_app_app",
-      "target": "src_app_router",
-      "confidence_score": 1.0
+      "target": "src_app_router"
     },
     {
       "relation": "imports",
@@ -1859,9 +1879,9 @@
       "source_location": "L3",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_app_app",
-      "target": "src_app_router_router",
-      "confidence_score": 1.0
+      "target": "src_app_router_router"
     },
     {
       "relation": "imports_from",
@@ -1871,9 +1891,9 @@
       "source_location": "L3",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_main",
-      "target": "src_app_app",
-      "confidence_score": 1.0
+      "target": "src_app_app"
     },
     {
       "relation": "imports",
@@ -1883,9 +1903,9 @@
       "source_location": "L3",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_main",
-      "target": "src_app_app_app",
-      "confidence_score": 1.0
+      "target": "src_app_app_app"
     },
     {
       "relation": "contains",
@@ -1894,9 +1914,9 @@
       "source_location": "L11",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_app_providers",
-      "target": "src_app_providers_providers",
-      "confidence_score": 1.0
+      "target": "src_app_providers_providers"
     },
     {
       "relation": "contains",
@@ -1905,9 +1925,9 @@
       "source_location": "L5",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_app_providers",
-      "target": "src_app_providers_queryclient",
-      "confidence_score": 1.0
+      "target": "src_app_providers_queryclient"
     },
     {
       "relation": "imports_from",
@@ -1917,9 +1937,9 @@
       "source_location": "L3",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_app_providers",
-      "target": "src_shared_lib_theme",
-      "confidence_score": 1.0
+      "target": "src_shared_lib_theme"
     },
     {
       "relation": "imports",
@@ -1929,9 +1949,9 @@
       "source_location": "L3",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_app_providers",
-      "target": "src_shared_lib_theme_themeprovider",
-      "confidence_score": 1.0
+      "target": "src_shared_lib_theme_themeprovider"
     },
     {
       "relation": "contains",
@@ -1940,9 +1960,9 @@
       "source_location": "L6",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_app_router",
-      "target": "src_app_router_requireauth",
-      "confidence_score": 1.0
+      "target": "src_app_router_requireauth"
     },
     {
       "relation": "contains",
@@ -1951,9 +1971,9 @@
       "source_location": "L13",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_app_router",
-      "target": "src_app_router_router",
-      "confidence_score": 1.0
+      "target": "src_app_router_router"
     },
     {
       "relation": "imports_from",
@@ -1963,9 +1983,9 @@
       "source_location": "L2",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_app_router",
-      "target": "src_features_auth_pages_loginpage",
-      "confidence_score": 1.0
+      "target": "src_features_auth_pages_loginpage"
     },
     {
       "relation": "imports",
@@ -1975,9 +1995,9 @@
       "source_location": "L2",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_app_router",
-      "target": "src_features_auth_pages_loginpage_loginpage",
-      "confidence_score": 1.0
+      "target": "src_features_auth_pages_loginpage_loginpage"
     },
     {
       "relation": "imports_from",
@@ -1987,9 +2007,9 @@
       "source_location": "L3",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_app_router",
-      "target": "src_features_rooms_pages_roomspage",
-      "confidence_score": 1.0
+      "target": "src_features_rooms_pages_roomspage"
     },
     {
       "relation": "imports",
@@ -1999,9 +2019,9 @@
       "source_location": "L3",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_app_router",
-      "target": "src_features_rooms_pages_roomspage_roomspage",
-      "confidence_score": 1.0
+      "target": "src_features_rooms_pages_roomspage_roomspage"
     },
     {
       "relation": "imports_from",
@@ -2011,9 +2031,9 @@
       "source_location": "L4",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_app_router",
-      "target": "src_shared_lib_auth",
-      "confidence_score": 1.0
+      "target": "src_shared_lib_auth"
     },
     {
       "relation": "imports",
@@ -2023,9 +2043,9 @@
       "source_location": "L4",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_app_router",
-      "target": "src_shared_lib_auth_gettoken",
-      "confidence_score": 1.0
+      "target": "src_shared_lib_auth_gettoken"
     },
     {
       "relation": "calls",
@@ -2035,9 +2055,9 @@
       "source_location": "L7",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_app_router_requireauth",
-      "target": "src_shared_lib_auth_gettoken",
-      "confidence_score": 1.0
+      "target": "src_shared_lib_auth_gettoken"
     },
     {
       "relation": "contains",
@@ -2046,9 +2066,9 @@
       "source_location": "L7",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_features_auth_api_uselogin",
-      "target": "src_features_auth_api_uselogin_login",
-      "confidence_score": 1.0
+      "target": "src_features_auth_api_uselogin_login"
     },
     {
       "relation": "contains",
@@ -2057,9 +2077,9 @@
       "source_location": "L21",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_features_auth_api_uselogin",
-      "target": "src_features_auth_api_uselogin_uselogin",
-      "confidence_score": 1.0
+      "target": "src_features_auth_api_uselogin_uselogin"
     },
     {
       "relation": "imports_from",
@@ -2069,9 +2089,9 @@
       "source_location": "L3",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_features_auth_api_uselogin",
-      "target": "src_shared_api_client",
-      "confidence_score": 1.0
+      "target": "src_shared_api_client"
     },
     {
       "relation": "imports",
@@ -2081,9 +2101,9 @@
       "source_location": "L3",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_features_auth_api_uselogin",
-      "target": "src_shared_api_client_apifetch",
-      "confidence_score": 1.0
+      "target": "src_shared_api_client_apifetch"
     },
     {
       "relation": "imports_from",
@@ -2093,9 +2113,9 @@
       "source_location": "L5",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_features_auth_api_uselogin",
-      "target": "src_shared_api_types",
-      "confidence_score": 1.0
+      "target": "src_shared_api_types"
     },
     {
       "relation": "imports",
@@ -2105,9 +2125,9 @@
       "source_location": "L5",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_features_auth_api_uselogin",
-      "target": "src_shared_api_types_logindto",
-      "confidence_score": 1.0
+      "target": "src_shared_api_types_logindto"
     },
     {
       "relation": "imports_from",
@@ -2117,9 +2137,9 @@
       "source_location": "L4",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_features_auth_api_uselogin",
-      "target": "src_shared_lib_auth",
-      "confidence_score": 1.0
+      "target": "src_shared_lib_auth"
     },
     {
       "relation": "imports",
@@ -2129,21 +2149,9 @@
       "source_location": "L4",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_features_auth_api_uselogin",
-      "target": "src_shared_lib_auth_settoken",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/features/auth/components/LoginForm.tsx",
-      "source_location": "L5",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_features_auth_components_loginform",
-      "target": "src_features_auth_api_uselogin",
-      "confidence_score": 1.0
+      "target": "src_shared_lib_auth_settoken"
     },
     {
       "relation": "indirect_call",
@@ -2153,9 +2161,9 @@
       "source_location": "L25",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 0.5,
       "source": "src_features_auth_api_uselogin_uselogin",
-      "target": "src_features_auth_api_uselogin_login",
-      "confidence_score": 0.5
+      "target": "src_features_auth_api_uselogin_login"
     },
     {
       "relation": "calls",
@@ -2170,216 +2178,15 @@
       "target": "src_shared_lib_auth_settoken"
     },
     {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/features/auth/components/LoginForm.tsx",
-      "source_location": "L5",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_features_auth_components_loginform",
-      "target": "src_features_auth_api_uselogin_uselogin",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "src/features/auth/components/LoginForm.tsx",
-      "source_location": "L10",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_features_auth_components_loginform_loginform",
-      "target": "src_features_auth_api_uselogin_uselogin"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/features/auth/components/LoginForm.tsx",
-      "source_location": "L7",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_features_auth_components_loginform",
-      "target": "src_features_auth_components_loginform_loginform",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/features/auth/components/LoginForm.tsx",
-      "source_location": "L2",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_features_auth_components_loginform",
-      "target": "src_shared_api_client",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/features/auth/components/LoginForm.tsx",
-      "source_location": "L2",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_features_auth_components_loginform",
-      "target": "src_shared_api_client_apierror",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/features/auth/components/LoginForm.tsx",
-      "source_location": "L3",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_features_auth_components_loginform",
-      "target": "src_shared_components_button",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/features/auth/components/LoginForm.tsx",
-      "source_location": "L3",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_features_auth_components_loginform",
-      "target": "src_shared_components_button_button",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/features/auth/components/LoginForm.tsx",
-      "source_location": "L4",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_features_auth_components_loginform",
-      "target": "src_shared_components_input",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/features/auth/components/LoginForm.tsx",
-      "source_location": "L4",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_features_auth_components_loginform",
-      "target": "src_shared_components_input_input",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/features/auth/pages/LoginPage.tsx",
-      "source_location": "L3",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_features_auth_pages_loginpage",
-      "target": "src_features_auth_components_loginform",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/features/auth/pages/LoginPage.tsx",
-      "source_location": "L3",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_features_auth_pages_loginpage",
-      "target": "src_features_auth_components_loginform_loginform",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/features/auth/pages/LoginPage.tsx",
-      "source_location": "L5",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_features_auth_pages_loginpage",
-      "target": "src_features_auth_pages_loginpage_loginpage",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/features/auth/pages/LoginPage.tsx",
-      "source_location": "L2",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_features_auth_pages_loginpage",
-      "target": "src_shared_components_themetoggle",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/features/auth/pages/LoginPage.tsx",
-      "source_location": "L2",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_features_auth_pages_loginpage",
-      "target": "src_shared_components_themetoggle_themetoggle",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/features/rooms/pages/RoomsPage.tsx",
-      "source_location": "L3",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_features_rooms_pages_roomspage",
-      "target": "src_features_rooms_pages_roomspage_roomspage",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/features/rooms/pages/RoomsPage.tsx",
-      "source_location": "L1",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_features_rooms_pages_roomspage",
-      "target": "src_shared_components_themetoggle",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/features/rooms/pages/RoomsPage.tsx",
-      "source_location": "L1",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_features_rooms_pages_roomspage",
-      "target": "src_shared_components_themetoggle_themetoggle",
-      "confidence_score": 1.0
-    },
-    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/shared/api/client.ts",
       "source_location": "L6",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_shared_api_client",
-      "target": "src_shared_api_client_apierror",
-      "confidence_score": 1.0
+      "target": "src_shared_api_client_apierror"
     },
     {
       "relation": "contains",
@@ -2388,9 +2195,9 @@
       "source_location": "L27",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_shared_api_client",
-      "target": "src_shared_api_client_apifetch",
-      "confidence_score": 1.0
+      "target": "src_shared_api_client_apifetch"
     },
     {
       "relation": "contains",
@@ -2399,9 +2206,9 @@
       "source_location": "L22",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_shared_api_client",
-      "target": "src_shared_api_client_apiresponse",
-      "confidence_score": 1.0
+      "target": "src_shared_api_client_apiresponse"
     },
     {
       "relation": "imports_from",
@@ -2411,9 +2218,9 @@
       "source_location": "L2",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_shared_api_client",
-      "target": "src_shared_api_types",
-      "confidence_score": 1.0
+      "target": "src_shared_api_types"
     },
     {
       "relation": "imports",
@@ -2423,9 +2230,9 @@
       "source_location": "L2",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_shared_api_client",
-      "target": "src_shared_api_types_responsedto",
-      "confidence_score": 1.0
+      "target": "src_shared_api_types_responsedto"
     },
     {
       "relation": "imports",
@@ -2435,9 +2242,9 @@
       "source_location": "L2",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_shared_api_client",
-      "target": "src_shared_api_types_validationerrors",
-      "confidence_score": 1.0
+      "target": "src_shared_api_types_validationerrors"
     },
     {
       "relation": "imports_from",
@@ -2447,9 +2254,9 @@
       "source_location": "L1",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_shared_api_client",
-      "target": "src_shared_lib_auth",
-      "confidence_score": 1.0
+      "target": "src_shared_lib_auth"
     },
     {
       "relation": "imports",
@@ -2459,9 +2266,9 @@
       "source_location": "L1",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_shared_api_client",
-      "target": "src_shared_lib_auth_gettoken",
-      "confidence_score": 1.0
+      "target": "src_shared_lib_auth_gettoken"
     },
     {
       "relation": "method",
@@ -2470,9 +2277,9 @@
       "source_location": "L11",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_shared_api_client_apierror",
-      "target": "src_shared_api_client_apierror_constructor",
-      "confidence_score": 1.0
+      "target": "src_shared_api_client_apierror_constructor"
     },
     {
       "relation": "references",
@@ -2482,9 +2289,9 @@
       "source_location": "L9",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_shared_api_client_apierror",
-      "target": "src_shared_api_types_validationerrors",
-      "confidence_score": 1.0
+      "target": "src_shared_api_types_validationerrors"
     },
     {
       "relation": "references",
@@ -2494,9 +2301,9 @@
       "source_location": "L11",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_shared_api_client_apierror_constructor",
-      "target": "src_shared_api_types_responsedto",
-      "confidence_score": 1.0
+      "target": "src_shared_api_types_responsedto"
     },
     {
       "relation": "references",
@@ -2506,9 +2313,9 @@
       "source_location": "L23",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_shared_api_client_apiresponse",
-      "target": "src_shared_api_types_responsedto",
-      "confidence_score": 1.0
+      "target": "src_shared_api_types_responsedto"
     },
     {
       "relation": "calls",
@@ -2529,9 +2336,9 @@
       "source_location": "L9",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_shared_api_types",
-      "target": "src_shared_api_types_logindto",
-      "confidence_score": 1.0
+      "target": "src_shared_api_types_logindto"
     },
     {
       "relation": "contains",
@@ -2540,9 +2347,9 @@
       "source_location": "L1",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_shared_api_types",
-      "target": "src_shared_api_types_responsedto",
-      "confidence_score": 1.0
+      "target": "src_shared_api_types_responsedto"
     },
     {
       "relation": "contains",
@@ -2551,100 +2358,9 @@
       "source_location": "L14",
       "weight": 1.0,
       "_origin": "ast",
-      "source": "src_shared_api_types",
-      "target": "src_shared_api_types_validationerrors",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/shared/components/Button.tsx",
-      "source_location": "L7",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_shared_components_button",
-      "target": "src_shared_components_button_button",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/shared/components/Button.tsx",
-      "source_location": "L3",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_shared_components_button",
-      "target": "src_shared_components_button_buttonprops",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/shared/components/Input.tsx",
-      "source_location": "L8",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_shared_components_input",
-      "target": "src_shared_components_input_input",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/shared/components/Input.tsx",
-      "source_location": "L3",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_shared_components_input",
-      "target": "src_shared_components_input_inputprops",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/shared/components/ThemeToggle.tsx",
-      "source_location": "L3",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_shared_components_themetoggle",
-      "target": "src_shared_components_themetoggle_themetoggle",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/shared/components/ThemeToggle.tsx",
-      "source_location": "L1",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_shared_components_themetoggle",
-      "target": "src_shared_lib_theme",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/shared/components/ThemeToggle.tsx",
-      "source_location": "L1",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_shared_components_themetoggle",
-      "target": "src_shared_lib_theme_usetheme",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "src/shared/components/ThemeToggle.tsx",
-      "source_location": "L4",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_shared_components_themetoggle_themetoggle",
-      "target": "src_shared_lib_theme_usetheme"
+      "source": "src_shared_api_types",
+      "target": "src_shared_api_types_validationerrors"
     },
     {
       "relation": "contains",
@@ -2653,9 +2369,9 @@
       "source_location": "L11",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_shared_lib_auth",
-      "target": "src_shared_lib_auth_cleartoken",
-      "confidence_score": 1.0
+      "target": "src_shared_lib_auth_cleartoken"
     },
     {
       "relation": "contains",
@@ -2664,9 +2380,9 @@
       "source_location": "L3",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_shared_lib_auth",
-      "target": "src_shared_lib_auth_gettoken",
-      "confidence_score": 1.0
+      "target": "src_shared_lib_auth_gettoken"
     },
     {
       "relation": "contains",
@@ -2675,9 +2391,9 @@
       "source_location": "L7",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_shared_lib_auth",
-      "target": "src_shared_lib_auth_settoken",
-      "confidence_score": 1.0
+      "target": "src_shared_lib_auth_settoken"
     },
     {
       "relation": "contains",
@@ -2686,9 +2402,9 @@
       "source_location": "L21",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_shared_lib_theme",
-      "target": "src_shared_lib_theme_readinitialtheme",
-      "confidence_score": 1.0
+      "target": "src_shared_lib_theme_readinitialtheme"
     },
     {
       "relation": "contains",
@@ -2697,9 +2413,9 @@
       "source_location": "L10",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_shared_lib_theme",
-      "target": "src_shared_lib_theme_theme",
-      "confidence_score": 1.0
+      "target": "src_shared_lib_theme_theme"
     },
     {
       "relation": "contains",
@@ -2708,9 +2424,9 @@
       "source_location": "L19",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_shared_lib_theme",
-      "target": "src_shared_lib_theme_themecontext",
-      "confidence_score": 1.0
+      "target": "src_shared_lib_theme_themecontext"
     },
     {
       "relation": "contains",
@@ -2719,9 +2435,9 @@
       "source_location": "L14",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_shared_lib_theme",
-      "target": "src_shared_lib_theme_themecontextvalue",
-      "confidence_score": 1.0
+      "target": "src_shared_lib_theme_themecontextvalue"
     },
     {
       "relation": "contains",
@@ -2730,9 +2446,9 @@
       "source_location": "L26",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_shared_lib_theme",
-      "target": "src_shared_lib_theme_themeprovider",
-      "confidence_score": 1.0
+      "target": "src_shared_lib_theme_themeprovider"
     },
     {
       "relation": "contains",
@@ -2741,9 +2457,9 @@
       "source_location": "L45",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_shared_lib_theme",
-      "target": "src_shared_lib_theme_usetheme",
-      "confidence_score": 1.0
+      "target": "src_shared_lib_theme_usetheme"
     },
     {
       "relation": "indirect_call",
@@ -2753,9 +2469,9 @@
       "source_location": "L27",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 0.5,
       "source": "src_shared_lib_theme_themeprovider",
-      "target": "src_shared_lib_theme_readinitialtheme",
-      "confidence_score": 0.5
+      "target": "src_shared_lib_theme_readinitialtheme"
     },
     {
       "relation": "contains",
@@ -2764,9 +2480,9 @@
       "source_location": "L2",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "tsconfig",
-      "target": "tsconfig_compileroptions",
-      "confidence_score": 1.0
+      "target": "tsconfig_compileroptions"
     },
     {
       "relation": "contains",
@@ -2775,9 +2491,9 @@
       "source_location": "L23",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "tsconfig",
-      "target": "tsconfig_include",
-      "confidence_score": 1.0
+      "target": "tsconfig_include"
     },
     {
       "relation": "contains",
@@ -2786,9 +2502,9 @@
       "source_location": "L20",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "tsconfig_compileroptions",
-      "target": "tsconfig_compileroptions_esmoduleinterop",
-      "confidence_score": 1.0
+      "target": "tsconfig_compileroptions_esmoduleinterop"
     },
     {
       "relation": "contains",
@@ -2797,9 +2513,9 @@
       "source_location": "L15",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "tsconfig_compileroptions",
-      "target": "tsconfig_compileroptions_forceconsistentcasinginfilenames",
-      "confidence_score": 1.0
+      "target": "tsconfig_compileroptions_forceconsistentcasinginfilenames"
     },
     {
       "relation": "contains",
@@ -2808,9 +2524,9 @@
       "source_location": "L18",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "tsconfig_compileroptions",
-      "target": "tsconfig_compileroptions_isolatedmodules",
-      "confidence_score": 1.0
+      "target": "tsconfig_compileroptions_isolatedmodules"
     },
     {
       "relation": "contains",
@@ -2819,9 +2535,9 @@
       "source_location": "L8",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "tsconfig_compileroptions",
-      "target": "tsconfig_compileroptions_jsx",
-      "confidence_score": 1.0
+      "target": "tsconfig_compileroptions_jsx"
     },
     {
       "relation": "contains",
@@ -2830,9 +2546,9 @@
       "source_location": "L5",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "tsconfig_compileroptions",
-      "target": "tsconfig_compileroptions_lib",
-      "confidence_score": 1.0
+      "target": "tsconfig_compileroptions_lib"
     },
     {
       "relation": "contains",
@@ -2841,9 +2557,9 @@
       "source_location": "L6",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "tsconfig_compileroptions",
-      "target": "tsconfig_compileroptions_module",
-      "confidence_score": 1.0
+      "target": "tsconfig_compileroptions_module"
     },
     {
       "relation": "contains",
@@ -2852,9 +2568,9 @@
       "source_location": "L7",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "tsconfig_compileroptions",
-      "target": "tsconfig_compileroptions_moduleresolution",
-      "confidence_score": 1.0
+      "target": "tsconfig_compileroptions_moduleresolution"
     },
     {
       "relation": "contains",
@@ -2863,9 +2579,9 @@
       "source_location": "L17",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "tsconfig_compileroptions",
-      "target": "tsconfig_compileroptions_noemit",
-      "confidence_score": 1.0
+      "target": "tsconfig_compileroptions_noemit"
     },
     {
       "relation": "contains",
@@ -2874,9 +2590,9 @@
       "source_location": "L14",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "tsconfig_compileroptions",
-      "target": "tsconfig_compileroptions_nofallthroughcasesinswitch",
-      "confidence_score": 1.0
+      "target": "tsconfig_compileroptions_nofallthroughcasesinswitch"
     },
     {
       "relation": "contains",
@@ -2885,9 +2601,9 @@
       "source_location": "L12",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "tsconfig_compileroptions",
-      "target": "tsconfig_compileroptions_nounusedlocals",
-      "confidence_score": 1.0
+      "target": "tsconfig_compileroptions_nounusedlocals"
     },
     {
       "relation": "contains",
@@ -2896,9 +2612,9 @@
       "source_location": "L13",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "tsconfig_compileroptions",
-      "target": "tsconfig_compileroptions_nounusedparameters",
-      "confidence_score": 1.0
+      "target": "tsconfig_compileroptions_nounusedparameters"
     },
     {
       "relation": "contains",
@@ -2907,9 +2623,9 @@
       "source_location": "L21",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "tsconfig_compileroptions",
-      "target": "tsconfig_compileroptions_resolvejsonmodule",
-      "confidence_score": 1.0
+      "target": "tsconfig_compileroptions_resolvejsonmodule"
     },
     {
       "relation": "contains",
@@ -2918,9 +2634,9 @@
       "source_location": "L19",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "tsconfig_compileroptions",
-      "target": "tsconfig_compileroptions_skiplibcheck",
-      "confidence_score": 1.0
+      "target": "tsconfig_compileroptions_skiplibcheck"
     },
     {
       "relation": "contains",
@@ -2929,9 +2645,9 @@
       "source_location": "L11",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "tsconfig_compileroptions",
-      "target": "tsconfig_compileroptions_strict",
-      "confidence_score": 1.0
+      "target": "tsconfig_compileroptions_strict"
     },
     {
       "relation": "contains",
@@ -2940,9 +2656,9 @@
       "source_location": "L3",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "tsconfig_compileroptions",
-      "target": "tsconfig_compileroptions_target",
-      "confidence_score": 1.0
+      "target": "tsconfig_compileroptions_target"
     },
     {
       "relation": "contains",
@@ -2951,9 +2667,9 @@
       "source_location": "L9",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "tsconfig_compileroptions",
-      "target": "tsconfig_compileroptions_types",
-      "confidence_score": 1.0
+      "target": "tsconfig_compileroptions_types"
     },
     {
       "relation": "contains",
@@ -2962,9 +2678,9 @@
       "source_location": "L4",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "tsconfig_compileroptions",
-      "target": "tsconfig_compileroptions_usedefineforclassfields",
-      "confidence_score": 1.0
+      "target": "tsconfig_compileroptions_usedefineforclassfields"
     },
     {
       "relation": "extends",
@@ -2974,9 +2690,9 @@
       "weight": 1.0,
       "context": "import",
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "tsconfig_compileroptions_lib",
-      "target": "ref_dom",
-      "confidence_score": 1.0
+      "target": "ref_dom"
     },
     {
       "relation": "extends",
@@ -2986,9 +2702,9 @@
       "weight": 1.0,
       "context": "import",
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "tsconfig_compileroptions_lib",
-      "target": "ref_dom_iterable",
-      "confidence_score": 1.0
+      "target": "ref_dom_iterable"
     },
     {
       "relation": "extends",
@@ -2998,9 +2714,9 @@
       "weight": 1.0,
       "context": "import",
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "tsconfig_compileroptions_lib",
-      "target": "ref_es2022",
-      "confidence_score": 1.0
+      "target": "ref_es2022"
     },
     {
       "relation": "extends",
@@ -3010,9 +2726,9 @@
       "weight": 1.0,
       "context": "import",
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "tsconfig_compileroptions_types",
-      "target": "ref_vite_client",
-      "confidence_score": 1.0
+      "target": "ref_vite_client"
     },
     {
       "relation": "extends",
@@ -3022,9 +2738,9 @@
       "weight": 1.0,
       "context": "import",
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "tsconfig_include",
-      "target": "ref_src",
-      "confidence_score": 1.0
+      "target": "ref_src"
     },
     {
       "relation": "cites",
@@ -3395,6 +3111,236 @@
       "weight": 1.0,
       "source": "src_assets_killua_godspeed_killua_zoldyck",
       "target": "src_assets_killua_godspeed_godspeed_nen_ability"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/auth/components/LoginForm.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_features_auth_components_loginform",
+      "target": "src_features_auth_components_loginform_loginform",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/auth/components/LoginForm.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_features_auth_components_loginform",
+      "target": "src_shared_components_button",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/auth/components/LoginForm.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_features_auth_components_loginform",
+      "target": "src_shared_components_button_button",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/auth/components/LoginForm.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_features_auth_components_loginform",
+      "target": "src_shared_components_input",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/auth/components/LoginForm.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_features_auth_components_loginform",
+      "target": "src_shared_components_input_input",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/auth/pages/LoginPage.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_features_auth_pages_loginpage",
+      "target": "src_features_auth_components_loginform",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/auth/pages/LoginPage.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_features_auth_pages_loginpage",
+      "target": "src_features_auth_components_loginform_loginform",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/auth/pages/LoginPage.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_features_auth_pages_loginpage",
+      "target": "src_features_auth_pages_loginpage_loginpage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/auth/pages/LoginPage.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_features_auth_pages_loginpage",
+      "target": "src_shared_components_themetoggle",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/auth/pages/LoginPage.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_features_auth_pages_loginpage",
+      "target": "src_shared_components_themetoggle_themetoggle",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/rooms/pages/RoomsPage.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_features_rooms_pages_roomspage",
+      "target": "src_features_rooms_pages_roomspage_roomspage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/rooms/pages/RoomsPage.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_features_rooms_pages_roomspage",
+      "target": "src_shared_components_themetoggle",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/rooms/pages/RoomsPage.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_features_rooms_pages_roomspage",
+      "target": "src_shared_components_themetoggle_themetoggle",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/components/Button.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_shared_components_button",
+      "target": "src_shared_components_button_button",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/components/Button.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_shared_components_button",
+      "target": "src_shared_components_button_buttonprops",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/components/Input.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_shared_components_input",
+      "target": "src_shared_components_input_input",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/components/Input.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_shared_components_input",
+      "target": "src_shared_components_input_inputprops",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/components/ThemeToggle.tsx",
+      "source_location": "L12",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_shared_components_themetoggle",
+      "target": "src_shared_components_themetoggle_moonicon",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/components/ThemeToggle.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_shared_components_themetoggle",
+      "target": "src_shared_components_themetoggle_sunicon",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/components/ThemeToggle.tsx",
+      "source_location": "L20",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_shared_components_themetoggle",
+      "target": "src_shared_components_themetoggle_themetoggle",
+      "confidence_score": 1.0
     }
   ],
   "hyperedges": [
@@ -3412,5 +3358,5 @@
       "source_file": "docs/login.md"
     }
   ],
-  "built_at_commit": "127398bc27d12dca1deaca384596ec23821c52a4"
+  "built_at_commit": "e78e2091bcd3ad66610a9fd40db67c56c275c475"
 }
