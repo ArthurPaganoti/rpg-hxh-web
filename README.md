@@ -21,7 +21,7 @@ Espelha a filosofia de Functional Slices do backend:
 src/
 ├── features/          # Fatias verticais
 │   ├── auth/          # Login (components/, api/, pages/)
-│   └── rooms/         # Salas (placeholder pos-login)
+│   └── rooms/         # Salas (listagem, criação, cards)
 ├── shared/            # Camada reutilizável
 │   ├── api/           # Client HTTP (JWT + envelope ResponseDTO), tipos da API
 │   ├── components/    # UI burra: Button, Input, ThemeToggle
@@ -59,6 +59,7 @@ npm run dev            # http://localhost:5173
 
 - **Login** — autenticação via `POST /login` da API; JWT lido do header `Authorization` e armazenado localmente; erros de validação exibidos por campo; tema claro/escuro com persistência.
 - **Registro** — criação de conta via `POST /register` com erros por campo vindos da API; redireciona para o login com aviso de sucesso.
+- **Salas** — listagem das salas do usuário (`GET /rooms`) com criação via modal (`POST /rooms`, máximo de jogadores configurável); menu do usuário com logout.
 
 ## 📄 Licença
 
