@@ -9,7 +9,7 @@
       "source_file": "package.json",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 2,
+      "community": 3,
       "norm_label": "package.json",
       "id": "package"
     },
@@ -19,7 +19,7 @@
       "source_file": "package.json",
       "source_location": "L2",
       "_origin": "ast",
-      "community": 2,
+      "community": 3,
       "norm_label": "name",
       "id": "package_name"
     },
@@ -29,7 +29,7 @@
       "source_file": "package.json",
       "source_location": "L3",
       "_origin": "ast",
-      "community": 2,
+      "community": 3,
       "norm_label": "version",
       "id": "package_version"
     },
@@ -39,7 +39,7 @@
       "source_file": "package.json",
       "source_location": "L4",
       "_origin": "ast",
-      "community": 2,
+      "community": 3,
       "norm_label": "description",
       "id": "package_description"
     },
@@ -49,7 +49,7 @@
       "source_file": "package.json",
       "source_location": "L5",
       "_origin": "ast",
-      "community": 2,
+      "community": 3,
       "norm_label": "type",
       "id": "package_type"
     },
@@ -59,7 +59,7 @@
       "source_file": "package.json",
       "source_location": "L6",
       "_origin": "ast",
-      "community": 2,
+      "community": 3,
       "norm_label": "scripts",
       "id": "package_scripts"
     },
@@ -69,7 +69,7 @@
       "source_file": "package.json",
       "source_location": "L7",
       "_origin": "ast",
-      "community": 2,
+      "community": 3,
       "norm_label": "dev",
       "id": "package_scripts_dev"
     },
@@ -79,7 +79,7 @@
       "source_file": "package.json",
       "source_location": "L8",
       "_origin": "ast",
-      "community": 2,
+      "community": 3,
       "norm_label": "build",
       "id": "package_scripts_build"
     },
@@ -89,7 +89,7 @@
       "source_file": "package.json",
       "source_location": "L9",
       "_origin": "ast",
-      "community": 2,
+      "community": 3,
       "norm_label": "preview",
       "id": "package_scripts_preview"
     },
@@ -99,7 +99,7 @@
       "source_file": "package.json",
       "source_location": "L10",
       "_origin": "ast",
-      "community": 2,
+      "community": 3,
       "norm_label": "gen:api",
       "id": "package_scripts_gen_api"
     },
@@ -109,7 +109,7 @@
       "source_file": "package.json",
       "source_location": "L12",
       "_origin": "ast",
-      "community": 2,
+      "community": 3,
       "norm_label": "dependencies",
       "id": "package_dependencies"
     },
@@ -119,7 +119,7 @@
       "source_file": "package.json",
       "source_location": "L13",
       "_origin": "ast",
-      "community": 2,
+      "community": 3,
       "norm_label": "@tanstack/react-query",
       "id": "package_dependencies_tanstack_react_query"
     },
@@ -129,7 +129,7 @@
       "source_file": "package.json",
       "source_location": "L13",
       "_origin": "ast",
-      "community": 2,
+      "community": 3,
       "norm_label": "@tanstack/react-query",
       "id": "tanstack_react_query"
     },
@@ -139,7 +139,7 @@
       "source_file": "package.json",
       "source_location": "L14",
       "_origin": "ast",
-      "community": 2,
+      "community": 3,
       "norm_label": "react",
       "id": "package_dependencies_react"
     },
@@ -149,7 +149,7 @@
       "source_file": "package.json",
       "source_location": "L14",
       "_origin": "ast",
-      "community": 2,
+      "community": 3,
       "norm_label": "react",
       "id": "react"
     },
@@ -159,7 +159,7 @@
       "source_file": "package.json",
       "source_location": "L15",
       "_origin": "ast",
-      "community": 2,
+      "community": 3,
       "norm_label": "react-dom",
       "id": "package_dependencies_react_dom"
     },
@@ -169,7 +169,7 @@
       "source_file": "package.json",
       "source_location": "L15",
       "_origin": "ast",
-      "community": 2,
+      "community": 3,
       "norm_label": "react-dom",
       "id": "react_dom"
     },
@@ -179,7 +179,7 @@
       "source_file": "package.json",
       "source_location": "L16",
       "_origin": "ast",
-      "community": 2,
+      "community": 3,
       "norm_label": "react-router-dom",
       "id": "package_dependencies_react_router_dom"
     },
@@ -189,7 +189,7 @@
       "source_file": "package.json",
       "source_location": "L16",
       "_origin": "ast",
-      "community": 2,
+      "community": 3,
       "norm_label": "react-router-dom",
       "id": "react_router_dom"
     },
@@ -349,7 +349,7 @@
       "source_file": "package.json",
       "source_location": "L27",
       "_origin": "ast",
-      "community": 2,
+      "community": 3,
       "norm_label": "private",
       "id": "package_private"
     },
@@ -359,7 +359,7 @@
       "source_file": "src/app/App.tsx",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 6,
+      "community": 7,
       "norm_label": "app.tsx",
       "id": "src_app_app"
     },
@@ -369,7 +369,7 @@
       "source_file": "src/app/App.tsx",
       "source_location": "L5",
       "_origin": "ast",
-      "community": 6,
+      "community": 7,
       "norm_label": "app()",
       "id": "src_app_app_app"
     },
@@ -379,7 +379,7 @@
       "source_file": "src/app/providers.tsx",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 6,
+      "community": 7,
       "norm_label": "providers.tsx",
       "id": "src_app_providers"
     },
@@ -389,7 +389,7 @@
       "source_file": "src/app/providers.tsx",
       "source_location": "L5",
       "_origin": "ast",
-      "community": 6,
+      "community": 7,
       "norm_label": "queryclient",
       "id": "src_app_providers_queryclient"
     },
@@ -399,7 +399,7 @@
       "source_file": "src/app/providers.tsx",
       "source_location": "L11",
       "_origin": "ast",
-      "community": 6,
+      "community": 7,
       "norm_label": "providers()",
       "id": "src_app_providers_providers"
     },
@@ -439,7 +439,7 @@
       "source_file": "src/main.tsx",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 6,
+      "community": 7,
       "norm_label": "main.tsx",
       "id": "src_main"
     },
@@ -499,7 +499,7 @@
       "source_file": "src/shared/lib/theme.tsx",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 6,
+      "community": 7,
       "norm_label": "theme.tsx",
       "id": "src_shared_lib_theme"
     },
@@ -509,7 +509,7 @@
       "source_file": "src/shared/lib/theme.tsx",
       "source_location": "L10",
       "_origin": "ast",
-      "community": 6,
+      "community": 7,
       "norm_label": "theme",
       "id": "src_shared_lib_theme_theme"
     },
@@ -519,7 +519,7 @@
       "source_file": "src/shared/lib/theme.tsx",
       "source_location": "L14",
       "_origin": "ast",
-      "community": 6,
+      "community": 7,
       "norm_label": "themecontextvalue",
       "id": "src_shared_lib_theme_themecontextvalue"
     },
@@ -529,7 +529,7 @@
       "source_file": "src/shared/lib/theme.tsx",
       "source_location": "L19",
       "_origin": "ast",
-      "community": 6,
+      "community": 7,
       "norm_label": "themecontext",
       "id": "src_shared_lib_theme_themecontext"
     },
@@ -539,7 +539,7 @@
       "source_file": "src/shared/lib/theme.tsx",
       "source_location": "L21",
       "_origin": "ast",
-      "community": 6,
+      "community": 7,
       "norm_label": "readinitialtheme()",
       "id": "src_shared_lib_theme_readinitialtheme"
     },
@@ -549,7 +549,7 @@
       "source_file": "src/shared/lib/theme.tsx",
       "source_location": "L26",
       "_origin": "ast",
-      "community": 6,
+      "community": 7,
       "norm_label": "themeprovider()",
       "id": "src_shared_lib_theme_themeprovider"
     },
@@ -559,7 +559,7 @@
       "source_file": "src/shared/lib/theme.tsx",
       "source_location": "L45",
       "_origin": "ast",
-      "community": 6,
+      "community": 7,
       "norm_label": "usetheme()",
       "id": "src_shared_lib_theme_usetheme"
     },
@@ -819,7 +819,7 @@
       "source_file": "vite.config.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 12,
+      "community": 13,
       "norm_label": "vite.config.ts",
       "id": "vite_config"
     },
@@ -832,7 +832,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 11,
+      "community": 12,
       "norm_label": "docs/initial_setup.md",
       "id": "docs_initial_setup"
     },
@@ -859,7 +859,7 @@
       "author": null,
       "contributor": null,
       "rationale": "Without FRONTEND_ORIGIN configured, the browser blocks cross-origin calls and the frontend cannot read the JWT from the Authorization response header",
-      "community": 11,
+      "community": 12,
       "norm_label": "cors requirement (backend frontend_origin=http://localhost:5173, securityconfig exposes authorization header)",
       "id": "docs_initial_setup_cors_frontend_origin"
     },
@@ -872,7 +872,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 11,
+      "community": 12,
       "norm_label": "vite_api_url env var (base url of rpg-hxh api, default http://localhost:8080; only vite_ prefixed vars exposed)",
       "id": "docs_initial_setup_vite_api_url"
     },
@@ -898,7 +898,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 9,
+      "community": 10,
       "norm_label": "killua godspeed art asset",
       "id": "src_assets_killua_godspeed_image"
     },
@@ -911,7 +911,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 9,
+      "community": 10,
       "norm_label": "killua zoldyck (character)",
       "id": "src_assets_killua_godspeed_killua_zoldyck"
     },
@@ -924,7 +924,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 9,
+      "community": 10,
       "norm_label": "godspeed (nen ability)",
       "id": "src_assets_killua_godspeed_godspeed_nen_ability"
     },
@@ -937,7 +937,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 9,
+      "community": 10,
       "norm_label": "hunter x hunter visual theme",
       "id": "src_assets_killua_godspeed_hxh_theme"
     },
@@ -950,7 +950,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 9,
+      "community": 10,
       "norm_label": "login page side panel",
       "id": "src_assets_killua_godspeed_login_side_panel"
     },
@@ -960,7 +960,7 @@
       "source_file": "src/features/auth/components/LoginForm.tsx",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 7,
+      "community": 8,
       "norm_label": "loginform.tsx",
       "id": "src_features_auth_components_loginform"
     },
@@ -970,7 +970,7 @@
       "source_file": "src/features/auth/components/LoginForm.tsx",
       "source_location": "L7",
       "_origin": "ast",
-      "community": 7,
+      "community": 8,
       "norm_label": "loginform()",
       "id": "src_features_auth_components_loginform_loginform"
     },
@@ -980,7 +980,7 @@
       "source_file": "src/shared/components/ThemeToggle.tsx",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 10,
+      "community": 11,
       "norm_label": "themetoggle.tsx",
       "id": "src_shared_components_themetoggle"
     },
@@ -990,7 +990,7 @@
       "source_file": "src/shared/components/ThemeToggle.tsx",
       "source_location": "L3",
       "_origin": "ast",
-      "community": 10,
+      "community": 11,
       "norm_label": "sunicon()",
       "id": "src_shared_components_themetoggle_sunicon"
     },
@@ -1000,7 +1000,7 @@
       "source_file": "src/shared/components/ThemeToggle.tsx",
       "source_location": "L12",
       "_origin": "ast",
-      "community": 10,
+      "community": 11,
       "norm_label": "moonicon()",
       "id": "src_shared_components_themetoggle_moonicon"
     },
@@ -1010,7 +1010,7 @@
       "source_file": "src/shared/components/ThemeToggle.tsx",
       "source_location": "L20",
       "_origin": "ast",
-      "community": 10,
+      "community": 11,
       "norm_label": "themetoggle()",
       "id": "src_shared_components_themetoggle_themetoggle"
     },
@@ -1020,7 +1020,7 @@
       "source_file": "src/app/router.tsx",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 8,
+      "community": 6,
       "norm_label": "router.tsx",
       "id": "src_app_router"
     },
@@ -1030,7 +1030,7 @@
       "source_file": "src/app/router.tsx",
       "source_location": "L7",
       "_origin": "ast",
-      "community": 8,
+      "community": 6,
       "norm_label": "requireauth()",
       "id": "src_app_router_requireauth"
     },
@@ -1040,7 +1040,7 @@
       "source_file": "src/app/router.tsx",
       "source_location": "L14",
       "_origin": "ast",
-      "community": 8,
+      "community": 7,
       "norm_label": "router",
       "id": "src_app_router_router"
     },
@@ -1050,7 +1050,7 @@
       "source_file": "src/features/auth/api/useRegister.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 7,
+      "community": 6,
       "norm_label": "useregister.ts",
       "id": "src_features_auth_api_useregister"
     },
@@ -1060,7 +1060,7 @@
       "source_file": "src/features/auth/api/useRegister.ts",
       "source_location": "L6",
       "_origin": "ast",
-      "community": 7,
+      "community": 6,
       "norm_label": "register()",
       "id": "src_features_auth_api_useregister_register"
     },
@@ -1070,7 +1070,7 @@
       "source_file": "src/features/auth/api/useRegister.ts",
       "source_location": "L13",
       "_origin": "ast",
-      "community": 7,
+      "community": 6,
       "norm_label": "useregister()",
       "id": "src_features_auth_api_useregister_useregister"
     },
@@ -1080,7 +1080,7 @@
       "source_file": "src/features/auth/components/AuthLayout.tsx",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 8,
+      "community": 6,
       "norm_label": "authlayout.tsx",
       "id": "src_features_auth_components_authlayout"
     },
@@ -1090,7 +1090,7 @@
       "source_file": "src/features/auth/components/AuthLayout.tsx",
       "source_location": "L5",
       "_origin": "ast",
-      "community": 8,
+      "community": 6,
       "norm_label": "authlayoutprops",
       "id": "src_features_auth_components_authlayout_authlayoutprops"
     },
@@ -1100,7 +1100,7 @@
       "source_file": "src/features/auth/components/AuthLayout.tsx",
       "source_location": "L11",
       "_origin": "ast",
-      "community": 8,
+      "community": 6,
       "norm_label": "authlayout()",
       "id": "src_features_auth_components_authlayout_authlayout"
     },
@@ -1110,7 +1110,7 @@
       "source_file": "src/features/auth/components/RegisterForm.tsx",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 7,
+      "community": 6,
       "norm_label": "registerform.tsx",
       "id": "src_features_auth_components_registerform"
     },
@@ -1120,7 +1120,7 @@
       "source_file": "src/features/auth/components/RegisterForm.tsx",
       "source_location": "L7",
       "_origin": "ast",
-      "community": 7,
+      "community": 6,
       "norm_label": "registerform()",
       "id": "src_features_auth_components_registerform_registerform"
     },
@@ -1130,7 +1130,7 @@
       "source_file": "src/features/auth/pages/LoginPage.tsx",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 8,
+      "community": 6,
       "norm_label": "loginpage.tsx",
       "id": "src_features_auth_pages_loginpage"
     },
@@ -1140,7 +1140,7 @@
       "source_file": "src/features/auth/pages/LoginPage.tsx",
       "source_location": "L6",
       "_origin": "ast",
-      "community": 8,
+      "community": 6,
       "norm_label": "loginpage()",
       "id": "src_features_auth_pages_loginpage_loginpage"
     },
@@ -1150,7 +1150,7 @@
       "source_file": "src/features/auth/pages/RegisterPage.tsx",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 8,
+      "community": 6,
       "norm_label": "registerpage.tsx",
       "id": "src_features_auth_pages_registerpage"
     },
@@ -1160,7 +1160,7 @@
       "source_file": "src/features/auth/pages/RegisterPage.tsx",
       "source_location": "L5",
       "_origin": "ast",
-      "community": 8,
+      "community": 6,
       "norm_label": "registerpage()",
       "id": "src_features_auth_pages_registerpage_registerpage"
     },
@@ -1170,7 +1170,7 @@
       "source_file": "src/shared/components/Input.tsx",
       "source_location": "L1",
       "_origin": "ast",
-      "community": 7,
+      "community": 8,
       "norm_label": "input.tsx",
       "id": "src_shared_components_input"
     },
@@ -1180,7 +1180,7 @@
       "source_file": "src/shared/components/Input.tsx",
       "source_location": "L3",
       "_origin": "ast",
-      "community": 7,
+      "community": 8,
       "norm_label": "inputprops",
       "id": "src_shared_components_input_inputprops"
     },
@@ -1190,7 +1190,7 @@
       "source_file": "src/shared/components/Input.tsx",
       "source_location": "L8",
       "_origin": "ast",
-      "community": 7,
+      "community": 8,
       "norm_label": "eyeicon()",
       "id": "src_shared_components_input_eyeicon"
     },
@@ -1200,7 +1200,7 @@
       "source_file": "src/shared/components/Input.tsx",
       "source_location": "L17",
       "_origin": "ast",
-      "community": 7,
+      "community": 8,
       "norm_label": "eyeofficon()",
       "id": "src_shared_components_input_eyeofficon"
     },
@@ -1210,7 +1210,7 @@
       "source_file": "src/shared/components/Input.tsx",
       "source_location": "L28",
       "_origin": "ast",
-      "community": 7,
+      "community": 8,
       "norm_label": "input()",
       "id": "src_shared_components_input_input"
     },
@@ -1415,9 +1415,9 @@
       "source_file": "src/features/rooms/api/useCreateRoom.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "src_features_rooms_api_usecreateroom",
-      "community": 3,
-      "norm_label": "usecreateroom.ts"
+      "community": 2,
+      "norm_label": "usecreateroom.ts",
+      "id": "src_features_rooms_api_usecreateroom"
     },
     {
       "label": "useCreateRoom()",
@@ -1425,9 +1425,9 @@
       "source_file": "src/features/rooms/api/useCreateRoom.ts",
       "source_location": "L5",
       "_origin": "ast",
-      "id": "src_features_rooms_api_usecreateroom_usecreateroom",
-      "community": 3,
-      "norm_label": "usecreateroom()"
+      "community": 2,
+      "norm_label": "usecreateroom()",
+      "id": "src_features_rooms_api_usecreateroom_usecreateroom"
     },
     {
       "label": "useMyRooms.ts",
@@ -1435,9 +1435,9 @@
       "source_file": "src/features/rooms/api/useMyRooms.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "src_features_rooms_api_usemyrooms",
-      "community": 3,
-      "norm_label": "usemyrooms.ts"
+      "community": 2,
+      "norm_label": "usemyrooms.ts",
+      "id": "src_features_rooms_api_usemyrooms"
     },
     {
       "label": "useMyRooms()",
@@ -1445,9 +1445,266 @@
       "source_file": "src/features/rooms/api/useMyRooms.ts",
       "source_location": "L5",
       "_origin": "ast",
-      "id": "src_features_rooms_api_usemyrooms_usemyrooms",
-      "community": 3,
-      "norm_label": "usemyrooms()"
+      "community": 2,
+      "norm_label": "usemyrooms()",
+      "id": "src_features_rooms_api_usemyrooms_usemyrooms"
+    },
+    {
+      "label": "Button.tsx",
+      "file_type": "code",
+      "source_file": "src/shared/components/Button.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 8,
+      "norm_label": "button.tsx",
+      "id": "src_shared_components_button"
+    },
+    {
+      "label": "ButtonProps",
+      "file_type": "code",
+      "source_file": "src/shared/components/Button.tsx",
+      "source_location": "L3",
+      "_origin": "ast",
+      "community": 8,
+      "norm_label": "buttonprops",
+      "id": "src_shared_components_button_buttonprops"
+    },
+    {
+      "label": "Button()",
+      "file_type": "code",
+      "source_file": "src/shared/components/Button.tsx",
+      "source_location": "L7",
+      "_origin": "ast",
+      "community": 8,
+      "norm_label": "button()",
+      "id": "src_shared_components_button_button"
+    },
+    {
+      "label": "UserMenu.tsx",
+      "file_type": "code",
+      "source_file": "src/shared/components/UserMenu.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 4,
+      "norm_label": "usermenu.tsx",
+      "id": "src_shared_components_usermenu"
+    },
+    {
+      "label": "UserMenu()",
+      "file_type": "code",
+      "source_file": "src/shared/components/UserMenu.tsx",
+      "source_location": "L5",
+      "_origin": "ast",
+      "community": 4,
+      "norm_label": "usermenu()",
+      "id": "src_shared_components_usermenu_usermenu"
+    },
+    {
+      "label": "auth.ts",
+      "file_type": "code",
+      "source_file": "src/shared/lib/auth.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 4,
+      "norm_label": "auth.ts",
+      "id": "src_shared_lib_auth"
+    },
+    {
+      "label": "getToken()",
+      "file_type": "code",
+      "source_file": "src/shared/lib/auth.ts",
+      "source_location": "L3",
+      "_origin": "ast",
+      "community": 4,
+      "norm_label": "gettoken()",
+      "id": "src_shared_lib_auth_gettoken"
+    },
+    {
+      "label": "setToken()",
+      "file_type": "code",
+      "source_file": "src/shared/lib/auth.ts",
+      "source_location": "L7",
+      "_origin": "ast",
+      "community": 4,
+      "norm_label": "settoken()",
+      "id": "src_shared_lib_auth_settoken"
+    },
+    {
+      "label": "clearToken()",
+      "file_type": "code",
+      "source_file": "src/shared/lib/auth.ts",
+      "source_location": "L11",
+      "_origin": "ast",
+      "community": 4,
+      "norm_label": "cleartoken()",
+      "id": "src_shared_lib_auth_cleartoken"
+    },
+    {
+      "label": "getUserEmail()",
+      "file_type": "code",
+      "source_file": "src/shared/lib/auth.ts",
+      "source_location": "L15",
+      "_origin": "ast",
+      "community": 4,
+      "norm_label": "getuseremail()",
+      "id": "src_shared_lib_auth_getuseremail"
+    },
+    {
+      "label": "RPG HxH Web Frontend",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 0,
+      "norm_label": "rpg hxh web frontend",
+      "id": "readme_rpg_hxh_web"
+    },
+    {
+      "label": "Tech Stack (React 19, TypeScript strict, Vite, Tailwind 4, TanStack Query, React Router 7)",
+      "file_type": "concept",
+      "source_file": "README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 0,
+      "norm_label": "tech stack (react 19, typescript strict, vite, tailwind 4, tanstack query, react router 7)",
+      "id": "readme_tech_stack"
+    },
+    {
+      "label": "Feature Slices Architecture (src/features, src/shared, src/app)",
+      "file_type": "concept",
+      "source_file": "README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 0,
+      "norm_label": "feature slices architecture (src/features, src/shared, src/app)",
+      "id": "readme_feature_slices_architecture"
+    },
+    {
+      "label": "Auth Feature (Login via POST /login, JWT from Authorization header)",
+      "file_type": "concept",
+      "source_file": "README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 0,
+      "norm_label": "auth feature (login via post /login, jwt from authorization header)",
+      "id": "readme_auth_feature"
+    },
+    {
+      "label": "Register Feature (POST /register with per-field errors, redirect to login)",
+      "file_type": "concept",
+      "source_file": "README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 0,
+      "norm_label": "register feature (post /register with per-field errors, redirect to login)",
+      "id": "readme_register_feature"
+    },
+    {
+      "label": "Rooms Feature (GET /rooms listing, POST /rooms create modal, user menu with logout)",
+      "file_type": "concept",
+      "source_file": "README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 0,
+      "norm_label": "rooms feature (get /rooms listing, post /rooms create modal, user menu with logout)",
+      "id": "readme_rooms_feature"
+    },
+    {
+      "label": "Shared Layer (HTTP client with JWT + ResponseDTO envelope, dumb UI components, auth/theme libs)",
+      "file_type": "concept",
+      "source_file": "README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 0,
+      "norm_label": "shared layer (http client with jwt + responsedto envelope, dumb ui components, auth/theme libs)",
+      "id": "readme_shared_layer"
+    },
+    {
+      "label": "RPG HxH Backend API",
+      "file_type": "concept",
+      "source_file": "README.md",
+      "source_location": null,
+      "source_url": "https://github.com/ArthurPaganoti/rpg-hxh",
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 0,
+      "norm_label": "rpg hxh backend api",
+      "id": "readme_backend_api"
+    },
+    {
+      "label": "gen:api Script (TypeScript types from backend OpenAPI)",
+      "file_type": "concept",
+      "source_file": "README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "community": 0,
+      "norm_label": "gen:api script (typescript types from backend openapi)",
+      "id": "readme_gen_api_script"
+    },
+    {
+      "label": "useDeleteRoom.ts",
+      "file_type": "code",
+      "source_file": "src/features/rooms/api/useDeleteRoom.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_features_rooms_api_usedeleteroom",
+      "community": 2,
+      "norm_label": "usedeleteroom.ts"
+    },
+    {
+      "label": "useDeleteRoom()",
+      "file_type": "code",
+      "source_file": "src/features/rooms/api/useDeleteRoom.ts",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "src_features_rooms_api_usedeleteroom_usedeleteroom",
+      "community": 2,
+      "norm_label": "usedeleteroom()"
+    },
+    {
+      "label": "useUpdateRoom.ts",
+      "file_type": "code",
+      "source_file": "src/features/rooms/api/useUpdateRoom.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_features_rooms_api_useupdateroom",
+      "community": 2,
+      "norm_label": "useupdateroom.ts"
+    },
+    {
+      "label": "useUpdateRoom()",
+      "file_type": "code",
+      "source_file": "src/features/rooms/api/useUpdateRoom.ts",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "src_features_rooms_api_useupdateroom_useupdateroom",
+      "community": 2,
+      "norm_label": "useupdateroom()"
     },
     {
       "label": "CreateRoomDialog.tsx",
@@ -1456,7 +1713,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_features_rooms_components_createroomdialog",
-      "community": 3,
+      "community": 2,
       "norm_label": "createroomdialog.tsx"
     },
     {
@@ -1466,7 +1723,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "src_features_rooms_components_createroomdialog_createroomdialogprops",
-      "community": 3,
+      "community": 2,
       "norm_label": "createroomdialogprops"
     },
     {
@@ -1476,8 +1733,38 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "src_features_rooms_components_createroomdialog_createroomdialog",
-      "community": 3,
+      "community": 2,
       "norm_label": "createroomdialog()"
+    },
+    {
+      "label": "EditRoomDialog.tsx",
+      "file_type": "code",
+      "source_file": "src/features/rooms/components/EditRoomDialog.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "src_features_rooms_components_editroomdialog",
+      "community": 2,
+      "norm_label": "editroomdialog.tsx"
+    },
+    {
+      "label": "EditRoomDialogProps",
+      "file_type": "code",
+      "source_file": "src/features/rooms/components/EditRoomDialog.tsx",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "src_features_rooms_components_editroomdialog_editroomdialogprops",
+      "community": 2,
+      "norm_label": "editroomdialogprops"
+    },
+    {
+      "label": "EditRoomDialog()",
+      "file_type": "code",
+      "source_file": "src/features/rooms/components/EditRoomDialog.tsx",
+      "source_location": "L17",
+      "_origin": "ast",
+      "id": "src_features_rooms_components_editroomdialog_editroomdialog",
+      "community": 2,
+      "norm_label": "editroomdialog()"
     },
     {
       "label": "RoomCard.tsx",
@@ -1486,7 +1773,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_features_rooms_components_roomcard",
-      "community": 3,
+      "community": 2,
       "norm_label": "roomcard.tsx"
     },
     {
@@ -1496,17 +1783,27 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "src_features_rooms_components_roomcard_roomcardprops",
-      "community": 3,
+      "community": 2,
       "norm_label": "roomcardprops"
+    },
+    {
+      "label": "PencilIcon()",
+      "file_type": "code",
+      "source_file": "src/features/rooms/components/RoomCard.tsx",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "src_features_rooms_components_roomcard_pencilicon",
+      "community": 2,
+      "norm_label": "pencilicon()"
     },
     {
       "label": "RoomCard()",
       "file_type": "code",
       "source_file": "src/features/rooms/components/RoomCard.tsx",
-      "source_location": "L7",
+      "source_location": "L16",
       "_origin": "ast",
       "id": "src_features_rooms_components_roomcard_roomcard",
-      "community": 3,
+      "community": 2,
       "norm_label": "roomcard()"
     },
     {
@@ -1516,17 +1813,17 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_features_rooms_pages_roomspage",
-      "community": 3,
+      "community": 2,
       "norm_label": "roomspage.tsx"
     },
     {
       "label": "RoomsPage()",
       "file_type": "code",
       "source_file": "src/features/rooms/pages/RoomsPage.tsx",
-      "source_location": "L9",
+      "source_location": "L11",
       "_origin": "ast",
       "id": "src_features_rooms_pages_roomspage_roomspage",
-      "community": 3,
+      "community": 2,
       "norm_label": "roomspage()"
     },
     {
@@ -1536,7 +1833,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "src_shared_api_types",
-      "community": 3,
+      "community": 2,
       "norm_label": "types.ts"
     },
     {
@@ -1566,7 +1863,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "src_shared_api_types_registerdto",
-      "community": 3,
+      "community": 6,
       "norm_label": "registerdto"
     },
     {
@@ -1576,248 +1873,41 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "src_shared_api_types_roomresponsedto",
-      "community": 3,
+      "community": 2,
       "norm_label": "roomresponsedto"
     },
     {
       "label": "CreateRoomDTO",
       "file_type": "code",
       "source_file": "src/shared/api/types.ts",
-      "source_location": "L30",
+      "source_location": "L31",
       "_origin": "ast",
       "id": "src_shared_api_types_createroomdto",
-      "community": 3,
+      "community": 2,
       "norm_label": "createroomdto"
+    },
+    {
+      "label": "UpdateRoomDTO",
+      "file_type": "code",
+      "source_file": "src/shared/api/types.ts",
+      "source_location": "L36",
+      "_origin": "ast",
+      "id": "src_shared_api_types_updateroomdto",
+      "community": 2,
+      "norm_label": "updateroomdto"
     },
     {
       "label": "ValidationErrors",
       "file_type": "code",
       "source_file": "src/shared/api/types.ts",
-      "source_location": "L35",
+      "source_location": "L41",
       "_origin": "ast",
       "id": "src_shared_api_types_validationerrors",
       "community": 4,
       "norm_label": "validationerrors"
     },
     {
-      "label": "Button.tsx",
-      "file_type": "code",
-      "source_file": "src/shared/components/Button.tsx",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "src_shared_components_button",
-      "community": 3,
-      "norm_label": "button.tsx"
-    },
-    {
-      "label": "ButtonProps",
-      "file_type": "code",
-      "source_file": "src/shared/components/Button.tsx",
-      "source_location": "L3",
-      "_origin": "ast",
-      "id": "src_shared_components_button_buttonprops",
-      "community": 3,
-      "norm_label": "buttonprops"
-    },
-    {
-      "label": "Button()",
-      "file_type": "code",
-      "source_file": "src/shared/components/Button.tsx",
-      "source_location": "L7",
-      "_origin": "ast",
-      "id": "src_shared_components_button_button",
-      "community": 3,
-      "norm_label": "button()"
-    },
-    {
-      "label": "UserMenu.tsx",
-      "file_type": "code",
-      "source_file": "src/shared/components/UserMenu.tsx",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "src_shared_components_usermenu",
-      "community": 4,
-      "norm_label": "usermenu.tsx"
-    },
-    {
-      "label": "UserMenu()",
-      "file_type": "code",
-      "source_file": "src/shared/components/UserMenu.tsx",
-      "source_location": "L5",
-      "_origin": "ast",
-      "id": "src_shared_components_usermenu_usermenu",
-      "community": 4,
-      "norm_label": "usermenu()"
-    },
-    {
-      "label": "auth.ts",
-      "file_type": "code",
-      "source_file": "src/shared/lib/auth.ts",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "src_shared_lib_auth",
-      "community": 4,
-      "norm_label": "auth.ts"
-    },
-    {
-      "label": "getToken()",
-      "file_type": "code",
-      "source_file": "src/shared/lib/auth.ts",
-      "source_location": "L3",
-      "_origin": "ast",
-      "id": "src_shared_lib_auth_gettoken",
-      "community": 4,
-      "norm_label": "gettoken()"
-    },
-    {
-      "label": "setToken()",
-      "file_type": "code",
-      "source_file": "src/shared/lib/auth.ts",
-      "source_location": "L7",
-      "_origin": "ast",
-      "id": "src_shared_lib_auth_settoken",
-      "community": 4,
-      "norm_label": "settoken()"
-    },
-    {
-      "label": "clearToken()",
-      "file_type": "code",
-      "source_file": "src/shared/lib/auth.ts",
-      "source_location": "L11",
-      "_origin": "ast",
-      "id": "src_shared_lib_auth_cleartoken",
-      "community": 4,
-      "norm_label": "cleartoken()"
-    },
-    {
-      "label": "getUserEmail()",
-      "file_type": "code",
-      "source_file": "src/shared/lib/auth.ts",
-      "source_location": "L15",
-      "_origin": "ast",
-      "id": "src_shared_lib_auth_getuseremail",
-      "community": 4,
-      "norm_label": "getuseremail()"
-    },
-    {
-      "label": "RPG HxH Web Frontend",
-      "file_type": "document",
-      "source_file": "README.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "id": "readme_rpg_hxh_web",
-      "community": 0,
-      "norm_label": "rpg hxh web frontend"
-    },
-    {
-      "label": "Tech Stack (React 19, TypeScript strict, Vite, Tailwind 4, TanStack Query, React Router 7)",
-      "file_type": "concept",
-      "source_file": "README.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "id": "readme_tech_stack",
-      "community": 0,
-      "norm_label": "tech stack (react 19, typescript strict, vite, tailwind 4, tanstack query, react router 7)"
-    },
-    {
-      "label": "Feature Slices Architecture (src/features, src/shared, src/app)",
-      "file_type": "concept",
-      "source_file": "README.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "id": "readme_feature_slices_architecture",
-      "community": 0,
-      "norm_label": "feature slices architecture (src/features, src/shared, src/app)"
-    },
-    {
-      "label": "Auth Feature (Login via POST /login, JWT from Authorization header)",
-      "file_type": "concept",
-      "source_file": "README.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "id": "readme_auth_feature",
-      "community": 0,
-      "norm_label": "auth feature (login via post /login, jwt from authorization header)"
-    },
-    {
-      "label": "Register Feature (POST /register with per-field errors, redirect to login)",
-      "file_type": "concept",
-      "source_file": "README.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "id": "readme_register_feature",
-      "community": 0,
-      "norm_label": "register feature (post /register with per-field errors, redirect to login)"
-    },
-    {
-      "label": "Rooms Feature (GET /rooms listing, POST /rooms create modal, user menu with logout)",
-      "file_type": "concept",
-      "source_file": "README.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "id": "readme_rooms_feature",
-      "community": 0,
-      "norm_label": "rooms feature (get /rooms listing, post /rooms create modal, user menu with logout)"
-    },
-    {
-      "label": "Shared Layer (HTTP client with JWT + ResponseDTO envelope, dumb UI components, auth/theme libs)",
-      "file_type": "concept",
-      "source_file": "README.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "id": "readme_shared_layer",
-      "community": 0,
-      "norm_label": "shared layer (http client with jwt + responsedto envelope, dumb ui components, auth/theme libs)"
-    },
-    {
-      "label": "RPG HxH Backend API",
-      "file_type": "concept",
-      "source_file": "README.md",
-      "source_location": null,
-      "source_url": "https://github.com/ArthurPaganoti/rpg-hxh",
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "id": "readme_backend_api",
-      "community": 0,
-      "norm_label": "rpg hxh backend api"
-    },
-    {
-      "label": "gen:api Script (TypeScript types from backend OpenAPI)",
-      "file_type": "concept",
-      "source_file": "README.md",
-      "source_location": null,
-      "source_url": null,
-      "captured_at": null,
-      "author": null,
-      "contributor": null,
-      "id": "readme_gen_api_script",
-      "community": 0,
-      "norm_label": "gen:api script (typescript types from backend openapi)"
-    },
-    {
-      "label": "Rooms Feature Documentation",
+      "label": "Rooms Documentation",
       "file_type": "document",
       "source_file": "docs/rooms.md",
       "source_location": null,
@@ -1826,60 +1916,88 @@
       "author": null,
       "contributor": null,
       "id": "docs_rooms_doc",
-      "community": 0,
-      "norm_label": "rooms feature documentation"
+      "community": 9,
+      "norm_label": "rooms documentation"
     },
     {
-      "label": "Rooms Listing Flow (RoomsPage, useMyRooms query ['rooms'] -> GET /rooms, RoomCard occupancy, loading/error/empty states)",
+      "label": "Room Listing Flow",
       "file_type": "concept",
       "source_file": "docs/rooms.md",
-      "source_location": null,
+      "source_location": "lines 5-13",
       "source_url": null,
       "captured_at": null,
       "author": null,
       "contributor": null,
       "id": "docs_rooms_listing_flow",
-      "community": 0,
-      "norm_label": "rooms listing flow (roomspage, usemyrooms query ['rooms'] -> get /rooms, roomcard occupancy, loading/error/empty states)"
+      "community": 9,
+      "norm_label": "room listing flow"
     },
     {
-      "label": "Create Room Dialog (POST /rooms via useCreateRoom, name + optional maxPlayers 2-20, per-field API errors, invalidates ['rooms'] on success)",
+      "label": "CreateRoomDialog",
       "file_type": "concept",
       "source_file": "docs/rooms.md",
-      "source_location": null,
+      "source_location": "line 23",
       "source_url": null,
       "captured_at": null,
       "author": null,
       "contributor": null,
       "id": "docs_rooms_create_room_dialog",
-      "community": 0,
-      "norm_label": "create room dialog (post /rooms via usecreateroom, name + optional maxplayers 2-20, per-field api errors, invalidates ['rooms'] on success)"
+      "community": 9,
+      "norm_label": "createroomdialog"
     },
     {
-      "label": "User Menu (avatar with email initial from JWT sub claim, disabled 'Editar conta', client-side logout clearing token; rationale: getUserEmail() decodes JWT to avoid a /me endpoint the backend lacks; logout is client-side because sessions expire via Redis TTL; account editing awaits backend endpoints)",
+      "label": "UserMenu",
       "file_type": "concept",
       "source_file": "docs/rooms.md",
-      "source_location": null,
+      "source_location": "lines 26-32",
       "source_url": null,
       "captured_at": null,
       "author": null,
       "contributor": null,
       "id": "docs_rooms_user_menu",
-      "community": 0,
-      "norm_label": "user menu (avatar with email initial from jwt sub claim, disabled 'editar conta', client-side logout clearing token; rationale: getuseremail() decodes jwt to avoid a /me endpoint the backend lacks; logout is client-side because sessions expire via redis ttl; account editing awaits backend endpoints)"
+      "community": 9,
+      "norm_label": "usermenu"
     },
     {
-      "label": "Pending: Room Detail Screen (details, members, invite) and Account Editing",
+      "label": "Pending Room Detail Screen",
       "file_type": "concept",
       "source_file": "docs/rooms.md",
-      "source_location": null,
+      "source_location": "lines 38-41",
       "source_url": null,
       "captured_at": null,
       "author": null,
       "contributor": null,
       "id": "docs_rooms_pending_room_detail",
-      "community": 0,
-      "norm_label": "pending: room detail screen (details, members, invite) and account editing"
+      "community": 9,
+      "norm_label": "pending room detail screen"
+    },
+    {
+      "label": "EditRoomDialog",
+      "file_type": "concept",
+      "source_file": "docs/rooms.md",
+      "source_location": "lines 21-22",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Master-only modal to rename a room, adjust max players (2-10, backend returns 409 if below current player count) and delete with inline confirmation; backed by useUpdateRoom/useDeleteRoom mutations (PATCH/DELETE /rooms/{id}) that invalidate the ['rooms'] query so the list refreshes automatically.",
+      "id": "docs_rooms_edit_room_dialog",
+      "community": 9,
+      "norm_label": "editroomdialog"
+    },
+    {
+      "label": "isMaster Gating",
+      "file_type": "concept",
+      "source_file": "docs/rooms.md",
+      "source_location": "lines 34-36",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "rationale": "Backend computes isMaster per-request in RoomResponseDTO; the front never infers mastership by name. The edit pencil on RoomCard only appears when isMaster === true, while the server still enforces authorization via findRoomAsMaster \u2014 the UI hides, the server enforces.",
+      "id": "docs_rooms_is_master_gating",
+      "community": 9,
+      "norm_label": "ismaster gating"
     }
   ],
   "links": [
@@ -3822,429 +3940,80 @@
       "source_location": "L5",
       "weight": 1.0,
       "_origin": "ast",
-      "source": "src_features_rooms_api_usecreateroom",
-      "target": "src_features_rooms_api_usecreateroom_usecreateroom",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/features/rooms/api/useCreateRoom.ts",
-      "source_location": "L3",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_features_rooms_api_usecreateroom",
-      "target": "src_shared_api_types",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/features/rooms/api/useCreateRoom.ts",
-      "source_location": "L3",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_features_rooms_api_usecreateroom",
-      "target": "src_shared_api_types_createroomdto",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/features/rooms/api/useCreateRoom.ts",
-      "source_location": "L3",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_features_rooms_api_usecreateroom",
-      "target": "src_shared_api_types_roomresponsedto",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/features/rooms/components/CreateRoomDialog.tsx",
-      "source_location": "L5",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_features_rooms_components_createroomdialog",
-      "target": "src_features_rooms_api_usecreateroom",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/features/rooms/components/CreateRoomDialog.tsx",
-      "source_location": "L5",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_features_rooms_components_createroomdialog",
-      "target": "src_features_rooms_api_usecreateroom_usecreateroom",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "src/features/rooms/components/CreateRoomDialog.tsx",
-      "source_location": "L19",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_features_rooms_components_createroomdialog_createroomdialog",
+      "source": "src_features_rooms_api_usecreateroom",
       "target": "src_features_rooms_api_usecreateroom_usecreateroom"
     },
     {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/rooms/api/useCreateRoom.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "confidence_score": 1.0,
+      "source": "src_features_rooms_api_usecreateroom",
+      "target": "src_shared_api_types"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/rooms/api/useCreateRoom.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "confidence_score": 1.0,
+      "source": "src_features_rooms_api_usecreateroom",
+      "target": "src_shared_api_types_createroomdto"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/rooms/api/useCreateRoom.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "confidence_score": 1.0,
+      "source": "src_features_rooms_api_usecreateroom",
+      "target": "src_shared_api_types_roomresponsedto"
+    },
+    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/features/rooms/api/useMyRooms.ts",
       "source_location": "L5",
       "weight": 1.0,
       "_origin": "ast",
-      "source": "src_features_rooms_api_usemyrooms",
-      "target": "src_features_rooms_api_usemyrooms_usemyrooms",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/features/rooms/api/useMyRooms.ts",
-      "source_location": "L3",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_features_rooms_api_usemyrooms",
-      "target": "src_shared_api_types",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/features/rooms/api/useMyRooms.ts",
-      "source_location": "L3",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_features_rooms_api_usemyrooms",
-      "target": "src_shared_api_types_roomresponsedto",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/features/rooms/pages/RoomsPage.tsx",
-      "source_location": "L5",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_features_rooms_pages_roomspage",
-      "target": "src_features_rooms_api_usemyrooms",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/features/rooms/pages/RoomsPage.tsx",
-      "source_location": "L5",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_features_rooms_pages_roomspage",
-      "target": "src_features_rooms_api_usemyrooms_usemyrooms",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
       "confidence_score": 1.0,
-      "source_file": "src/features/rooms/pages/RoomsPage.tsx",
-      "source_location": "L11",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_features_rooms_pages_roomspage_roomspage",
+      "source": "src_features_rooms_api_usemyrooms",
       "target": "src_features_rooms_api_usemyrooms_usemyrooms"
     },
     {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/features/rooms/components/CreateRoomDialog.tsx",
-      "source_location": "L15",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_features_rooms_components_createroomdialog",
-      "target": "src_features_rooms_components_createroomdialog_createroomdialog",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/features/rooms/components/CreateRoomDialog.tsx",
-      "source_location": "L7",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_features_rooms_components_createroomdialog",
-      "target": "src_features_rooms_components_createroomdialog_createroomdialogprops",
-      "confidence_score": 1.0
-    },
-    {
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
-      "source_file": "src/features/rooms/components/CreateRoomDialog.tsx",
+      "source_file": "src/features/rooms/api/useMyRooms.ts",
       "source_location": "L3",
       "weight": 1.0,
       "_origin": "ast",
-      "source": "src_features_rooms_components_createroomdialog",
-      "target": "src_shared_components_button",
-      "confidence_score": 1.0
+      "confidence_score": 1.0,
+      "source": "src_features_rooms_api_usemyrooms",
+      "target": "src_shared_api_types"
     },
     {
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
-      "source_file": "src/features/rooms/components/CreateRoomDialog.tsx",
+      "source_file": "src/features/rooms/api/useMyRooms.ts",
       "source_location": "L3",
       "weight": 1.0,
       "_origin": "ast",
-      "source": "src_features_rooms_components_createroomdialog",
-      "target": "src_shared_components_button_button",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/features/rooms/pages/RoomsPage.tsx",
-      "source_location": "L6",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_features_rooms_pages_roomspage",
-      "target": "src_features_rooms_components_createroomdialog",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/features/rooms/pages/RoomsPage.tsx",
-      "source_location": "L6",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_features_rooms_pages_roomspage",
-      "target": "src_features_rooms_components_createroomdialog_createroomdialog",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/features/rooms/components/RoomCard.tsx",
-      "source_location": "L7",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_features_rooms_components_roomcard",
-      "target": "src_features_rooms_components_roomcard_roomcard",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/features/rooms/components/RoomCard.tsx",
-      "source_location": "L3",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_features_rooms_components_roomcard",
-      "target": "src_features_rooms_components_roomcard_roomcardprops",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/features/rooms/components/RoomCard.tsx",
-      "source_location": "L1",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_features_rooms_components_roomcard",
-      "target": "src_shared_api_types",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/features/rooms/components/RoomCard.tsx",
-      "source_location": "L1",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_features_rooms_components_roomcard",
-      "target": "src_shared_api_types_roomresponsedto",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/features/rooms/pages/RoomsPage.tsx",
-      "source_location": "L7",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_features_rooms_pages_roomspage",
-      "target": "src_features_rooms_components_roomcard",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "references",
-      "context": "field",
-      "confidence": "EXTRACTED",
-      "source_file": "src/features/rooms/components/RoomCard.tsx",
-      "source_location": "L4",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_features_rooms_components_roomcard_roomcardprops",
-      "target": "src_shared_api_types_roomresponsedto",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/features/rooms/pages/RoomsPage.tsx",
-      "source_location": "L7",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_features_rooms_pages_roomspage",
-      "target": "src_features_rooms_components_roomcard_roomcard",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/features/rooms/pages/RoomsPage.tsx",
-      "source_location": "L9",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_features_rooms_pages_roomspage",
-      "target": "src_features_rooms_pages_roomspage_roomspage",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/features/rooms/pages/RoomsPage.tsx",
-      "source_location": "L4",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_features_rooms_pages_roomspage",
-      "target": "src_shared_components_button",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/features/rooms/pages/RoomsPage.tsx",
-      "source_location": "L4",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_features_rooms_pages_roomspage",
-      "target": "src_shared_components_button_button",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/features/rooms/pages/RoomsPage.tsx",
-      "source_location": "L3",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_features_rooms_pages_roomspage",
-      "target": "src_shared_components_usermenu",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/features/rooms/pages/RoomsPage.tsx",
-      "source_location": "L3",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_features_rooms_pages_roomspage",
-      "target": "src_shared_components_usermenu_usermenu",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/shared/api/types.ts",
-      "source_location": "L30",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_shared_api_types",
-      "target": "src_shared_api_types_createroomdto",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/shared/api/types.ts",
-      "source_location": "L9",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_shared_api_types",
-      "target": "src_shared_api_types_logindto",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/shared/api/types.ts",
-      "source_location": "L14",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_shared_api_types",
-      "target": "src_shared_api_types_registerdto",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/shared/api/types.ts",
-      "source_location": "L1",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_shared_api_types",
-      "target": "src_shared_api_types_responsedto",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/shared/api/types.ts",
-      "source_location": "L21",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_shared_api_types",
-      "target": "src_shared_api_types_roomresponsedto",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/shared/api/types.ts",
-      "source_location": "L35",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "src_shared_api_types",
-      "target": "src_shared_api_types_validationerrors",
-      "confidence_score": 1.0
+      "confidence_score": 1.0,
+      "source": "src_features_rooms_api_usemyrooms",
+      "target": "src_shared_api_types_roomresponsedto"
     },
     {
       "relation": "contains",
@@ -4253,9 +4022,9 @@
       "source_location": "L7",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_shared_components_button",
-      "target": "src_shared_components_button_button",
-      "confidence_score": 1.0
+      "target": "src_shared_components_button_button"
     },
     {
       "relation": "contains",
@@ -4264,9 +4033,9 @@
       "source_location": "L3",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_shared_components_button",
-      "target": "src_shared_components_button_buttonprops",
-      "confidence_score": 1.0
+      "target": "src_shared_components_button_buttonprops"
     },
     {
       "relation": "contains",
@@ -4275,9 +4044,9 @@
       "source_location": "L5",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_shared_components_usermenu",
-      "target": "src_shared_components_usermenu_usermenu",
-      "confidence_score": 1.0
+      "target": "src_shared_components_usermenu_usermenu"
     },
     {
       "relation": "imports_from",
@@ -4287,9 +4056,9 @@
       "source_location": "L3",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_shared_components_usermenu",
-      "target": "src_shared_lib_auth",
-      "confidence_score": 1.0
+      "target": "src_shared_lib_auth"
     },
     {
       "relation": "imports",
@@ -4299,9 +4068,9 @@
       "source_location": "L3",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_shared_components_usermenu",
-      "target": "src_shared_lib_auth_cleartoken",
-      "confidence_score": 1.0
+      "target": "src_shared_lib_auth_cleartoken"
     },
     {
       "relation": "imports",
@@ -4311,9 +4080,9 @@
       "source_location": "L3",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_shared_components_usermenu",
-      "target": "src_shared_lib_auth_getuseremail",
-      "confidence_score": 1.0
+      "target": "src_shared_lib_auth_getuseremail"
     },
     {
       "relation": "calls",
@@ -4334,9 +4103,9 @@
       "source_location": "L11",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_shared_lib_auth",
-      "target": "src_shared_lib_auth_cleartoken",
-      "confidence_score": 1.0
+      "target": "src_shared_lib_auth_cleartoken"
     },
     {
       "relation": "contains",
@@ -4345,9 +4114,9 @@
       "source_location": "L3",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_shared_lib_auth",
-      "target": "src_shared_lib_auth_gettoken",
-      "confidence_score": 1.0
+      "target": "src_shared_lib_auth_gettoken"
     },
     {
       "relation": "contains",
@@ -4356,9 +4125,9 @@
       "source_location": "L15",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_shared_lib_auth",
-      "target": "src_shared_lib_auth_getuseremail",
-      "confidence_score": 1.0
+      "target": "src_shared_lib_auth_getuseremail"
     },
     {
       "relation": "contains",
@@ -4367,9 +4136,9 @@
       "source_location": "L7",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_shared_lib_auth",
-      "target": "src_shared_lib_auth_settoken",
-      "confidence_score": 1.0
+      "target": "src_shared_lib_auth_settoken"
     },
     {
       "relation": "calls",
@@ -4379,9 +4148,9 @@
       "source_location": "L16",
       "weight": 1.0,
       "_origin": "ast",
+      "confidence_score": 1.0,
       "source": "src_shared_lib_auth_getuseremail",
-      "target": "src_shared_lib_auth_gettoken",
-      "confidence_score": 1.0
+      "target": "src_shared_lib_auth_gettoken"
     },
     {
       "relation": "shares_data_with",
@@ -4474,16 +4243,6 @@
       "target": "readme_backend_api"
     },
     {
-      "relation": "implements",
-      "confidence": "INFERRED",
-      "confidence_score": 0.95,
-      "source_file": "docs/rooms.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "docs_rooms_doc",
-      "target": "readme_rooms_feature"
-    },
-    {
       "relation": "calls",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
@@ -4491,46 +4250,6 @@
       "source_location": null,
       "weight": 1.0,
       "source": "readme_rooms_feature",
-      "target": "readme_backend_api"
-    },
-    {
-      "relation": "conceptually_related_to",
-      "confidence": "INFERRED",
-      "confidence_score": 0.85,
-      "source_file": "docs/rooms.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "docs_rooms_user_menu",
-      "target": "readme_shared_layer"
-    },
-    {
-      "relation": "calls",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/rooms.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "docs_rooms_create_room_dialog",
-      "target": "readme_backend_api"
-    },
-    {
-      "relation": "calls",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/rooms.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "docs_rooms_listing_flow",
-      "target": "readme_backend_api"
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "docs/rooms.md",
-      "source_location": null,
-      "weight": 1.0,
-      "source": "docs_rooms_pending_room_detail",
       "target": "readme_backend_api"
     },
     {
@@ -4544,56 +4263,559 @@
       "target": "readme_backend_api"
     },
     {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/rooms/api/useDeleteRoom.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_features_rooms_api_usedeleteroom",
+      "target": "src_features_rooms_api_usedeleteroom_usedeleteroom",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/rooms/components/EditRoomDialog.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_features_rooms_components_editroomdialog",
+      "target": "src_features_rooms_api_usedeleteroom",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/rooms/components/EditRoomDialog.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_features_rooms_components_editroomdialog",
+      "target": "src_features_rooms_api_usedeleteroom_usedeleteroom",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/features/rooms/components/EditRoomDialog.tsx",
+      "source_location": "L24",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_features_rooms_components_editroomdialog_editroomdialog",
+      "target": "src_features_rooms_api_usedeleteroom_usedeleteroom"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/rooms/api/useUpdateRoom.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_features_rooms_api_useupdateroom",
+      "target": "src_features_rooms_api_useupdateroom_useupdateroom",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/rooms/api/useUpdateRoom.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_features_rooms_api_useupdateroom",
+      "target": "src_shared_api_types",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/rooms/api/useUpdateRoom.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_features_rooms_api_useupdateroom",
+      "target": "src_shared_api_types_roomresponsedto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/rooms/api/useUpdateRoom.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_features_rooms_api_useupdateroom",
+      "target": "src_shared_api_types_updateroomdto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/rooms/components/EditRoomDialog.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_features_rooms_components_editroomdialog",
+      "target": "src_features_rooms_api_useupdateroom",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/rooms/components/EditRoomDialog.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_features_rooms_components_editroomdialog",
+      "target": "src_features_rooms_api_useupdateroom_useupdateroom",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/features/rooms/components/EditRoomDialog.tsx",
+      "source_location": "L23",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_features_rooms_components_editroomdialog_editroomdialog",
+      "target": "src_features_rooms_api_useupdateroom_useupdateroom"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/rooms/components/CreateRoomDialog.tsx",
+      "source_location": "L15",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_features_rooms_components_createroomdialog",
+      "target": "src_features_rooms_components_createroomdialog_createroomdialog",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/rooms/components/CreateRoomDialog.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_features_rooms_components_createroomdialog",
+      "target": "src_features_rooms_components_createroomdialog_createroomdialogprops",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/rooms/pages/RoomsPage.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_features_rooms_pages_roomspage",
+      "target": "src_features_rooms_components_createroomdialog",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/rooms/pages/RoomsPage.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_features_rooms_pages_roomspage",
+      "target": "src_features_rooms_components_createroomdialog_createroomdialog",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/rooms/components/EditRoomDialog.tsx",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_features_rooms_components_editroomdialog",
+      "target": "src_features_rooms_components_editroomdialog_editroomdialog",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/rooms/components/EditRoomDialog.tsx",
+      "source_location": "L12",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_features_rooms_components_editroomdialog",
+      "target": "src_features_rooms_components_editroomdialog_editroomdialogprops",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/rooms/components/EditRoomDialog.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_features_rooms_components_editroomdialog",
+      "target": "src_shared_api_types",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/rooms/components/EditRoomDialog.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_features_rooms_components_editroomdialog",
+      "target": "src_shared_api_types_roomresponsedto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/rooms/pages/RoomsPage.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_features_rooms_pages_roomspage",
+      "target": "src_features_rooms_components_editroomdialog",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "references",
+      "context": "field",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/rooms/components/EditRoomDialog.tsx",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_features_rooms_components_editroomdialog_editroomdialogprops",
+      "target": "src_shared_api_types_roomresponsedto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/rooms/pages/RoomsPage.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_features_rooms_pages_roomspage",
+      "target": "src_features_rooms_components_editroomdialog_editroomdialog",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/rooms/components/RoomCard.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_features_rooms_components_roomcard",
+      "target": "src_features_rooms_components_roomcard_pencilicon",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/rooms/components/RoomCard.tsx",
+      "source_location": "L16",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_features_rooms_components_roomcard",
+      "target": "src_features_rooms_components_roomcard_roomcard",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/rooms/components/RoomCard.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_features_rooms_components_roomcard",
+      "target": "src_features_rooms_components_roomcard_roomcardprops",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/rooms/components/RoomCard.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_features_rooms_components_roomcard",
+      "target": "src_shared_api_types",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/rooms/components/RoomCard.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_features_rooms_components_roomcard",
+      "target": "src_shared_api_types_roomresponsedto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/rooms/pages/RoomsPage.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_features_rooms_pages_roomspage",
+      "target": "src_features_rooms_components_roomcard",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "field",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/rooms/components/RoomCard.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_features_rooms_components_roomcard_roomcardprops",
+      "target": "src_shared_api_types_roomresponsedto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/rooms/pages/RoomsPage.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_features_rooms_pages_roomspage",
+      "target": "src_features_rooms_components_roomcard_roomcard",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/rooms/pages/RoomsPage.tsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_features_rooms_pages_roomspage",
+      "target": "src_features_rooms_pages_roomspage_roomspage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/rooms/pages/RoomsPage.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_features_rooms_pages_roomspage",
+      "target": "src_shared_api_types",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/features/rooms/pages/RoomsPage.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_features_rooms_pages_roomspage",
+      "target": "src_shared_api_types_roomresponsedto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/api/types.ts",
+      "source_location": "L31",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_shared_api_types",
+      "target": "src_shared_api_types_createroomdto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/api/types.ts",
+      "source_location": "L9",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_shared_api_types",
+      "target": "src_shared_api_types_logindto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/api/types.ts",
+      "source_location": "L14",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_shared_api_types",
+      "target": "src_shared_api_types_registerdto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/api/types.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_shared_api_types",
+      "target": "src_shared_api_types_responsedto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/api/types.ts",
+      "source_location": "L21",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_shared_api_types",
+      "target": "src_shared_api_types_roomresponsedto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/api/types.ts",
+      "source_location": "L36",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_shared_api_types",
+      "target": "src_shared_api_types_updateroomdto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/api/types.ts",
+      "source_location": "L41",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "src_shared_api_types",
+      "target": "src_shared_api_types_validationerrors",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "describes",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "docs/rooms.md",
-      "source_location": null,
+      "source_location": "line 23",
       "weight": 1.0,
       "source": "docs_rooms_doc",
       "target": "docs_rooms_create_room_dialog"
     },
     {
-      "relation": "references",
+      "relation": "describes",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "docs/rooms.md",
-      "source_location": null,
+      "source_location": "lines 21-22",
+      "weight": 1.0,
+      "source": "docs_rooms_doc",
+      "target": "docs_rooms_edit_room_dialog"
+    },
+    {
+      "relation": "describes",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/rooms.md",
+      "source_location": "lines 34-36",
+      "weight": 1.0,
+      "source": "docs_rooms_doc",
+      "target": "docs_rooms_is_master_gating"
+    },
+    {
+      "relation": "describes",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/rooms.md",
+      "source_location": "lines 5-13",
       "weight": 1.0,
       "source": "docs_rooms_doc",
       "target": "docs_rooms_listing_flow"
     },
     {
-      "relation": "references",
+      "relation": "describes",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "docs/rooms.md",
-      "source_location": null,
+      "source_location": "lines 38-41",
       "weight": 1.0,
       "source": "docs_rooms_doc",
       "target": "docs_rooms_pending_room_detail"
     },
     {
-      "relation": "references",
+      "relation": "describes",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "docs/rooms.md",
-      "source_location": null,
+      "source_location": "line 26",
       "weight": 1.0,
       "source": "docs_rooms_doc",
       "target": "docs_rooms_user_menu"
     },
     {
-      "relation": "shares_data_with",
+      "relation": "updates",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "docs/rooms.md",
-      "source_location": null,
+      "source_location": "lines 10-11",
       "weight": 1.0,
       "source": "docs_rooms_create_room_dialog",
       "target": "docs_rooms_listing_flow"
+    },
+    {
+      "relation": "updates",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "docs/rooms.md",
+      "source_location": "line 22",
+      "weight": 1.0,
+      "source": "docs_rooms_edit_room_dialog",
+      "target": "docs_rooms_listing_flow"
+    },
+    {
+      "relation": "gated_by",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/rooms.md",
+      "source_location": "lines 20-21, 36",
+      "weight": 1.0,
+      "source": "docs_rooms_edit_room_dialog",
+      "target": "docs_rooms_is_master_gating"
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "ea675a3e572e3f90a661770129f79ee09b3ad6ea"
+  "built_at_commit": "37ea1adff91ac2a4624a7861bb0eabba2d1eb462"
 }

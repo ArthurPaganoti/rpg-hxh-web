@@ -35,9 +35,9 @@
     "semantic_hash": "4328bb1fe68d4b79c311d5d51d137852"
   },
   "src/features/rooms/pages/RoomsPage.tsx": {
-    "mtime": 1784500487.2590106,
-    "ast_hash": "7d8b8c4806ce6817d1e230076f8c0940",
-    "semantic_hash": "7d8b8c4806ce6817d1e230076f8c0940"
+    "mtime": 1784501216.8295221,
+    "ast_hash": "959794ab74b9a513a968c3e0161dd639",
+    "semantic_hash": "959794ab74b9a513a968c3e0161dd639"
   },
   "src/main.tsx": {
     "mtime": 1784498193.361705,
@@ -50,9 +50,9 @@
     "semantic_hash": "00f95889db1eb3f82acd48ed1beeceb5"
   },
   "src/shared/api/types.ts": {
-    "mtime": 1784500342.793842,
-    "ast_hash": "ee52a22a8fed6f8d43db574fb1b89871",
-    "semantic_hash": "ee52a22a8fed6f8d43db574fb1b89871"
+    "mtime": 1784501085.4598927,
+    "ast_hash": "44ed51acc0313cc9834397d2df8e3437",
+    "semantic_hash": "44ed51acc0313cc9834397d2df8e3437"
   },
   "src/shared/components/Button.tsx": {
     "mtime": 1784500480.4640021,
@@ -150,14 +150,14 @@
     "semantic_hash": "93cdd9030bbf1e3362e51f556e1a6ba6"
   },
   "src/features/rooms/components/CreateRoomDialog.tsx": {
-    "mtime": 1784500772.3980012,
-    "ast_hash": "903b0e2630b21ed3c90ad9c975966b1e",
-    "semantic_hash": "903b0e2630b21ed3c90ad9c975966b1e"
+    "mtime": 1784501279.5877986,
+    "ast_hash": "837c22b5ffbf2cd36feaeef7727d856a",
+    "semantic_hash": "837c22b5ffbf2cd36feaeef7727d856a"
   },
   "src/features/rooms/components/RoomCard.tsx": {
-    "mtime": 1784500389.8208938,
-    "ast_hash": "3e6bf4fa3d27ad8ec6541b8b5957a04f",
-    "semantic_hash": "3e6bf4fa3d27ad8ec6541b8b5957a04f"
+    "mtime": 1784501123.0580807,
+    "ast_hash": "28cd0ff84eaaa780e2faa7e5b94d72af",
+    "semantic_hash": "28cd0ff84eaaa780e2faa7e5b94d72af"
   },
   "src/shared/components/UserMenu.tsx": {
     "mtime": 1784500388.7188926,
@@ -165,8 +165,23 @@
     "semantic_hash": "db46d22eda04a5e87d309adc47aefc43"
   },
   "docs/rooms.md": {
-    "mtime": 1784500541.639081,
-    "ast_hash": "08f307c30d6bc8a894ef9ba872d3b9c7",
-    "semantic_hash": "08f307c30d6bc8a894ef9ba872d3b9c7"
+    "mtime": 1784501256.371698,
+    "ast_hash": "64060c1545f2dcd6d07c882da644001c",
+    "semantic_hash": "64060c1545f2dcd6d07c882da644001c"
+  },
+  "src/features/rooms/api/useDeleteRoom.ts": {
+    "mtime": 1784501085.4648926,
+    "ast_hash": "f27e63f7b80a49a18f93d483df319d38",
+    "semantic_hash": "f27e63f7b80a49a18f93d483df319d38"
+  },
+  "src/features/rooms/api/useUpdateRoom.ts": {
+    "mtime": 1784501085.4628928,
+    "ast_hash": "cdc2acad7a19d3397560c07094be3362",
+    "semantic_hash": "cdc2acad7a19d3397560c07094be3362"
+  },
+  "src/features/rooms/components/EditRoomDialog.tsx": {
+    "mtime": 1784501279.5877986,
+    "ast_hash": "f1de48184f2836d0bc2783bf3a332c29",
+    "semantic_hash": "f1de48184f2836d0bc2783bf3a332c29"
   }
 }
