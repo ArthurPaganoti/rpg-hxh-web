@@ -11,4 +11,11 @@ export interface LoginDTO {
   senha: string;
 }
 
+export interface RegisterDTO {
+  name: string;
+  email: string;
+  senha: string;
+  confirmacaoSenha: string;
+}
+
 export type ValidationErrors = Record<string, string>;
