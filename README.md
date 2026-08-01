@@ -59,7 +59,7 @@ npm run dev            # http://localhost:5173
 
 - **Login** — autenticação via `POST /login` da API; JWT lido do header `Authorization` e armazenado localmente; erros de validação exibidos por campo; tema claro/escuro com persistência.
 - **Registro** — criação de conta via `POST /register` com erros por campo vindos da API; redireciona para o login com aviso de sucesso.
-- **Salas** — listagem das salas do usuário (`GET /rooms`) com criação via modal (`POST /rooms`, máximo de jogadores configurável); menu do usuário com logout.
+- **Salas** — listagem das salas do usuário com criação via modal; **tela da sala** com lista de membros (badge de Mestre), convite copiável (Master-only) e edição/exclusão; menu do usuário com logout.
 
 ## 📄 Licença
 

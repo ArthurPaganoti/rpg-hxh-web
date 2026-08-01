@@ -17,8 +17,12 @@ RoomsPage (features/rooms/pages)
 | Arquivo | Responsabilidade |
 |---------|------------------|
 | `features/rooms/pages/RoomsPage.tsx` | Header, botao "Criar sala", estados de loading/erro/vazio, grid de cards |
-| `features/rooms/components/RoomCard.tsx` | Nome, mestre, ocupacao (2/10), data; lapis sutil de edicao visivel apenas quando `isMaster` |
-| `features/rooms/components/EditRoomDialog.tsx` | Modal do Mestre: renomear, ajustar maximo (2-10, 409 se menor que jogadores atuais) e excluir com confirmacao inline |
+| `features/rooms/components/RoomCard.tsx` | Card navegavel (Link para /rooms/:id): nome, mestre, ocupacao, data |
+| `features/rooms/pages/RoomDetailPage.tsx` | Tela da sala: cabecalho com dados, secao de convite (Master-only, botao "Copiar convite" com clipboard e feedback), lista de membros, botao "Editar sala" (Master-only) |
+| `features/rooms/components/MembersList.tsx` | Lista de membros com avatar (inicial), data de entrada e badge "Mestre" |
+| `features/rooms/api/useRoomMembers.ts` | Query `['rooms', id, 'members']` no GET /rooms/{id}/members |
+| `features/rooms/api/useInviteLink.ts` | Mutation no GET /rooms/{id}/invite; URL copiada para o clipboard |
+| `features/rooms/components/EditRoomDialog.tsx` | Modal do Mestre (aberto na tela da sala): renomear, ajustar maximo (2-10, 409 se menor que jogadores atuais) e excluir com confirmacao inline |
 | `features/rooms/api/useUpdateRoom.ts` / `useDeleteRoom.ts` | Mutations PATCH/DELETE /rooms/{id} com invalidacao da listagem |
 | `features/rooms/components/CreateRoomDialog.tsx` | Modal com nome + maximo de jogadores (opcional, 2-10); erros por campo da API |
 | `features/rooms/api/useMyRooms.ts` | Query `['rooms']` no GET /rooms |
@@ -31,11 +35,15 @@ RoomsPage (features/rooms/pages)
 - **"Editar conta" desabilitado** — o backend nao possui endpoints de edicao de usuario; o item existe no menu como destino planejado.
 - **Logout client-side** — limpa o token local; o backend nao tem endpoint de logout (sessao expira pelo TTL do Redis).
 
+## Decisao: dados da sala na tela de detalhe
+
+Nao existe `GET /rooms/{id}` no backend; a tela de detalhe encontra a sala no cache da query `['rooms']` (useMyRooms). Se a sala nao esta na lista do usuario (nao-membro, sala deletada), redireciona para /rooms — o que tambem cobre o pos-exclusao. Se um dia a tela precisar de dados alem da listagem, criar o endpoint de detalhe no backend.
+
 ## Decisao: acoes de Mestre
 
 O backend calcula `isMaster` por requisicao no `RoomResponseDTO`; o front nunca infere mastership por nome. O lapis de edicao so aparece quando `isMaster === true` — e o backend continua validando via `findRoomAsMaster` (a UI esconde, o servidor garante).
 
 ## Pendencias
 
-- Tela da sala (detalhes, membros, convite) — depende dos endpoints ja existentes (invite) e dos planejados (members).
 - Edicao de conta (aguarda backend).
+- Chat/eventos em tempo real na tela da sala (SSE — ADRs 005/007 do backend).
