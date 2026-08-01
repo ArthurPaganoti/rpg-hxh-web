@@ -38,4 +38,15 @@ export interface UpdateRoomDTO {
   maxPlayers?: number;
 }
 
+export interface RoomMemberResponseDTO {
+  id: number;
+  name: string;
+  joinedAt: string;
+  isMaster: boolean;
+}
+
+export interface InviteResponseDTO {
+  inviteUrl: string;
+}
+
 export type ValidationErrors = Record<string, string>;

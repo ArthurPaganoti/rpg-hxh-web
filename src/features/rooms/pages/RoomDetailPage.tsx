@@ -1,0 +1,129 @@
+import { useState } from 'react';
+import { Link, Navigate, useNavigate, useParams } from 'react-router-dom';
+import { Button } from '../../../shared/components/Button';
+import { ThemeToggle } from '../../../shared/components/ThemeToggle';
+import { UserMenu } from '../../../shared/components/UserMenu';
+import { useInviteLink } from '../api/useInviteLink';
+import { useMyRooms } from '../api/useMyRooms';
+import { useRoomMembers } from '../api/useRoomMembers';
+import { EditRoomDialog } from '../components/EditRoomDialog';
+import { MembersList } from '../components/MembersList';
+
+export function RoomDetailPage() {
+  const { id } = useParams<{ id: string }>();
+  const navigate = useNavigate();
+  const [editOpen, setEditOpen] = useState(false);
+  const [copied, setCopied] = useState(false);
+
+  const { data: rooms, isLoading: roomsLoading } = useMyRooms();
+  const { data: members, isLoading: membersLoading, isError: membersError } = useRoomMembers(id!);
+  const invite = useInviteLink(id!);
+
+  const room = rooms?.find((r) => r.id === id);
+
+  if (!roomsLoading && rooms && !room) {
+    return <Navigate to="/rooms" replace />;
+  }
+
+  function handleCopyInvite() {
+    invite.mutate(undefined, {
+      onSuccess: async (inviteUrl) => {
+        await navigator.clipboard.writeText(inviteUrl);
+        setCopied(true);
+        setTimeout(() => setCopied(false), 2500);
+      },
+    });
+  }
+
+  return (
+    <main className="mx-auto min-h-screen max-w-3xl px-6 py-8">
+      <header className="mb-8 flex items-center justify-between">
+        <Link
+          to="/rooms"
+          className="text-sm text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-slate-200"
+        >
+          ← Suas salas
+        </Link>
+        <div className="flex items-center gap-3">
+          <ThemeToggle />
+          <UserMenu />
+        </div>
+      </header>
+
+      {roomsLoading && (
+        <p className="text-sm text-slate-600 dark:text-slate-400">Carregando sala…</p>
+      )}
+
+      {room && (
+        <>
+          <div className="mb-8 flex items-start justify-between gap-4">
+            <div>
+              <h1 className="text-2xl font-semibold">{room.name}</h1>
+              <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">
+                Mestre: {room.masterName} · {room.currentPlayers}/{room.maxPlayers} jogadores
+              </p>
+            </div>
+            {room.isMaster && (
+              <button
+                type="button"
+                onClick={() => setEditOpen(true)}
+                className="rounded-md border border-slate-300 px-3 py-1.5 text-sm font-medium text-slate-700 transition-colors hover:bg-slate-100 dark:border-slate-700 dark:text-slate-300 dark:hover:bg-slate-800"
+              >
+                Editar sala
+              </button>
+            )}
+          </div>
+
+          {room.isMaster && (
+            <section className="mb-8 rounded-lg border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
+              <div className="flex items-center justify-between gap-4">
+                <div>
+                  <h2 className="text-sm font-medium">Convite da sala</h2>
+                  <p className="text-xs text-slate-500 dark:text-slate-400">
+                    Link válido por 8 horas. Apenas você pode gerá-lo.
+                  </p>
+                </div>
+                <Button type="button" onClick={handleCopyInvite} loading={invite.isPending}>
+                  {copied ? 'Copiado!' : 'Copiar convite'}
+                </Button>
+              </div>
+              {invite.isError && (
+                <p role="alert" className="mt-3 text-sm text-red-600 dark:text-red-400">
+                  Não foi possível gerar o convite. Tente novamente.
+                </p>
+              )}
+            </section>
+          )}
+
+          <section>
+            <h2 className="mb-3 text-lg font-medium">Membros</h2>
+
+            {membersLoading && (
+              <p className="text-sm text-slate-600 dark:text-slate-400">Carregando membros…</p>
+            )}
+
+            {membersError && (
+              <p className="rounded-md border border-red-300 bg-red-50 px-4 py-2.5 text-sm text-red-700 dark:border-red-500/40 dark:bg-red-500/10 dark:text-red-400">
+                Não foi possível carregar os membros da sala.
+              </p>
+            )}
+
+            {members && members.length > 0 && <MembersList members={members} />}
+          </section>
+
+          {editOpen && (
+            <EditRoomDialog
+              room={room}
+              onClose={() => {
+                setEditOpen(false);
+                if (!rooms?.some((r) => r.id === id)) {
+                  navigate('/rooms');
+                }
+              }}
+            />
+          )}
+        </>
+      )}
+    </main>
+  );
+}

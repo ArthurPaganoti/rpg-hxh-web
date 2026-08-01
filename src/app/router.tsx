@@ -1,6 +1,7 @@
 import { Navigate, createBrowserRouter } from 'react-router-dom';
 import { LoginPage } from '../features/auth/pages/LoginPage';
 import { RegisterPage } from '../features/auth/pages/RegisterPage';
+import { RoomDetailPage } from '../features/rooms/pages/RoomDetailPage';
 import { RoomsPage } from '../features/rooms/pages/RoomsPage';
 import { getToken } from '../shared/lib/auth';
 
@@ -20,6 +21,14 @@ export const router = createBrowserRouter([
     element: (
       <RequireAuth>
         <RoomsPage />
+      </RequireAuth>
+    ),
+  },
+  {
+    path: '/rooms/:id',
+    element: (
+      <RequireAuth>
+        <RoomDetailPage />
       </RequireAuth>
     ),
   },
