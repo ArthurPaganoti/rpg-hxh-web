@@ -7,6 +7,7 @@ import { useInviteLink } from '../api/useInviteLink';
 import { useLeaveRoom } from '../api/useLeaveRoom';
 import { useMyRooms } from '../api/useMyRooms';
 import { useRemoveMember } from '../api/useRemoveMember';
+import { useRevokeInvite } from '../api/useRevokeInvite';
 import { useRoomMembers } from '../api/useRoomMembers';
 import { EditRoomDialog } from '../components/EditRoomDialog';
 import { MembersList } from '../components/MembersList';
@@ -23,6 +24,8 @@ export function RoomDetailPage() {
   const invite = useInviteLink(id!);
   const leaveRoom = useLeaveRoom(id!);
   const removeMember = useRemoveMember(id!);
+  const revokeInvite = useRevokeInvite(id!);
+  const [revoked, setRevoked] = useState(false);
 
   const room = rooms?.find((r) => r.id === id);
 
@@ -43,6 +46,16 @@ export function RoomDetailPage() {
   function handleLeave() {
     leaveRoom.mutate(undefined, {
       onSuccess: () => navigate('/rooms'),
+    });
+  }
+
+  function handleRevokeInvite() {
+    revokeInvite.mutate(undefined, {
+      onSuccess: () => {
+        setCopied(false);
+        setRevoked(true);
+        setTimeout(() => setRevoked(false), 2500);
+      },
     });
   }
 
@@ -129,13 +142,28 @@ export function RoomDetailPage() {
                     Link válido por 8 horas. Apenas você pode gerá-lo.
                   </p>
                 </div>
-                <Button type="button" onClick={handleCopyInvite} loading={invite.isPending}>
-                  {copied ? 'Copiado!' : 'Copiar convite'}
-                </Button>
+                <div className="flex items-center gap-2">
+                  <button
+                    type="button"
+                    onClick={handleRevokeInvite}
+                    disabled={revokeInvite.isPending}
+                    className="rounded-md border border-slate-300 px-3 py-2.5 text-sm font-medium text-red-600 transition-colors hover:bg-red-50 disabled:opacity-60 dark:border-slate-700 dark:text-red-400 dark:hover:bg-red-500/10"
+                  >
+                    {revoked ? 'Revogado!' : 'Revogar'}
+                  </button>
+                  <Button type="button" onClick={handleCopyInvite} loading={invite.isPending}>
+                    {copied ? 'Copiado!' : 'Copiar convite'}
+                  </Button>
+                </div>
               </div>
               {invite.isError && (
                 <p role="alert" className="mt-3 text-sm text-red-600 dark:text-red-400">
                   Não foi possível gerar o convite. Tente novamente.
+                </p>
+              )}
+              {revokeInvite.isError && (
+                <p role="alert" className="mt-3 text-sm text-red-600 dark:text-red-400">
+                  Não foi possível revogar o convite. Tente novamente.
                 </p>
               )}
             </section>
