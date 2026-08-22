@@ -23,5 +23,8 @@ CLAUDE.MD
 # Graphify (generated knowledge graph output)
 graphify-out/
 
+# Serena MCP
+.serena/
+
 # Build
 dist/
