@@ -4,6 +4,7 @@ import { Button } from '../../../shared/components/Button';
 import { ThemeToggle } from '../../../shared/components/ThemeToggle';
 import { UserMenu } from '../../../shared/components/UserMenu';
 import { useInviteLink } from '../api/useInviteLink';
+import { useLeaveRoom } from '../api/useLeaveRoom';
 import { useMyRooms } from '../api/useMyRooms';
 import { useRoomMembers } from '../api/useRoomMembers';
 import { EditRoomDialog } from '../components/EditRoomDialog';
@@ -14,10 +15,12 @@ export function RoomDetailPage() {
   const navigate = useNavigate();
   const [editOpen, setEditOpen] = useState(false);
   const [copied, setCopied] = useState(false);
+  const [confirmingLeave, setConfirmingLeave] = useState(false);
 
   const { data: rooms, isLoading: roomsLoading } = useMyRooms();
   const { data: members, isLoading: membersLoading, isError: membersError } = useRoomMembers(id!);
   const invite = useInviteLink(id!);
+  const leaveRoom = useLeaveRoom(id!);
 
   const room = rooms?.find((r) => r.id === id);
 
@@ -32,6 +35,12 @@ export function RoomDetailPage() {
         setCopied(true);
         setTimeout(() => setCopied(false), 2500);
       },
+    });
+  }
+
+  function handleLeave() {
+    leaveRoom.mutate(undefined, {
+      onSuccess: () => navigate('/rooms'),
     });
   }
 
@@ -72,7 +81,42 @@ export function RoomDetailPage() {
                 Editar sala
               </button>
             )}
+            {!room.isMaster &&
+              (confirmingLeave ? (
+                <div className="flex items-center gap-2 text-sm">
+                  <span className="text-slate-600 dark:text-slate-400">Sair?</span>
+                  <button
+                    type="button"
+                    onClick={handleLeave}
+                    disabled={leaveRoom.isPending}
+                    className="font-medium text-red-600 hover:underline disabled:opacity-60 dark:text-red-400"
+                  >
+                    Sim, sair
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setConfirmingLeave(false)}
+                    className="text-slate-500 hover:underline dark:text-slate-400"
+                  >
+                    Não
+                  </button>
+                </div>
+              ) : (
+                <button
+                  type="button"
+                  onClick={() => setConfirmingLeave(true)}
+                  className="rounded-md border border-slate-300 px-3 py-1.5 text-sm font-medium text-red-600 transition-colors hover:bg-red-50 dark:border-slate-700 dark:text-red-400 dark:hover:bg-red-500/10"
+                >
+                  Sair da sala
+                </button>
+              ))}
           </div>
+
+          {!room.isMaster && leaveRoom.isError && (
+            <p role="alert" className="mb-6 text-sm text-red-600 dark:text-red-400">
+              Não foi possível sair da sala. Tente novamente.
+            </p>
+          )}
 
           {room.isMaster && (
             <section className="mb-8 rounded-lg border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
