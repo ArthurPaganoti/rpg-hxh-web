@@ -5,7 +5,7 @@ import { ThemeToggle } from '../../../shared/components/ThemeToggle';
 import { UserMenu } from '../../../shared/components/UserMenu';
 import { useInviteLink } from '../api/useInviteLink';
 import { useLeaveRoom } from '../api/useLeaveRoom';
-import { useMyRooms } from '../api/useMyRooms';
+import { useRoom } from '../api/useRoom';
 import { useRemoveMember } from '../api/useRemoveMember';
 import { useRevokeInvite } from '../api/useRevokeInvite';
 import { useRoomMembers } from '../api/useRoomMembers';
@@ -19,7 +19,7 @@ export function RoomDetailPage() {
   const [copied, setCopied] = useState(false);
   const [confirmingLeave, setConfirmingLeave] = useState(false);
 
-  const { data: rooms, isLoading: roomsLoading } = useMyRooms();
+  const { data: room, isLoading: roomLoading, isError: roomError } = useRoom(id!);
   const { data: members, isLoading: membersLoading, isError: membersError } = useRoomMembers(id!);
   const invite = useInviteLink(id!);
   const leaveRoom = useLeaveRoom(id!);
@@ -27,9 +27,7 @@ export function RoomDetailPage() {
   const revokeInvite = useRevokeInvite(id!);
   const [revoked, setRevoked] = useState(false);
 
-  const room = rooms?.find((r) => r.id === id);
-
-  if (!roomsLoading && rooms && !room) {
+  if (roomError) {
     return <Navigate to="/rooms" replace />;
   }
 
@@ -74,7 +72,7 @@ export function RoomDetailPage() {
         </div>
       </header>
 
-      {roomsLoading && (
+      {roomLoading && (
         <p className="text-sm text-slate-600 dark:text-slate-400">Carregando sala…</p>
       )}
 
@@ -201,12 +199,7 @@ export function RoomDetailPage() {
           {editOpen && (
             <EditRoomDialog
               room={room}
-              onClose={() => {
-                setEditOpen(false);
-                if (!rooms?.some((r) => r.id === id)) {
-                  navigate('/rooms');
-                }
-              }}
+              onClose={() => setEditOpen(false)}
             />
           )}
         </>
