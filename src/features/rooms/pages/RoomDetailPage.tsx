@@ -15,6 +15,7 @@ import { useUnbanUser } from '../api/useUnbanUser';
 import { BannedList } from '../components/BannedList';
 import { EditRoomDialog } from '../components/EditRoomDialog';
 import { MembersList } from '../components/MembersList';
+import { SheetsSection } from '../components/SheetsSection';
 
 export function RoomDetailPage() {
   const { id } = useParams<{ id: string }>();
@@ -215,6 +216,8 @@ export function RoomDetailPage() {
               </p>
             )}
           </section>
+
+          <SheetsSection roomId={id!} isMaster={room.isMaster} />
 
           {room.isMaster && bans.data && bans.data.length > 0 && (
             <section className="mt-8">

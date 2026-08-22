@@ -51,6 +51,16 @@ export interface RoomBanResponseDTO {
   bannedAt: string;
 }
 
+export interface SheetResponseDTO {
+  userId: number;
+  ownerName: string;
+  fileName: string;
+  contentType: string;
+  sizeBytes: number;
+  uploadedAt: string;
+  isMine: boolean;
+}
+
 export interface InviteResponseDTO {
   inviteUrl: string;
 }

@@ -47,3 +47,48 @@ export async function apiFetch<T>(
 
   return { body, headers: response.headers };
 }
+
+export async function apiUpload<T>(
+  path: string,
+  formData: FormData,
+  method = 'POST',
+): Promise<ApiResponse<T>> {
+  const token = getToken();
+
+  const response = await fetch(`${API_URL}${path}`, {
+    method,
+    body: formData,
+    headers: {
+      ...(token ? { Authorization: `Bearer ${token}` } : {}),
+    },
+  });
+
+  const body = (await response.json().catch(() => null)) as ResponseDTO<T> | null;
+
+  if (!response.ok || body === null || !body.success) {
+    throw new ApiError(response.status, body);
+  }
+
+  return { body, headers: response.headers };
+}
+
+export async function apiDownload(path: string): Promise<{ blob: Blob; fileName: string }> {
+  const token = getToken();
+
+  const response = await fetch(`${API_URL}${path}`, {
+    headers: {
+      ...(token ? { Authorization: `Bearer ${token}` } : {}),
+    },
+  });
+
+  if (!response.ok) {
+    const body = (await response.json().catch(() => null)) as ResponseDTO<unknown> | null;
+    throw new ApiError(response.status, body);
+  }
+
+  const disposition = response.headers.get('Content-Disposition') ?? '';
+  const match = disposition.match(/filename="?([^"]+)"?/);
+  const fileName = match ? match[1] : 'ficha';
+
+  return { blob: await response.blob(), fileName };
+}
