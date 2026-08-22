@@ -4,6 +4,7 @@ import { useDeleteSheet } from '../api/useDeleteSheet';
 import { useDownloadSheet } from '../api/useDownloadSheet';
 import { useSheets } from '../api/useSheets';
 import { useUploadSheet } from '../api/useUploadSheet';
+import { useViewSheet } from '../api/useViewSheet';
 
 const ACCEPTED = '.pdf,.doc,.docx,.odt';
 
@@ -25,6 +26,7 @@ export function SheetsSection({ roomId, isMaster }: SheetsSectionProps) {
   const { data: sheets, isLoading, isError } = useSheets(roomId);
   const uploadSheet = useUploadSheet(roomId);
   const downloadSheet = useDownloadSheet(roomId);
+  const viewSheet = useViewSheet(roomId);
   const deleteSheet = useDeleteSheet(roomId);
 
   const mySheet = sheets?.find((sheet) => sheet.isMine);
@@ -65,7 +67,7 @@ export function SheetsSection({ roomId, isMaster }: SheetsSectionProps) {
       </div>
 
       <p className="mb-3 text-xs text-slate-400 dark:text-slate-500">
-        PDF, DOC, DOCX ou ODT · até 10MB
+        PDF, DOC, DOCX ou ODT · até 50MB
       </p>
 
       {uploadSheet.isError && (
@@ -110,6 +112,30 @@ export function SheetsSection({ roomId, isMaster }: SheetsSectionProps) {
                 </p>
               </div>
               <div className="flex shrink-0 items-center gap-3 text-sm">
+                <button
+                  type="button"
+                  onClick={() => viewSheet.mutate(sheet.userId)}
+                  disabled={viewSheet.isPending}
+                  aria-label={`Visualizar ficha de ${sheet.ownerName}`}
+                  title="Visualizar"
+                  className="text-slate-500 transition-colors hover:text-nen-600 disabled:opacity-60 dark:text-slate-400 dark:hover:text-nen-400"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z" />
+                    <circle cx="12" cy="12" r="3" />
+                  </svg>
+                </button>
                 <button
                   type="button"
                   onClick={() => downloadSheet.mutate(sheet.userId)}
@@ -157,6 +183,12 @@ export function SheetsSection({ roomId, isMaster }: SheetsSectionProps) {
       {downloadSheet.isError && (
         <p role="alert" className="mt-3 text-sm text-red-600 dark:text-red-400">
           Não foi possível baixar a ficha. Tente novamente.
+        </p>
+      )}
+
+      {viewSheet.isError && (
+        <p role="alert" className="mt-3 text-sm text-red-600 dark:text-red-400">
+          Não foi possível abrir a visualização. Verifique o bloqueador de pop-ups.
         </p>
       )}
     </section>
