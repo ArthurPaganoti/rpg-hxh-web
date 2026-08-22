@@ -20,10 +20,8 @@ CLAUDE.MD
 # Env
 .env
 
-# Graphify (machine-specific internals)
-graphify-out/.graphify_python
-graphify-out/.graphify_root
-graphify-out/cache/
+# Graphify (generated knowledge graph output)
+graphify-out/
 
 # Build
 dist/
