@@ -6,6 +6,7 @@ import { UserMenu } from '../../../shared/components/UserMenu';
 import { useInviteLink } from '../api/useInviteLink';
 import { useLeaveRoom } from '../api/useLeaveRoom';
 import { useMyRooms } from '../api/useMyRooms';
+import { useRemoveMember } from '../api/useRemoveMember';
 import { useRoomMembers } from '../api/useRoomMembers';
 import { EditRoomDialog } from '../components/EditRoomDialog';
 import { MembersList } from '../components/MembersList';
@@ -21,6 +22,7 @@ export function RoomDetailPage() {
   const { data: members, isLoading: membersLoading, isError: membersError } = useRoomMembers(id!);
   const invite = useInviteLink(id!);
   const leaveRoom = useLeaveRoom(id!);
+  const removeMember = useRemoveMember(id!);
 
   const room = rooms?.find((r) => r.id === id);
 
@@ -152,7 +154,20 @@ export function RoomDetailPage() {
               </p>
             )}
 
-            {members && members.length > 0 && <MembersList members={members} />}
+            {members && members.length > 0 && (
+              <MembersList
+                members={members}
+                canManage={room.isMaster}
+                onRemove={(userId) => removeMember.mutate(userId)}
+                removingId={removeMember.isPending ? (removeMember.variables ?? null) : null}
+              />
+            )}
+
+            {removeMember.isError && (
+              <p role="alert" className="mt-3 text-sm text-red-600 dark:text-red-400">
+                Não foi possível remover o jogador. Tente novamente.
+              </p>
+            )}
           </section>
 
           {editOpen && (
