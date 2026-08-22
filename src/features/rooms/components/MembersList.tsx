@@ -1,15 +1,24 @@
 import { useState } from 'react';
 import type { RoomMemberResponseDTO } from '../../../shared/api/types';
 
+type PendingAction = 'remove' | 'ban';
+
 interface MembersListProps {
   members: RoomMemberResponseDTO[];
   canManage?: boolean;
   onRemove?: (userId: number) => void;
-  removingId?: number | null;
+  onBan?: (userId: number) => void;
+  pendingId?: number | null;
 }
 
-export function MembersList({ members, canManage = false, onRemove, removingId }: MembersListProps) {
-  const [confirmingId, setConfirmingId] = useState<number | null>(null);
+export function MembersList({
+  members,
+  canManage = false,
+  onRemove,
+  onBan,
+  pendingId,
+}: MembersListProps) {
+  const [confirming, setConfirming] = useState<{ id: number; action: PendingAction } | null>(null);
 
   return (
     <ul className="divide-y divide-slate-200 rounded-lg border border-slate-200 bg-white dark:divide-slate-800 dark:border-slate-800 dark:bg-slate-900">
@@ -33,36 +42,48 @@ export function MembersList({ members, canManage = false, onRemove, removingId }
             </span>
           ) : (
             canManage &&
-            (confirmingId === member.id ? (
+            (confirming?.id === member.id ? (
               <div className="flex items-center gap-2 text-sm">
-                <span className="text-slate-600 dark:text-slate-400">Remover?</span>
+                <span className="text-slate-600 dark:text-slate-400">
+                  {confirming.action === 'ban' ? 'Banir?' : 'Remover?'}
+                </span>
                 <button
                   type="button"
                   onClick={() => {
-                    onRemove?.(member.id);
-                    setConfirmingId(null);
+                    if (confirming.action === 'ban') onBan?.(member.id);
+                    else onRemove?.(member.id);
+                    setConfirming(null);
                   }}
-                  disabled={removingId === member.id}
+                  disabled={pendingId === member.id}
                   className="font-medium text-red-600 hover:underline disabled:opacity-60 dark:text-red-400"
                 >
                   Sim
                 </button>
                 <button
                   type="button"
-                  onClick={() => setConfirmingId(null)}
+                  onClick={() => setConfirming(null)}
                   className="text-slate-500 hover:underline dark:text-slate-400"
                 >
                   Não
                 </button>
               </div>
             ) : (
-              <button
-                type="button"
-                onClick={() => setConfirmingId(member.id)}
-                className="text-sm font-medium text-red-600 hover:underline dark:text-red-400"
-              >
-                Remover
-              </button>
+              <div className="flex items-center gap-3 text-sm">
+                <button
+                  type="button"
+                  onClick={() => setConfirming({ id: member.id, action: 'remove' })}
+                  className="font-medium text-slate-600 hover:underline dark:text-slate-300"
+                >
+                  Remover
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setConfirming({ id: member.id, action: 'ban' })}
+                  className="font-medium text-red-600 hover:underline dark:text-red-400"
+                >
+                  Banir
+                </button>
+              </div>
             ))
           )}
         </li>

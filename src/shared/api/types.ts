@@ -45,6 +45,12 @@ export interface RoomMemberResponseDTO {
   isMaster: boolean;
 }
 
+export interface RoomBanResponseDTO {
+  id: number;
+  name: string;
+  bannedAt: string;
+}
+
 export interface InviteResponseDTO {
   inviteUrl: string;
 }

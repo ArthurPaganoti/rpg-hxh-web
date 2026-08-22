@@ -3,12 +3,16 @@ import { Link, Navigate, useNavigate, useParams } from 'react-router-dom';
 import { Button } from '../../../shared/components/Button';
 import { ThemeToggle } from '../../../shared/components/ThemeToggle';
 import { UserMenu } from '../../../shared/components/UserMenu';
+import { useBanUser } from '../api/useBanUser';
 import { useInviteLink } from '../api/useInviteLink';
 import { useLeaveRoom } from '../api/useLeaveRoom';
 import { useRoom } from '../api/useRoom';
+import { useRoomBans } from '../api/useRoomBans';
 import { useRemoveMember } from '../api/useRemoveMember';
 import { useRevokeInvite } from '../api/useRevokeInvite';
 import { useRoomMembers } from '../api/useRoomMembers';
+import { useUnbanUser } from '../api/useUnbanUser';
+import { BannedList } from '../components/BannedList';
 import { EditRoomDialog } from '../components/EditRoomDialog';
 import { MembersList } from '../components/MembersList';
 
@@ -24,6 +28,9 @@ export function RoomDetailPage() {
   const invite = useInviteLink(id!);
   const leaveRoom = useLeaveRoom(id!);
   const removeMember = useRemoveMember(id!);
+  const banUser = useBanUser(id!);
+  const unbanUser = useUnbanUser(id!);
+  const bans = useRoomBans(id!, room?.isMaster ?? false);
   const revokeInvite = useRevokeInvite(id!);
   const [revoked, setRevoked] = useState(false);
 
@@ -185,7 +192,14 @@ export function RoomDetailPage() {
                 members={members}
                 canManage={room.isMaster}
                 onRemove={(userId) => removeMember.mutate(userId)}
-                removingId={removeMember.isPending ? (removeMember.variables ?? null) : null}
+                onBan={(userId) => banUser.mutate(userId)}
+                pendingId={
+                  removeMember.isPending
+                    ? (removeMember.variables ?? null)
+                    : banUser.isPending
+                      ? (banUser.variables ?? null)
+                      : null
+                }
               />
             )}
 
@@ -194,7 +208,29 @@ export function RoomDetailPage() {
                 Não foi possível remover o jogador. Tente novamente.
               </p>
             )}
+
+            {banUser.isError && (
+              <p role="alert" className="mt-3 text-sm text-red-600 dark:text-red-400">
+                Não foi possível banir o jogador. Tente novamente.
+              </p>
+            )}
           </section>
+
+          {room.isMaster && bans.data && bans.data.length > 0 && (
+            <section className="mt-8">
+              <h2 className="mb-3 text-lg font-medium">Banidos</h2>
+              <BannedList
+                bans={bans.data}
+                onUnban={(userId) => unbanUser.mutate(userId)}
+                unbanningId={unbanUser.isPending ? (unbanUser.variables ?? null) : null}
+              />
+              {unbanUser.isError && (
+                <p role="alert" className="mt-3 text-sm text-red-600 dark:text-red-400">
+                  Não foi possível desbanir o jogador. Tente novamente.
+                </p>
+              )}
+            </section>
+          )}
 
           {editOpen && (
             <EditRoomDialog
