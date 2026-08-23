@@ -21,20 +21,24 @@ export interface RegisterDTO {
 export interface RoomResponseDTO {
   id: string;
   name: string;
+  description?: string | null;
   masterName: string;
   currentPlayers: number;
   maxPlayers: number;
   createdAt: string;
+  hasCover: boolean;
   isMaster: boolean;
 }
 
 export interface CreateRoomDTO {
   name: string;
+  description?: string;
   maxPlayers?: number;
 }
 
 export interface UpdateRoomDTO {
   name: string;
+  description?: string;
   maxPlayers?: number;
 }
 

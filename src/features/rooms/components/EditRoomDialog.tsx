@@ -1,10 +1,12 @@
-import { useState, type FormEvent } from 'react';
+import { useRef, useState, type FormEvent } from 'react';
 import { ApiError } from '../../../shared/api/client';
 import { Button } from '../../../shared/components/Button';
 import { Input } from '../../../shared/components/Input';
 import type { RoomResponseDTO } from '../../../shared/api/types';
+import { useDeleteCover } from '../api/useDeleteCover';
 import { useDeleteRoom } from '../api/useDeleteRoom';
 import { useUpdateRoom } from '../api/useUpdateRoom';
+import { useUploadCover } from '../api/useUploadCover';
 
 const MIN_PLAYERS = 2;
 const MAX_PLAYERS = 10;
@@ -16,12 +18,16 @@ interface EditRoomDialogProps {
 
 export function EditRoomDialog({ room, onClose }: EditRoomDialogProps) {
   const [name, setName] = useState(room.name);
+  const [description, setDescription] = useState(room.description ?? '');
   const [maxPlayers, setMaxPlayers] = useState(String(room.maxPlayers));
   const [maxPlayersError, setMaxPlayersError] = useState<string | undefined>();
   const [confirmingDelete, setConfirmingDelete] = useState(false);
+  const fileInputRef = useRef<HTMLInputElement>(null);
 
   const updateRoom = useUpdateRoom(room.id);
   const deleteRoom = useDeleteRoom(room.id);
+  const uploadCover = useUploadCover(room.id);
+  const deleteCover = useDeleteCover(room.id);
 
   const error = updateRoom.error ?? deleteRoom.error;
   const apiError = error instanceof ApiError ? error : null;
@@ -39,7 +45,18 @@ export function EditRoomDialog({ room, onClose }: EditRoomDialogProps) {
     }
     setMaxPlayersError(undefined);
 
-    updateRoom.mutate({ name, maxPlayers: parsed }, { onSuccess: onClose });
+    updateRoom.mutate(
+      { name, description: description.trim(), maxPlayers: parsed },
+      { onSuccess: onClose },
+    );
+  }
+
+  function handleCoverChange(event: React.ChangeEvent<HTMLInputElement>) {
+    const file = event.target.files?.[0];
+    if (file) {
+      uploadCover.mutate(file);
+    }
+    event.target.value = '';
   }
 
   function handleDelete() {
@@ -71,6 +88,65 @@ export function EditRoomDialog({ room, onClose }: EditRoomDialogProps) {
             onChange={(event) => setName(event.target.value)}
             error={fieldErrors['name']}
           />
+
+          <div>
+            <label
+              htmlFor="edit-room-description"
+              className="mb-1 block text-sm font-medium text-slate-700 dark:text-slate-300"
+            >
+              Descrição
+            </label>
+            <textarea
+              id="edit-room-description"
+              rows={3}
+              maxLength={500}
+              placeholder="Sobre o que é a campanha?"
+              value={description}
+              onChange={(event) => setDescription(event.target.value)}
+              className="w-full resize-none rounded-md border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 outline-none transition-colors focus:border-nen-500 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100"
+            />
+            {fieldErrors['description'] && (
+              <p className="mt-1 text-xs text-red-600 dark:text-red-400">{fieldErrors['description']}</p>
+            )}
+          </div>
+
+          <div>
+            <span className="mb-1 block text-sm font-medium text-slate-700 dark:text-slate-300">
+              Imagem da sala
+            </span>
+            <input
+              ref={fileInputRef}
+              type="file"
+              accept="image/png,image/jpeg,image/webp"
+              className="hidden"
+              onChange={handleCoverChange}
+            />
+            <div className="flex items-center gap-3 text-sm">
+              <button
+                type="button"
+                onClick={() => fileInputRef.current?.click()}
+                disabled={uploadCover.isPending}
+                className="rounded-md border border-slate-300 px-3 py-1.5 font-medium text-slate-700 transition-colors hover:bg-slate-100 disabled:opacity-60 dark:border-slate-700 dark:text-slate-300 dark:hover:bg-slate-800"
+              >
+                {uploadCover.isPending ? 'Enviando…' : room.hasCover ? 'Trocar imagem' : 'Enviar imagem'}
+              </button>
+              {room.hasCover && (
+                <button
+                  type="button"
+                  onClick={() => deleteCover.mutate()}
+                  disabled={deleteCover.isPending}
+                  className="font-medium text-red-600 hover:underline disabled:opacity-60 dark:text-red-400"
+                >
+                  Remover imagem
+                </button>
+              )}
+            </div>
+            {(uploadCover.isError || deleteCover.isError) && (
+              <p className="mt-1 text-xs text-red-600 dark:text-red-400">
+                Não foi possível atualizar a imagem. Use PNG, JPG ou WEBP.
+              </p>
+            )}
+          </div>
 
           <Input
             label="Máximo de jogadores"

@@ -1,5 +1,6 @@
-import { useState, type FormEvent } from 'react';
-import { ApiError } from '../../../shared/api/client';
+import { useRef, useState, type FormEvent } from 'react';
+import { useQueryClient } from '@tanstack/react-query';
+import { ApiError, apiUpload } from '../../../shared/api/client';
 import { Button } from '../../../shared/components/Button';
 import { Input } from '../../../shared/components/Input';
 import { useCreateRoom } from '../api/useCreateRoom';
@@ -14,8 +15,14 @@ const MAX_PLAYERS = 10;
 
 export function CreateRoomDialog({ open, onClose }: CreateRoomDialogProps) {
   const [name, setName] = useState('');
+  const [description, setDescription] = useState('');
   const [maxPlayers, setMaxPlayers] = useState('');
   const [maxPlayersError, setMaxPlayersError] = useState<string | undefined>();
+  const [coverFile, setCoverFile] = useState<File | null>(null);
+  const [savingCover, setSavingCover] = useState(false);
+  const fileInputRef = useRef<HTMLInputElement>(null);
+  const queryClient = useQueryClient();
+
   const { mutate, isPending, error, reset } = useCreateRoom();
 
   const apiError = error instanceof ApiError ? error : null;
@@ -27,8 +34,10 @@ export function CreateRoomDialog({ open, onClose }: CreateRoomDialogProps) {
 
   function handleClose() {
     setName('');
+    setDescription('');
     setMaxPlayers('');
     setMaxPlayersError(undefined);
+    setCoverFile(null);
     reset();
     onClose();
   }
@@ -53,9 +62,27 @@ export function CreateRoomDialog({ open, onClose }: CreateRoomDialogProps) {
     mutate(
       {
         name,
+        ...(description.trim() ? { description: description.trim() } : {}),
         ...(parsedMaxPlayers !== undefined ? { maxPlayers: parsedMaxPlayers } : {}),
       },
-      { onSuccess: handleClose },
+      {
+        onSuccess: async (room) => {
+          if (coverFile && room) {
+            try {
+              setSavingCover(true);
+              const formData = new FormData();
+              formData.append('file', coverFile);
+              await apiUpload<null>(`/rooms/${room.id}/cover`, formData);
+              void queryClient.invalidateQueries({ queryKey: ['rooms'] });
+            } catch {
+              // Sala criada; falha só na capa não bloqueia o fluxo.
+            } finally {
+              setSavingCover(false);
+            }
+          }
+          handleClose();
+        },
+      },
     );
   }
 
@@ -85,6 +112,50 @@ export function CreateRoomDialog({ open, onClose }: CreateRoomDialogProps) {
             onChange={(event) => setName(event.target.value)}
             error={fieldErrors['name']}
           />
+
+          <div>
+            <label
+              htmlFor="create-room-description"
+              className="mb-1 block text-sm font-medium text-slate-700 dark:text-slate-300"
+            >
+              Descrição (opcional)
+            </label>
+            <textarea
+              id="create-room-description"
+              rows={3}
+              maxLength={500}
+              placeholder="Sobre o que é a campanha?"
+              value={description}
+              onChange={(event) => setDescription(event.target.value)}
+              className="w-full resize-none rounded-md border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 outline-none transition-colors focus:border-nen-500 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100"
+            />
+            {fieldErrors['description'] && (
+              <p className="mt-1 text-xs text-red-600 dark:text-red-400">{fieldErrors['description']}</p>
+            )}
+          </div>
+
+          <div>
+            <span className="mb-1 block text-sm font-medium text-slate-700 dark:text-slate-300">
+              Imagem da sala (opcional)
+            </span>
+            <input
+              ref={fileInputRef}
+              type="file"
+              accept="image/png,image/jpeg,image/webp"
+              className="hidden"
+              onChange={(event) => setCoverFile(event.target.files?.[0] ?? null)}
+            />
+            <button
+              type="button"
+              onClick={() => fileInputRef.current?.click()}
+              className="rounded-md border border-slate-300 px-3 py-1.5 text-sm font-medium text-slate-700 transition-colors hover:bg-slate-100 dark:border-slate-700 dark:text-slate-300 dark:hover:bg-slate-800"
+            >
+              {coverFile ? 'Trocar imagem' : 'Escolher imagem'}
+            </button>
+            {coverFile && (
+              <span className="ml-2 text-xs text-slate-500 dark:text-slate-400">{coverFile.name}</span>
+            )}
+          </div>
 
           <Input
             label="Máximo de jogadores (opcional, padrão 10)"
@@ -118,7 +189,7 @@ export function CreateRoomDialog({ open, onClose }: CreateRoomDialogProps) {
             >
               Cancelar
             </button>
-            <Button type="submit" loading={isPending}>
+            <Button type="submit" loading={isPending || savingCover}>
               Criar
             </Button>
           </div>

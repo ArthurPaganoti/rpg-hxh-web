@@ -8,6 +8,7 @@ import { useInviteLink } from '../api/useInviteLink';
 import { useLeaveRoom } from '../api/useLeaveRoom';
 import { useRoom } from '../api/useRoom';
 import { useRoomBans } from '../api/useRoomBans';
+import { useRoomCover } from '../api/useRoomCover';
 import { useRemoveMember } from '../api/useRemoveMember';
 import { useRevokeInvite } from '../api/useRevokeInvite';
 import { useRoomMembers } from '../api/useRoomMembers';
@@ -32,6 +33,7 @@ export function RoomDetailPage() {
   const banUser = useBanUser(id!);
   const unbanUser = useUnbanUser(id!);
   const bans = useRoomBans(id!, room?.isMaster ?? false);
+  const cover = useRoomCover(id!, room?.hasCover ?? false);
   const revokeInvite = useRevokeInvite(id!);
   const [revoked, setRevoked] = useState(false);
 
@@ -86,12 +88,23 @@ export function RoomDetailPage() {
 
       {room && (
         <>
+          {room.hasCover && cover.data && (
+            <div className="mb-6 aspect-[16/9] w-full overflow-hidden rounded-lg bg-slate-100 dark:bg-slate-800">
+              <img src={cover.data} alt="" className="h-full w-full object-cover" />
+            </div>
+          )}
+
           <div className="mb-8 flex items-start justify-between gap-4">
             <div>
               <h1 className="text-2xl font-semibold">{room.name}</h1>
               <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">
                 Mestre: {room.masterName} · {room.currentPlayers}/{room.maxPlayers} jogadores
               </p>
+              {room.description && (
+                <p className="mt-3 max-w-prose text-sm text-slate-700 dark:text-slate-300">
+                  {room.description}
+                </p>
+              )}
             </div>
             {room.isMaster && (
               <button
